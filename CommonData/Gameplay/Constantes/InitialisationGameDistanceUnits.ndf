@@ -1,0 +1,6 @@
+LBUToGRUConversionFactor is 1.0 //2.92198967
+
+unnamed TInitialisationGameDistanceUnits
+(
+    LBUToGRUConversionFactor = ~/LBUToGRUConversionFactor
+)

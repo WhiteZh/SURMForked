@@ -1,0 +1,15 @@
+export DefaultBombTrajectory is TRTTIBombTrajectoryConfig
+(
+    ReferenceAltitudeGRU = 240//700
+    ReferenceSpeedKmph = 600
+    ShootingDistanceGRUFromReferenceAltitudeAndSpeed = 469//1370
+    FlyingTimeFromReferenceAltitudeAndSpeed = 4.3
+)
+
+export Mig25RBBombTrajectory is TRTTIBombTrajectoryConfig
+(
+    ReferenceAltitudeGRU = 1475//700
+    ReferenceSpeedKmph = 1800
+    ShootingDistanceGRUFromReferenceAltitudeAndSpeed =  5500//5000//1370
+    FlyingTimeFromReferenceAltitudeAndSpeed = 17.17
+)

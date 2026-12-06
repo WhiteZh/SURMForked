@@ -1,0 +1,1344 @@
+// Ne pas éditer, ce fichier est généré
+
+export fx_traine_2A38_No_Proximity_Fuze_1_test is SimultaneousActionDeclaration
+(
+    Params =
+    [
+        private parBombTrajectory is TActionAlias( ExpectedType = 'bool' DefaultValue = false ),
+        private parDestination is TActionAlias( ExpectedType = 'float3' DefaultValue = float3[60000,0,0] ),
+        private parFlyDuration is TActionAlias( ExpectedType = 'float' DefaultValue = 2 ),
+        private parImpactOnGround is TActionAlias( ExpectedType = 'bool' DefaultValue = true ),
+        private parInitialShotDelay is TActionAlias( ExpectedType = 'float' DefaultValue = 0 ),
+        private parInitialSpeed is TActionAlias( ExpectedType = 'float3' DefaultValue = float3[1000,0,0] ),
+        private parPower is TActionAlias( ExpectedType = 'float' DefaultValue = 1 ),
+        private parShotCount is TActionAlias( ExpectedType = 'int' DefaultValue = 1 ),
+        private parShotOnGround is TActionAlias( ExpectedType = 'bool' DefaultValue = false ),
+        private parTirPhysic is TActionAlias( ExpectedType = 'bool' DefaultValue = true ),
+        private parTirTendu is TActionAlias( ExpectedType = 'bool' DefaultValue = false ),
+        private parWaitBetweenShot is TActionAlias( ExpectedType = 'float' DefaultValue = 0.5 ),
+    ]
+    Actions = ActionList is
+    [
+        TSimultaneousAction
+        (
+            Mobile = nil
+            Actions =
+            [
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 0.01 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 0.25 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 0.5 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 0.75 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 1.0 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 1.25 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 1.5 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 1.75 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 2.0 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 2.25 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 2.5 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 2.75 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 3.0 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 3.25 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 3.5 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 3.75 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TSequentialAction
+                (Actions =
+					[
+                        TWaitInSec( Duration = 4.0 ),
+						TActionDescriptorFireAndForget
+						(
+							EffetToLaunch = Action is TSimultaneousAction
+							(
+								Actions = ActionList
+							)
+							ActionList is
+							[
+								TActionCall
+								(
+									Action = $/VFX_Bank/ProjectileMover
+									NamedParams = MAP[
+										( 'AbsoluteEndPosition', parDestination ),
+										( 'BombTrajectory', parBombTrajectory ),
+										( 'DurationInSec', parFlyDuration ),
+										( 'InitialSpeed', parInitialSpeed ),
+										( 'UsePhysicSolver', parTirPhysic ),
+										( 'UseTirTendu', parTirTendu ),
+									]
+								),
+								TWaitInSec( Duration = parFlyDuration ),
+								TSimultaneousAction
+								(
+									Mobile = nil
+									Actions =
+									[
+										TActionCall
+										(
+											Action = $/GFX/GameFx/BANK_Traine_Autocanon_Simple
+											NamedParams = MAP[
+												( 'AbsoluteEndPosition', parDestination ),
+												( 'ColorModifier', float3[0.7048824,0,0] ),
+												( 'DurationInSec', parFlyDuration ),
+												( 'EmissivePowerScale', 4.5 ),
+												( 'FlameTipScale', 1.1 ),
+												( 'InitialSpeed', parInitialSpeed ),
+												( 'Opacity', 0.95 ),
+												( 'RadiusRandom', 0.01 ),
+												( 'TrailWidthScale', 2 ),
+												( 'parCurveHeight', 1.05 ),
+												( 'parInitialDelay', parInitialShotDelay ),
+												( 'parPinImpactOnGround', parImpactOnGround ),
+												( 'parPinPower', parPower ),
+												( 'parPinShotCount', 1 ),
+												( 'parPinShotOnGround', true ),
+												( 'parPinWaitBetweenShot', 1 ),
+												( 'parPojectileSpeedMult', 1.07 ),
+												( 'parRandomFrequency', 0.1 ),
+												( 'parRandomSize', 100 ),
+												( 'parRebondExplosion', 1 ),
+											]
+										),
+										TActionCall
+										(
+											Action = $/VFX_Bank/BANK_Light_Fade_Simple
+											NamedParams = MAP[
+												( 'parColor', float3[0.1,0.11,0.017] ),
+												( 'parDuration', parFlyDuration ),
+												( 'parDurationRatio', 1 ),
+												( 'parHeight', 0 ),
+												( 'parOpacity', 0.5 ),
+												( 'parSizeLBU', 66.51163 ),
+											]
+										),
+									]
+								),
+							]
+						)
+					]
+                ),
+                TActionCall
+                (
+                    Action = $/GFX/GameFx/BANK_Traine_Mitrailleuse_Simple
+                    NamedParams = MAP[
+                        ( 'AbsoluteEndPosition', parDestination ),
+                        ( 'ColorModifier', float3[0.0,0.0,0.0] ),
+                        ( 'DurationInSec', parFlyDuration ),
+                        ( 'EmissivePowerScale', 20 ),
+                        ( 'FlameTipScale', 2 ),
+                        ( 'Opacity', 0.6 ),
+                        ( 'RadiusRandom', 0 ),
+                        ( 'parInitialDelay', parInitialShotDelay ),
+                        ( 'parMaxStretch', 100 ),
+                        ( 'parPinImpactOnGround', parImpactOnGround ),
+                        ( 'parPinShotCount', 100 ),
+                        ( 'parPinWaitBetweenShot', 0.05 ),
+                        ( 'parRebondExplosion', 2 ),
+                    ]
+                ),
+                TActionCall
+                (
+                    Action = $/GFX/GameFx/BANK_Traine_Mitrailleuse_Simple
+                    NamedParams = MAP[
+                        ( 'AbsoluteEndPosition', parDestination ),
+                        ( 'ColorModifier', float3[0.0,0.0,0.0] ),
+                        ( 'DurationInSec', parFlyDuration ),
+                        ( 'EmissivePowerScale', 10 ),
+                        ( 'FlameTipScale', 2.25 ),
+                        ( 'Opacity', 0.3 ),
+                        ( 'RadiusRandom', 0 ),
+                        ( 'parInitialDelay', parInitialShotDelay ),
+                        ( 'parMaxStretch', 125 ),
+                        ( 'parPinImpactOnGround', parImpactOnGround ),
+                        ( 'parPinShotCount', 100 ),
+                        ( 'parPinWaitBetweenShot', 0.05 ),
+                        ( 'parRebondExplosion', 3 ),
+                    ]
+                ),
+                TActionCall
+                (
+                    Action = $/VFX_Bank/Dummy_Traine
+                    NamedParams = MAP[
+                        ( 'parDummyBombTrajectory', parBombTrajectory ),
+                        ( 'parDummyDestination', parDestination ),
+                        ( 'parDummyFlyDuration', parFlyDuration ),
+                        ( 'parDummyImpactOnGround', parImpactOnGround ),
+                        ( 'parDummyInitialSpeed', parInitialSpeed ),
+                        ( 'parDummyPower', parPower ),
+                        ( 'parDummyShotCount', parShotCount ),
+                        ( 'parDummyShotOnGround', parShotOnGround ),
+                        ( 'parDummyTirPhysic', parTirPhysic ),
+                        ( 'parDummyTirTendu', parTirTendu ),
+                        ( 'parDummyTraineInitialShotDelay', parInitialShotDelay ),
+                        ( 'parDummyWaitBetweenShot', parWaitBetweenShot ),
+                    ]
+                ),
+            ]
+        ),
+    ]
+)

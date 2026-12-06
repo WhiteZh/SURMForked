@@ -1,0 +1,649 @@
+// Ne pas éditer, ce fichier est généré par ConditionFileWriter
+
+ConditionTagRaisedInUnit_IFV_ok is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{5874c8f9-d9a9-42c5-bb55-d88d1937fbcb}
+    Tag = "IFV_ok"
+)
+
+ConditionTagNotRaisedInUnit_IFV_ok is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_IFV_ok
+    DescriptorId = GUID:{dc33e94e-f4ad-45f5-93fe-7684050b128c}
+)
+
+ConditionTagRaisedInUnit_Instructor_immune is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{9f7e313e-d63d-4697-ad66-a13414412f5a}
+    Tag = "Instructor_immune"
+)
+
+ConditionTagNotRaisedInUnit_Instructor_immune is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Instructor_immune
+    DescriptorId = GUID:{94e145bd-e99e-485a-8c22-c4170772e77b}
+)
+
+ConditionTagRaisedInUnit_GSR_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{2d545288-878c-43ce-8c67-a61bccc9a4ad}
+    Tag             = "GSR_ok"
+)
+ConditionTagRaisedInUnit_heard_medium is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{a39aa3f5-08ce-452f-967d-39fa06d098c8}
+    Tag             = "Heard_medium"
+)
+ConditionTagRaisedInUnit_heard_loud is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{40838cac-ea3a-4e7e-be16-c3c708b75f2f}
+    Tag             = "Heard_loud"
+)
+ConditionTagRaisedInUnit_heard_inf_medium is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{3e7615fc-65c2-41fa-bee2-693506556686}
+    Tag             = "Heard_inf_medium"
+)
+ConditionTagRaisedInUnit_heard_inf_loud is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{6a0984b0-501c-4ab7-857e-4e3ebbbd0981}
+    Tag             = "Heard_inf_loud"
+)
+ConditionTagNotRaisedInUnit_heard_medium is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_heard_medium
+    DescriptorId    = GUID:{6f0cd0a5-b5d1-402e-8e6c-037cd25ce6a6}
+)
+ConditionTagNotRaisedInUnit_heard_loud is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_heard_loud
+    DescriptorId    = GUID:{772622f0-6450-4fb3-a6dd-c4c2fd924bce}
+)
+ConditionTagNotRaisedInUnit_heard_inf_medium is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_heard_inf_medium
+    DescriptorId    = GUID:{c52873ef-f17a-4ff6-b749-66f60dbb472b}
+)
+ConditionTagNotRaisedInUnit_heard_inf_loud is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_heard_inf_loud
+    DescriptorId    = GUID:{2736e7d6-e569-49ea-9ebb-862960440499}
+)
+ConditionTagRaisedInUnit_GSR_ok is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{3af63777-3d2a-4830-9917-a4e0374080c6}
+    Tag             = "GSR_ok"
+)
+ConditionTagRaisedInUnit_GroundUnit_Engaged_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{b98c3452-5d42-4a45-be78-c51ffda30814}
+    Tag             = "GroundUnit_Engaged"
+)
+ConditionTagRaisedInUnit_Ennemi_Proche_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{c22b43f5-bbf7-4500-8af9-ae34baa2a0f8}
+    Tag             = "Ennemi_Proche"
+)
+ConditionTagRaisedInUnit_Ennemi_Proche_tank_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{9a607764-8bef-4ba3-8e93-2991613bc929}
+    Tag             = "Ennemi_Proche_Tank"
+)
+ConditionTagNotRaisedInUnit_Allie_Proche_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Allie_Proche_1
+    DescriptorId    = GUID:{207cdfd5-b6db-447d-841d-6d1d19633b35}
+)
+ConditionTagRaisedInUnit_Allie_Proche_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{203cdfd5-b6db-447e-841d-6d1d14633b35}
+    Tag             = "Allie_Proche"
+)
+ConditionTagRaisedInUnit_Retraite_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{213cdfd5-b7db-447e-841d-6d1d14633b35}
+    Tag             = "Retraite"
+)
+ConditionTagRaisedInUnit_ERA_hit is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{183b90f8-9fe0-438c-9686-83a33958c708}
+    Tag             = "ERA_hit"
+)
+ConditionTagNotRaisedInUnit_ERA_hit is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit
+    DescriptorId    = GUID:{d2bb81a5-794e-42d1-bd26-f2976dcbbafe}
+)
+ConditionTagRaisedInUnit_Routed is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{42b3f2f9-3d78-4dc7-9741-97bb031c7b62}
+    Tag             = "Routed"
+)
+ConditionTagNotRaisedInUnit_Routed is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Routed
+    DescriptorId    = GUID:{0923b142-b688-4a09-8b6c-4683efc7d4c8}
+)
+ConditionTagRaisedInUnit_Morale_level_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{fd303822-bf9f-4978-aa57-3ee82773bc40}
+    Tag             = "Morale_1"
+)
+ConditionTagRaisedInUnit_Morale_level_2 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{787da8be-7809-44fe-8002-7ec399e9e80e}
+    Tag             = "Morale_2"
+)
+ConditionTagRaisedInUnit_Morale_level_3 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{ba2b85ef-2fad-4616-9b97-62040fc2e23e}
+    Tag             = "Morale_3"
+)
+ConditionTagRaisedInUnit_Morale_level_4 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{c259c4ec-aa9c-4348-9774-70000a270d43}
+    Tag             = "Morale_4"
+)
+ConditionTagRaisedInUnit_Morale_level_5 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{d902d79a-d4ca-491c-a559-e5067e071e13}
+    Tag             = "Morale_5"
+)
+ConditionTagRaisedInUnit_Batt_comm is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{144835b5-bb1d-42e4-95c0-c3fc4d4a51a7}
+    Tag             = "Batt_comm"
+)
+ConditionTagRaisedInUnit_Panique_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{ecb66f6c-30bb-4394-b70a-d2944b24baff}
+    Tag             = "Panique"
+)
+ConditionTagRaisedInUnit_ERA_hit_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{db618dbb-4c22-43fa-85de-a7b5a873ea96}
+    Tag             = "ERA_hit"
+)
+ConditionTagRaisedInUnit_ERA_hit1_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{c4ac43ca-012c-4241-9b04-e2ecbf7dff36}
+    Tag             = "ERA_hit1"
+)
+ConditionTagRaisedInUnit_ERA_hit2_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{be999c0e-b6bf-4618-af1f-b99b52b7eff9}
+    Tag             = "ERA_hit2"
+)
+ConditionTagRaisedInUnit_ERA_hit3_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{be999c0e-c6bf-4718-af1f-c99b22b7eff9}
+    Tag             = "ERA_hit3"
+)
+ConditionTagRaisedInUnit_ERA_hit4_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{9d7a4c9c-a62a-4ebf-bfd6-1987d5fa1f9d}
+    Tag             = "ERA_hit4"
+)
+ConditionTagRaisedInUnit_ERA_hit5_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{8a47f6b0-e23c-49e3-a870-f9d88afb887f}
+    Tag             = "ERA_hit5"
+)
+ConditionTagRaisedInUnit_ERA_hit6_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{90563ae3-bbcf-497f-a637-cb6313a50358}
+    Tag             = "ERA_hit6"
+)
+ConditionTagRaisedInUnit_ERA_hit7_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{fdd3e931-e794-4a8f-b60c-25596da9543d}
+    Tag             = "ERA_hit7"
+)
+ConditionTagRaisedInUnit_ERA_hit8_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{36ace58b-4bb7-40a9-924d-645d90c3adaf}
+    Tag             = "ERA_hit8"
+)
+ConditionTagRaisedInUnit_ERA_hit9_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{43ed28ca-b6f6-4099-a3d6-71c74cfca961}
+    Tag             = "ERA_hit9"
+)
+ConditionTagRaisedInUnit_ERA_hit10_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{14de1fe4-0397-47f7-97f4-88bd0482eccd}
+    Tag             = "ERA_hit10"
+)
+ConditionTagRaisedInUnit_ERA_hit11_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{673ebca3-af36-4b94-969f-5e6315819d35}
+    Tag             = "ERA_hit11"
+)
+ConditionTagRaisedInUnit_ERA_hit12_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{4fb947cc-369b-43cf-8072-7eefe9ddd575}
+    Tag             = "ERA_hit12"
+)
+ConditionTagRaisedInUnit_ERA_hit13_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{bb04f0cc-67fe-41a8-882f-2863e6ed2b5f}
+    Tag             = "ERA_hit13"
+)
+ConditionTagRaisedInUnit_ERA_hit14_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{14330721-85aa-42b4-afa0-9723443ae0d3}
+    Tag             = "ERA_hit14"
+)
+ConditionTagRaisedInUnit_ERA_hit15_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{76421a32-0575-4473-b49c-544decc0687c}
+    Tag             = "ERA_hit15"
+)
+ConditionTagRaisedInUnit_ERA_hit16_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{dbfebe05-6dd1-49e8-bf19-84943dad6b9f}
+    Tag             = "ERA_hit16"
+)
+ConditionTagRaisedInUnit_ERA_hit17_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{f2cf4c5f-7a1e-4dbd-b44a-58d8a4e58983}
+    Tag             = "ERA_hit17"
+)
+ConditionTagRaisedInUnit_ERA_hit18_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{e80c9b24-92e0-4eef-a139-3d77f27a5ac7}
+    Tag             = "ERA_hit18"
+)
+ConditionTagRaisedInUnit_armor_remove_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{347d57ea-3be2-458a-86a2-92059bf4f487}
+    Tag             = "ERA_armor_remove_1"
+)
+ConditionTagRaisedInUnit_armor_remove_2 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{bd7a004a-ed55-4a19-bf74-2de9910de363}
+    Tag             = "ERA_armor_remove_2"
+)
+ConditionTagRaisedInUnit_armor_remove_3 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{6e4a9e96-bb2b-4234-9a41-8b35ea85acf9}
+    Tag             = "ERA_armor_remove_3"
+)
+ConditionTagRaisedInUnit_armor_remove_4 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{93479193-6193-44c3-ba8d-4e3c3794f70f}
+    Tag             = "ERA_armor_remove_4"
+)
+ConditionTagRaisedInUnit_armor_remove_5 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{6071f1d7-2fb9-4c7f-af03-4530587bc403}
+    Tag             = "ERA_armor_remove_5"
+)
+ConditionTagRaisedInUnit_armor_remove_6 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{47ca4489-1b56-4c65-8a84-363280ae384b}
+    Tag             = "ERA_armor_remove_6"
+)
+ConditionTagNotRaisedInUnit_armor_remove_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_armor_remove_1
+    DescriptorId    = GUID:{0972b99f-86f2-4e29-be69-03dd17d09bf5}
+)
+ConditionTagNotRaisedInUnit_armor_remove_2 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_armor_remove_2
+    DescriptorId    = GUID:{7e512d82-d891-449f-b897-8108aae5ed73}
+)
+ConditionTagNotRaisedInUnit_armor_remove_3 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_armor_remove_3
+    DescriptorId    = GUID:{c303e63c-939b-4275-b715-e96bc99419cb}
+)
+ConditionTagNotRaisedInUnit_armor_remove_4 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_armor_remove_4
+    DescriptorId    = GUID:{537ca27e-daf8-431e-98ff-c91e5e117362}
+)
+ConditionTagNotRaisedInUnit_armor_remove_5 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_armor_remove_5
+    DescriptorId    = GUID:{b334885b-9202-47b0-bc8e-2b83951d408b}
+)
+ConditionTagNotRaisedInUnit_armor_remove_6 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_armor_remove_6
+    DescriptorId    = GUID:{592864f3-04fe-4f06-9504-b738e121c21c}
+)
+ConditionTagNotRaisedInUnit_Morale_level_2 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Morale_level_2
+    DescriptorId    = GUID:{c5d1cf3d-f134-4c32-86ca-b33710d25560}
+)
+ConditionTagNotRaisedInUnit_Morale_level_3 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Morale_level_3
+    DescriptorId    = GUID:{f5193323-4b23-42e5-97e0-05b3c781807d}
+)
+ConditionTagNotRaisedInUnit_Morale_level_4 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Morale_level_4
+    DescriptorId    = GUID:{be9ec280-211b-462f-833b-9eecb2d6cd32}
+)
+ConditionTagNotRaisedInUnit_Morale_level_5 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Morale_level_5
+    DescriptorId    = GUID:{60d08902-8063-4101-ad68-5d7cc494c660}
+)
+ConditionTagNotRaisedInUnit_ERA_hit1_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit1_1
+    DescriptorId    = GUID:{87a2c6a9-70f0-499d-9bd2-fe4dfd748f85}
+)
+ConditionTagNotRaisedInUnit_ERA_hit2_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit2_1
+    DescriptorId    = GUID:{de866ae4-07be-4c42-b0ad-6fef850c9c94}
+)
+ConditionTagNotRaisedInUnit_ERA_hit3_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit3_1
+    DescriptorId    = GUID:{ac03e1aa-c293-4102-a274-23aaeb7c4570}
+)
+ConditionTagNotRaisedInUnit_ERA_hit4_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit4_1
+    DescriptorId    = GUID:{8a07e403-3e65-48c3-a037-d29b527b5528}
+)
+ConditionTagNotRaisedInUnit_ERA_hit5_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit5_1
+    DescriptorId    = GUID:{527c124d-a5d0-4e28-a4ff-1881d80bb8c7}
+)
+ConditionTagNotRaisedInUnit_ERA_hit6_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit6_1
+    DescriptorId    = GUID:{7f3f3735-517b-42dd-984a-c7bbb2d94d4f}
+)
+ConditionTagNotRaisedInUnit_ERA_hit7_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit7_1
+    DescriptorId    = GUID:{654f989a-f566-44b9-9b58-88bf30352589}
+)
+ConditionTagNotRaisedInUnit_ERA_hit8_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit8_1
+    DescriptorId    = GUID:{6fe9827d-7803-4984-8200-f0c6b774039e}
+)
+ConditionTagNotRaisedInUnit_ERA_hit9_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit9_1
+    DescriptorId    = GUID:{5394ebef-f705-48a7-9743-5a865ec159be}
+)
+ConditionTagNotRaisedInUnit_ERA_hit10_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit10_1
+    DescriptorId    = GUID:{6d9d40f2-3f4d-48c3-ac14-d731dc21ea4e}
+)
+ConditionTagNotRaisedInUnit_ERA_hit11_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit11_1
+    DescriptorId    = GUID:{e8f6eabf-d89f-4db3-accc-1f22e6ceca00}
+)
+ConditionTagNotRaisedInUnit_ERA_hit12_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit12_1
+    DescriptorId    = GUID:{23cf34f4-df50-4c3d-a57a-47f18c60a07c}
+)
+ConditionTagNotRaisedInUnit_ERA_hit13_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit13_1
+    DescriptorId    = GUID:{778ec620-455e-4ea1-9eff-aae3bc401cd6}
+)
+ConditionTagNotRaisedInUnit_ERA_hit14_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit14_1
+    DescriptorId    = GUID:{15a5a5d7-8166-4eb1-8eeb-8f4581af90d5}
+)
+ConditionTagNotRaisedInUnit_ERA_hit15_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit15_1
+    DescriptorId    = GUID:{3750e170-5226-41db-9ee1-efde7de7ce80}
+)
+ConditionTagNotRaisedInUnit_ERA_hit16_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit16_1
+    DescriptorId    = GUID:{a08f1369-992d-4595-b4f3-ae2066dae25b}
+)
+ConditionTagNotRaisedInUnit_ERA_hit17_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit17_1
+    DescriptorId    = GUID:{27f4430a-d777-4319-ace0-50e4b781f3c1}
+)
+ConditionTagNotRaisedInUnit_ERA_hit18_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_ERA_hit18_1
+    DescriptorId    = GUID:{381353b0-753d-4e14-897e-f5482cf1cf8b}
+)
+ConditionTagRaisedInUnit_ERA_hit_3 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{f806d1ba-5403-497c-b6b4-ad419daef720}
+    Tag             = "ERA_hit"
+)
+ConditionTagRaisedInUnit_ERA_hit1_3 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{0484d966-33f8-406f-a9d9-6a99184e4155}
+    Tag             = "ERA_hit1"
+)
+ConditionTagRaisedInUnit_Hors_Transport_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{474bba8f-c47c-4e16-858c-dd51a5c88ea7}
+    Tag             = "Hors_Transport"
+)
+ConditionTagRaisedInUnit_Infanterie_Cowering_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{49db382d-6947-4e47-a952-364c1e06a4bb}
+    Tag             = "Infanterie_Cowering"
+)
+ConditionTagRaisedInUnit_Trepied_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{1a609372-0079-4372-899c-b5254976f242}
+    Tag             = "Trepied_ok"
+)
+ConditionTagRaisedInUnit_snipe_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{3e134a50-58f9-4c92-8aea-10a407fc1e2e}
+    Tag             = "snipe_ok"
+)
+ConditionTagRaisedInUnit_snipe_ok is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{065c476d-9428-43e1-9380-51b5086cb621}
+    Tag             = "snipe_ok"
+)
+ConditionTagRaisedInUnit_cover_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{6d285c35-926b-41e1-bd61-ff711be4c23b}
+    Tag             = "cover_ok"
+)
+ConditionTagRaisedInUnit_dig_in_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{1d8914c7-fe42-4f06-b615-64891372770c}
+    Tag             = "dig_in_ok"
+)
+ConditionTagRaisedInUnit_tripod_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{e44d049a-ef02-4cdb-bbce-aed40314a6f4}
+    Tag             = "tripod_ok"
+)
+ConditionTagNotRaisedInUnit_tripod_ok_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_tripod_ok_1
+    DescriptorId    = GUID:{752fdce3-ba47-4525-8c50-cc446cf9dc91}
+)
+ConditionTagRaisedInUnit_Bailed_Out_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{5b5afed9-552e-4054-9b33-1d27407094d9}
+    Tag             = "Bailed_Out"
+)
+ConditionTagRaisedInUnit_xp_elite_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{e91f6584-4df2-4e31-93e9-60f4b36c4d83}
+    Tag             = "xp_elite"
+)
+ConditionTagRaisedInUnit_xp_regular_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{fe9972a2-f54e-4ac0-ac7b-e1f90a12b8b6}
+    Tag             = "xp_regular"
+)
+ConditionTagRaisedInUnit_xp_veteran_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{f6e3a7b7-473a-40e2-8e67-a99e8c68d0a8}
+    Tag             = "xp_veteran"
+)
+ConditionTagNotRaisedInUnit_IFV_ok_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_IFV_ok_1
+    DescriptorId    = GUID:{d02fd01f-e8cd-45fd-9af7-bc29611b5c6d}
+)
+ConditionTagNotRaisedInUnit_Panique_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Panique_1
+    DescriptorId    = GUID:{98a1f046-aa7e-40dd-a112-7bcb5ebfebc2}
+)
+ConditionTagNotRaisedInUnit_RadioJammed_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_RadioJammed_1
+    DescriptorId    = GUID:{002b4d16-9040-49ff-95af-d7ac89bdf0a7}
+)
+
+ConditionTagRaisedInUnit_RadioJammed is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{198c1719-3072-49c8-a06c-ffee56edefa9}
+    Tag = "RadioJammed"
+)
+
+ConditionTagNotRaisedInUnit_RadioJammed is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_RadioJammed
+    DescriptorId = GUID:{8707e750-7176-4a05-a893-52af1e430125}
+)
+
+ConditionTagRaisedInUnit_RadioJammed_gsr is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{a947b38c-36cd-4f47-8afd-75ff9bb27055}
+    Tag = "RadioJammed_gsr"
+)
+
+ConditionTagNotRaisedInUnit_RadioJammed_gsr is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_RadioJammed_gsr
+    DescriptorId = GUID:{533a30c9-fcb1-468d-a18e-31a2efbcf789}
+)
+ConditionTagNotRaisedInUnit_Retraite_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_Retraite_1
+    DescriptorId    = GUID:{da8fa7cf-7727-48e9-925e-ffb74e0c94c0}
+)
+ConditionTagNotRaisedInUnit_choc_ok_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_choc_ok_1
+    DescriptorId    = GUID:{c03f56e5-2fb9-4eaa-a88f-e8a04020a0d7}
+)
+ConditionTagNotRaisedInUnit_reserviste_immune_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_reserviste_immune_1
+    DescriptorId    = GUID:{c15662e0-5e4a-4f97-8970-76c84c739398}
+)
+ConditionTagNotRaisedInUnit_sigint_close_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_sigint_close_1
+    DescriptorId    = GUID:{197d6af0-7b04-4960-aa5f-351ce53a8157}
+)
+ConditionTagRaisedInUnit_sigint_close_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{105c367b-473c-49ec-b088-78a8cc7b215c}
+    Tag = "sigint_close"
+)
+ConditionTagNotRaisedInUnit_sigint_ok_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_sigint_ok_1
+    DescriptorId    = GUID:{4ffb1486-4921-4e1d-b1a8-8af5fb2777f6}
+)
+ConditionTagNotRaisedInUnit_snipe_ok_1 is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_snipe_ok_1
+    DescriptorId    = GUID:{815f3c8e-89c1-4537-888b-0df4a15f7956}
+)
+ConditionTagNotRaisedInUnit_snipe_ok is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_snipe_ok
+    DescriptorId    = GUID:{38566e49-7df6-44ff-a7a7-956e516dde12}
+)
+
+ConditionInMovement is TConditionInMovement
+(
+    DescriptorId = GUID:{91ef51ae-d041-4e75-ae33-40e444f90eab}
+)
+
+ConditionNotInMovement is TConditionNot
+(
+    ConditionToInverse = ConditionInMovement
+    DescriptorId = GUID:{959966e6-de27-4d31-b6de-4bd51244d355}
+)
+
+ConditionTimeAfterShot_15000 is TConditionTimeAfterShot
+(
+    DescriptorId = GUID:{d9bd5d8f-487e-4bc1-a986-3c2beeedbbfe}
+    Duration = 15
+)
+
+ConditionTimeAfterShot_30000 is TConditionTimeAfterShot
+(
+    DescriptorId    = GUID:{2ad1563b-3eb6-41cb-b14f-b7161490ba5c}
+    Duration        = 30.00
+)
+ConditionTagNotRaisedInUnit_EW_Block is TConditionNot
+(
+    ConditionToInverse = ConditionTagRaisedInUnit_EW_Block
+    DescriptorId    = GUID:{e6b12968-41e3-41c1-b207-8ce542ac2b0c}
+)
+ConditionTagRaisedInUnit_EW_OK is TConditionTagRaisedInUnit
+(
+    DescriptorId    = GUID:{4c2fcda0-0243-46e7-bdf6-5c531aaf2ccc}
+    Tag             = "EW_OK"
+)
+
+ConditionTagRaisedInUnit_IFV_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{ef62d868-ed0b-4820-8a9d-3f40ff59f845}
+    Tag = "IFV_ok"
+)
+
+ConditionTagRaisedInUnit_EW_Block is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{33b851b3-366b-4deb-8a23-e4bd6bebdc04}
+    Tag = "EW_Block"
+)
+
+ConditionTagRaisedInUnit_RadioJammed_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{5a306dc2-0faf-4ff6-8bd2-6776f63a6660}
+    Tag = "RadioJammed"
+)
+
+ConditionTagRaisedInUnit_sigint_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{43ac2ece-9053-45ae-b169-173daf9c1017}
+    Tag = "sigint_ok"
+)
+
+ConditionTagRaisedInUnit_reserviste_immune_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{15f5d1da-6f8a-401e-946b-01627f8e1934}
+    Tag = "reserviste_immune"
+)
+
+ConditionTagRaisedInUnit_choc_ok_1 is TConditionTagRaisedInUnit
+(
+    DescriptorId = GUID:{c7d1fa82-e3ae-4f9e-953f-eef9a02f6bdc}
+    Tag = "choc_ok"
+)

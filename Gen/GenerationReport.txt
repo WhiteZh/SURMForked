@@ -1,0 +1,4 @@
+--- Generation times (total: 0.287062 s) --
+                  Read catalog: 0.181 s
+                        Assets: 0.098 s
+                         Packs: 0.008 s

@@ -1,0 +1,11 @@
+export AirplaneConstantesWargame is TAirplaneConstantesModernWarfareDescriptor
+(
+    EvacuationAltitudeGRU  = 2000
+
+    TempsEntreDeuxDecollagesEnSecondes = 0.2
+
+    UtiliserArmesPendantEvac = true
+
+    FrontLandingGearMeshNodeName = "train_avant"
+    BackLandingGearMeshNodeName = "train_arriere"
+)

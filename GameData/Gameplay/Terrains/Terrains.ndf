@@ -1,0 +1,386 @@
+
+Wreck				  is 0x00120000
+Crater				  is 0x00140000
+
+unnamed TGameplayTerrainsRegistration
+(
+    Terrains =
+    [
+        TGameplayTerrain
+        (
+            Name = 'DefaultTerrain'
+		    BloqueAmphibie = false
+		    BloqueAtterrissage = false
+		    BloqueInfanterie = false
+		    BloqueVehicule = false
+		    BloqueVision = false
+		    DebugColor = RGBA[0, 0, 0, 255]
+		    DissimulationModifierGroundAir = 0
+		    DissimulationModifierGroundGround = 0
+		    HeightInMeters = 0
+		    InflammabilityProbability = 0.05//allows direct hits // no longer needed as we use IgnoreInflammabilityConditions in the ammo descriptor
+		    ConcealmentBonus = 1
+		    TerrainType = ~/ETerrainType/Default
+		    AuthorizeNearGroundFlying = true
+        ),
+        TGameplayTerrain
+        (
+            Name = 'ForetDense'
+		    BloqueAmphibie = true
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = false
+		    BloqueVehicule = true
+		    BloqueVision = true
+		    DamageModifierPerFamilyAndResistance =
+		    MAP [
+		            (DamageFamily_he, MAP [(ResistanceFamily_infanterie,0.6)]),
+		            (DamageFamily_fmballe, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_balledca, MAP [(ResistanceFamily_infanterie,0.5)]),
+		        ]
+		    DebugColor = RGBA[2, 106, 2, 255]
+		    DissimulationModifierGroundAir = 2.92 * 20
+		    DissimulationModifierGroundGround = 2.92 * 24
+		    HeightInMeters = 11
+		    InflammabilityProbability = 0.8
+		    ConcealmentBonus = 4.5
+		    TerrainType = ~/ETerrainType/ForetDense
+		    AuthorizeNearGroundFlying = false
+        ),
+        TGameplayTerrain
+        (
+            Name = 'ForetLegere'
+		    BloqueAmphibie = false
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = false
+		    BloqueVehicule = false
+		    BloqueVision = true
+		    DamageModifierPerFamilyAndResistance =
+		    MAP [
+		            (DamageFamily_he, MAP [(ResistanceFamily_infanterie,0.55)]),
+		            (DamageFamily_he_autocanon, MAP [(ResistanceFamily_infanterie,0.55)]),
+		            (DamageFamily_superhe, MAP [(ResistanceFamily_infanterie,0.55)]),
+		            (DamageFamily_balle, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_balledca, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_howz, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_howz_ab, MAP [(ResistanceFamily_infanterie,0.85)]),
+		            (DamageFamily_howz_bombe, MAP [(ResistanceFamily_infanterie,0.5)]),
+					(DamageFamily_bombe, MAP [(ResistanceFamily_infanterie,1.0)]),
+		            (DamageFamily_fmballe, MAP [(ResistanceFamily_infanterie,0.5)]),
+					(DamageFamily_pmballe, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_roquette_ap, MAP [(ResistanceFamily_infanterie,0.5)]),
+					(DamageFamily_roquette, MAP [(ResistanceFamily_infanterie,1.0)]),
+					(DamageFamily_flamme, MAP [(ResistanceFamily_infanterie,1.75)]),
+					(DamageFamily_cluster_ap, MAP [(ResistanceFamily_infanterie,0.5)]),
+					(DamageFamily_artillerie, MAP [(ResistanceFamily_infanterie,0.9)]),
+		        ]
+		    DebugColor = RGBA[70, 252, 70, 255]
+		    DissimulationModifierGroundAir = 200
+		    DissimulationModifierGroundGround = 200
+		    HeightInMeters = 12
+		    InflammabilityProbability = 0.6
+		    ConcealmentBonus = 6.0
+		    //~~~~~~~~
+		    TerrainType = ~/ETerrainType/ForetLegere
+		    AuthorizeNearGroundFlying = false
+        ),
+        TGameplayTerrain
+        (
+            Name = 'PetitBatiment'
+		    BloqueAmphibie = true
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = true
+		    BloqueVehicule = true
+		    BloqueVision = false
+		    DamageModifierPerFamilyAndResistance =
+		    MAP [
+		            (DamageFamily_he, MAP [(ResistanceFamily_infanterie,0.35)]),
+		            (DamageFamily_he_autocanon, MAP [(ResistanceFamily_infanterie,0.4)]),
+		            (DamageFamily_superhe, MAP [(ResistanceFamily_infanterie,0.4)]),
+					(DamageFamily_bombe, MAP [(ResistanceFamily_infanterie,1.0)]),
+		            (DamageFamily_balle, MAP [(ResistanceFamily_infanterie,0.2)]),
+		            (DamageFamily_balledca, MAP [(ResistanceFamily_infanterie,0.4)]),
+		            (DamageFamily_howz, MAP [(ResistanceFamily_infanterie,0.35)]),
+		            (DamageFamily_howz_ab, MAP [(ResistanceFamily_infanterie,0.12)]),
+		            (DamageFamily_howz_bombe, MAP [(ResistanceFamily_infanterie,0.35)]),
+		            (DamageFamily_fmballe, MAP [(ResistanceFamily_infanterie,0.2)]),
+					(DamageFamily_pmballe, MAP [(ResistanceFamily_infanterie,0.2)]),
+		            // (DamageFamily_cac, MAP [(ResistanceFamily_infanterie,0.85)]),
+		            (DamageFamily_roquette_ap, MAP [(ResistanceFamily_infanterie,0.35)]),
+					(DamageFamily_roquette, MAP [(ResistanceFamily_infanterie,1.8)]),
+					(DamageFamily_flamme, MAP [(ResistanceFamily_infanterie,1.3)]),
+					(DamageFamily_cluster_ap, MAP [(ResistanceFamily_infanterie,0.15)]),
+					(DamageFamily_artillerie, MAP [(ResistanceFamily_infanterie,0.35)]),
+		        ]
+		    DebugColor = RGBA[0, 0, 0, 255]
+		    DissimulationModifierGroundAir = 2.92 * 1000
+		    DissimulationModifierGroundGround = 2.92 * 1000
+		    HeightInMeters = 8
+		    InflammabilityProbability = 0.2
+		    ConcealmentBonus = 9.0
+		    //~~~~~~~~
+		    TerrainType = ~/ETerrainType/PetitBatiment
+		    AuthorizeNearGroundFlying = true
+        ),
+        TGameplayTerrain
+        (
+            Name = 'Batiment'
+		    BloqueAmphibie = true
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = true
+		    BloqueVehicule = true
+		    BloqueVision = true
+		    DamageModifierPerFamilyAndResistance =
+		    MAP [
+		            (DamageFamily_he, MAP [(ResistanceFamily_infanterie,0.22)]),
+		            (DamageFamily_he_autocanon, MAP [(ResistanceFamily_infanterie,0.25)]),
+		            (DamageFamily_superhe, MAP [(ResistanceFamily_infanterie,0.25)]),
+					(DamageFamily_bombe, MAP [(ResistanceFamily_infanterie,1.0)]),
+		            (DamageFamily_balle, MAP [(ResistanceFamily_infanterie,0.14)]),
+		            (DamageFamily_balledca, MAP [(ResistanceFamily_infanterie,0.25)]),
+		            (DamageFamily_howz, MAP [(ResistanceFamily_infanterie,0.2)]),
+		            (DamageFamily_howz_ab, MAP [(ResistanceFamily_infanterie,0.05)]),
+		            (DamageFamily_howz_bombe, MAP [(ResistanceFamily_infanterie,0.2)]),
+		            (DamageFamily_fmballe, MAP [(ResistanceFamily_infanterie,0.13)]),
+					(DamageFamily_pmballe, MAP [(ResistanceFamily_infanterie,0.13)]),
+		            // (DamageFamily_cac, MAP [(ResistanceFamily_infanterie,0.85)]),
+		            (DamageFamily_roquette_ap, MAP [(ResistanceFamily_infanterie,0.2)]),
+					(DamageFamily_roquette, MAP [(ResistanceFamily_infanterie,1.4)]),
+					(DamageFamily_flamme, MAP [(ResistanceFamily_infanterie,1.1)]),
+					(DamageFamily_cluster_ap, MAP [(ResistanceFamily_infanterie,0.05)]),
+					(DamageFamily_artillerie, MAP [(ResistanceFamily_infanterie,0.1)]),
+					//(DamageFamily_suppress, MAP [(ResistanceFamily_infanterie,4.0)]), //experiment to make infantry in buildings easier to suppress
+		        ]
+		    DebugColor = RGBA[0, 0, 0, 255]
+		    DissimulationModifierGroundAir = 2.92 * 1000
+		    DissimulationModifierGroundGround = 2.92 * 1000
+		    HeightInMeters = 8
+		    InflammabilityProbability = 0.2
+		    ConcealmentBonus = 9.0
+		    //~~~~~~~~
+		    TerrainType = ~/ETerrainType/Batiment
+		    AuthorizeNearGroundFlying = true
+        ),
+        TGameplayTerrain
+        (
+            Name = 'Ruin'
+		    BloqueAmphibie = true
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = false
+		    BloqueVehicule = true
+		    BloqueVision = true
+		    DamageModifierPerFamilyAndResistance =
+		    MAP [
+		            (DamageFamily_he, MAP [(ResistanceFamily_infanterie,0.45)]),
+		            (DamageFamily_he_autocanon, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_superhe, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_balle, MAP [(ResistanceFamily_infanterie,0.25)]),
+		            (DamageFamily_balledca, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_howz, MAP [(ResistanceFamily_infanterie,0.65)]),
+		            (DamageFamily_howz_ab, MAP [(ResistanceFamily_infanterie,0.25)]),
+		            (DamageFamily_howz_bombe, MAP [(ResistanceFamily_infanterie,0.65)]),
+					(DamageFamily_bombe, MAP [(ResistanceFamily_infanterie,1.0)]),
+		            (DamageFamily_fmballe, MAP [(ResistanceFamily_infanterie,0.25)]),
+					(DamageFamily_pmballe, MAP [(ResistanceFamily_infanterie,0.25)]),
+		            // (DamageFamily_cac, MAP [(ResistanceFamily_infanterie,0.85)]), //unused damage type
+		            (DamageFamily_roquette_ap, MAP [(ResistanceFamily_infanterie,0.45)]),
+					(DamageFamily_roquette, MAP [(ResistanceFamily_infanterie,1.0)]),
+					(DamageFamily_flamme, MAP [(ResistanceFamily_infanterie,0.8)]),
+					(DamageFamily_cluster_ap, MAP [(ResistanceFamily_infanterie,0.5)]),
+					(DamageFamily_artillerie, MAP [(ResistanceFamily_infanterie,0.6)]),
+					//(DamageFamily_suppress, MAP [(ResistanceFamily_infanterie,4.0)]), //experiment to make infantry in buildings easier to suppress (now seems dumb)
+		        ]
+		    DebugColor = RGBA[0, 6, 200, 255]
+		    DissimulationModifierGroundAir = 2.92 * 300
+		    DissimulationModifierGroundGround = 2.92 * 300
+		    HeightInMeters = 4
+		    InflammabilityProbability = 0.2
+		    ConcealmentBonus = 4.75
+		    //~~~~~~~~
+		    TerrainType = ~/ETerrainType/Ruin
+		    AuthorizeNearGroundFlying = true
+        ),
+
+        TGameplayTerrain
+        (
+            Name = 'Bloqueur'
+		    BloqueAmphibie = true
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = true
+		    BloqueVehicule = true
+		    BloqueVision = false
+		    DebugColor = RGBA[0, 0, 0, 255]
+		    DissimulationModifierGroundAir = 0
+		    DissimulationModifierGroundGround = 0
+		    HeightInMeters = 0
+		    InflammabilityProbability = 0
+		    ConcealmentBonus = 1
+		    TerrainType = ~/ETerrainType/Bloqueur
+		    AuthorizeNearGroundFlying = true
+        ),
+
+        TGameplayTerrain
+        (
+            Name = 'EauPeuProfonde'
+		    BloqueAmphibie = false
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = true
+		    BloqueVehicule = true
+		    BloqueVision = false
+		    DebugColor = RGBA[16, 228, 228, 255]
+		    DissimulationModifierGroundAir = 0
+		    DissimulationModifierGroundGround = 0
+		    HeightInMeters = 0
+		    InflammabilityProbability = 0
+		    ConcealmentBonus = 1
+		    TerrainType = ~/ETerrainType/EauPeuProfonde
+		    AuthorizeNearGroundFlying = true
+        ),
+
+        TGameplayTerrain
+        (
+            Name = 'Rocher'
+		    BloqueAmphibie = true
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = true
+		    BloqueVehicule = true
+		    BloqueVision = false
+		    DebugColor = RGBA[186, 247, 200, 255]
+		    DissimulationModifierGroundAir = 0
+		    DissimulationModifierGroundGround = 0
+		    HeightInMeters = 0
+		    InflammabilityProbability = 0.1
+		    ConcealmentBonus = 1
+		    TerrainType = ~/ETerrainType/Rocher
+		    AuthorizeNearGroundFlying = true
+        ),
+
+        TGameplayTerrain
+        (
+            Name = 'Wreck'
+		    BloqueAmphibie = false
+		    BloqueAtterrissage = false
+		    BloqueInfanterie = false
+		    BloqueVehicule = false
+		    BloqueVision = true
+			DamageModifierPerFamilyAndResistance =
+		    MAP [
+		            (DamageFamily_he, MAP [(ResistanceFamily_infanterie,0.25)]),
+		            (DamageFamily_he_autocanon, MAP [(ResistanceFamily_infanterie,0.1)]),
+		            (DamageFamily_superhe, MAP [(ResistanceFamily_infanterie,0.25)]),
+		            (DamageFamily_balle, MAP [(ResistanceFamily_infanterie,0.2)]),
+		            (DamageFamily_balledca, MAP [(ResistanceFamily_infanterie,0.4)]),
+		            (DamageFamily_howz, MAP [(ResistanceFamily_infanterie,0.5)]),
+		            (DamageFamily_howz_ab, MAP [(ResistanceFamily_infanterie,0.85)]),
+		            (DamageFamily_howz_bombe, MAP [(ResistanceFamily_infanterie,0.5)]),
+					(DamageFamily_bombe, MAP [(ResistanceFamily_infanterie,1.0)]),
+		            (DamageFamily_fmballe, MAP [(ResistanceFamily_infanterie,0.1)]),
+					(DamageFamily_pmballe, MAP [(ResistanceFamily_infanterie,0.1)]),
+		            // (DamageFamily_cac, MAP [(ResistanceFamily_infanterie,0.85)]),
+		            (DamageFamily_roquette_ap, MAP [(ResistanceFamily_infanterie,0.25)]),
+					(DamageFamily_roquette, MAP [(ResistanceFamily_infanterie,1.0)]),
+					(DamageFamily_flamme, MAP [(ResistanceFamily_infanterie,1.0)]),
+					(DamageFamily_cluster_ap, MAP [(ResistanceFamily_infanterie,0.8)]),
+					(DamageFamily_artillerie, MAP [(ResistanceFamily_infanterie,0.6)]),
+		        ]
+		    DebugColor = RGBA[128, 128, 128, 255]
+		    DissimulationModifierGroundAir = 60
+		    DissimulationModifierGroundGround = 55
+		    HeightInMeters = 1.5
+		    InflammabilityProbability = 0.2
+		    ConcealmentBonus = 4.75
+		    TerrainType = Wreck
+		    AuthorizeNearGroundFlying = true
+        ),
+
+        TGameplayTerrain
+        (
+            Name = 'Crater'
+		    BloqueAmphibie = false
+		    BloqueAtterrissage = false
+		    BloqueInfanterie = false
+		    BloqueVehicule = false
+		    BloqueVision = false
+			DamageModifierPerFamilyAndResistance =
+		    MAP [
+		            (DamageFamily_he, MAP [(ResistanceFamily_infanterie,0.55)]),
+		            (DamageFamily_he_autocanon, MAP [(ResistanceFamily_infanterie,0.55)]),
+		            (DamageFamily_superhe, MAP [(ResistanceFamily_infanterie,0.55)]),
+		            (DamageFamily_balle, MAP [(ResistanceFamily_infanterie,0.45)]),
+		            (DamageFamily_balledca, MAP [(ResistanceFamily_infanterie,0.55)]),
+		            (DamageFamily_howz, MAP [(ResistanceFamily_infanterie,0.65)]),
+		            (DamageFamily_howz_bombe, MAP [(ResistanceFamily_infanterie,0.65)]),
+		            (DamageFamily_howz_ab, MAP [(ResistanceFamily_infanterie,0.9)]),
+					(DamageFamily_bombe, MAP [(ResistanceFamily_infanterie,1.0)]),
+		            (DamageFamily_fmballe, MAP [(ResistanceFamily_infanterie,0.45)]),
+					(DamageFamily_pmballe, MAP [(ResistanceFamily_infanterie,0.45)]),
+		            // (DamageFamily_cac, MAP [(ResistanceFamily_infanterie,0.85)]), //unused damage type
+		            (DamageFamily_roquette_ap, MAP [(ResistanceFamily_infanterie,0.55)]),
+					(DamageFamily_roquette, MAP [(ResistanceFamily_infanterie,1.0)]),
+					(DamageFamily_flamme, MAP [(ResistanceFamily_infanterie,1.0)]),
+					(DamageFamily_cluster_ap, MAP [(ResistanceFamily_infanterie,1.0)]),
+					(DamageFamily_artillerie, MAP [(ResistanceFamily_infanterie,0.6)]),
+					//(DamageFamily_suppress, MAP [(ResistanceFamily_infanterie,4.0)]), //experiment to make infantry in buildings easier to suppress (now seems dumb)
+		        ]
+		    DebugColor = RGBA[128, 128, 128, 255]
+		    DissimulationModifierGroundAir = 0
+		    DissimulationModifierGroundGround = 0
+		    HeightInMeters = 1
+		    InflammabilityProbability = 0.05
+		    ConcealmentBonus = 4.75
+		    TerrainType = Crater
+		    AuthorizeNearGroundFlying = true
+        ),
+        TGameplayTerrain
+        (
+            Name = 'MediumSmoke'
+		    BloqueAmphibie = false
+		    BloqueAtterrissage = false
+		    BloqueInfanterie = false
+		    BloqueVehicule = false
+		    BloqueVision = false
+		    DebugColor = RGBA[156, 156, 156, 255]
+		    DissimulationModifierGroundAir = 1000
+		    DissimulationModifierGroundGround = 1000
+		    HeightInMeters = 25
+		    InflammabilityProbability = 0
+		    ConcealmentBonus = 5.0
+		    TerrainType = ~/ETerrainType/MediumSmoke
+		    AuthorizeNearGroundFlying = true
+        ),
+        TGameplayTerrain
+        (
+            Name = 'EauProfonde'
+		    BloqueAmphibie = false
+		    BloqueAtterrissage = true
+		    BloqueInfanterie = true
+		    BloqueVehicule = true
+		    BloqueVision = false
+		    DebugColor = RGBA[16, 187, 187, 255]
+		    DissimulationModifierGroundAir = 0
+		    DissimulationModifierGroundGround = 0
+		    HeightInMeters = 0
+		    InflammabilityProbability = 0
+		    ConcealmentBonus = 1
+		    //~~~~~~~~
+		    TerrainType = ~/ETerrainType/EauProfonde
+		    AuthorizeNearGroundFlying = true
+        ),
+        TGameplayTerrain
+        (
+            Name = 'BloqueConstruction'
+		    BloqueAmphibie = false
+		    BloqueAtterrissage = false
+		    BloqueInfanterie = false
+		    BloqueVehicule = false
+		    BloqueVision = false
+		    DebugColor = RGBA[100, 100, 100, 100]
+		    DissimulationModifierGroundAir = 0
+		    DissimulationModifierGroundGround = 0
+		    HeightInMeters = 0
+		    InflammabilityProbability = 0
+		    ConcealmentBonus = 1
+		    TerrainType = ~/ETerrainType/BloqueConstruction
+		    AuthorizeNearGroundFlying = true
+        ),
+    ]
+)

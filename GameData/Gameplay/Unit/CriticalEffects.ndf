@@ -1,0 +1,4141 @@
+export CriticalEffectModule_Vehicule_Arme             is TemplateCriticalEffectModule_GroundUnit()
+export CriticalEffectModule_Vehicule_ArmeSansTourelle is TemplateCriticalEffectModule_GroundUnit( PackEffetCritique = PackEffetCritique_VehiculeSansTourelle )
+export CriticalEffectModule_Vehicule_NonArme          is TemplateCriticalEffectModule_GroundUnit( PackEffetCritique = PackEffetCritique_VehiculeNonArme )
+export CriticalEffectModule_Helico_NonArme            is TemplateCriticalEffectModule_GroundUnit( PackEffetCritique = PackEffetCritique_HelicoNonArme )
+export CriticalEffectModule_Helico_Arme               is TemplateCriticalEffectModule_GroundUnit( PackEffetCritique = PackEffetCritique_HelicoArme )
+export CriticalEffectModule_Infanterie                is TCriticalEffectModuleDescriptor ( Bounds = (1,10) )
+
+
+export CriticalEffectModule_Airplane is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        AirplaneCriticalEffect_WingRippedOff(Roll = (1,75)),   //Wing ripped off -> Death
+		AirplaneCriticalEffect_EngineDamaged(Roll = (76,100)),   //Engine damaged -> Loss 2 HP
+    ]
+
+    EffectsOnSides =
+    [
+        AirplaneCriticalEffect_WingRippedOff(Roll = (1,75)),   //Wing ripped off -> Death
+		AirplaneCriticalEffect_EngineDamaged(Roll = (76,100)),   //Engine damaged -> Loss 2 HP
+    ]
+
+    EffectsOnRear =
+    [
+        AirplaneCriticalEffect_WingRippedOff(Roll = (1,75)),   //Wing ripped off -> Death
+		AirplaneCriticalEffect_EngineDamaged(Roll = (76,100)),   //Engine damaged -> Loss 2 HP
+    ]
+	
+	EffectsOnTop =
+    [
+        AirplaneCriticalEffect_WingRippedOff(Roll = (1,75)),   //Wing ripped off -> Death
+		AirplaneCriticalEffect_EngineDamaged(Roll = (76,100)),   //Engine damaged -> Loss 2 HP
+	]
+)
+
+export CriticalEffectModule_apc is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(31,75)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(31,75)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,83)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(31,75)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+		]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+        CriticalEffect_TransmissionDestroyed(Roll=(55,62)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(63,70)), // Transmission endommagée -> 50% vitesse
+		//CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(75,85)), // we won't really deal with the limited turrets
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,100) ), // gunner vulnerable
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+		CriticalEffect_GunJammed(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,20)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(21,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,18)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(19,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,20)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(21,23)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(24,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_apc_turret is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,83)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(31,75)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+		]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+        CriticalEffect_TransmissionDestroyed(Roll=(55,62)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(63,70)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,52)),
+		CriticalEffect_TurretStuck(Roll=(53,61)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(75,85)), // we won't really deal with the limited turrets
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,100) ), // gunner vulnerable
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+		CriticalEffect_GunJammed(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,54)),
+		CriticalEffect_TurretStuck(Roll=(55,65)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,20)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(21,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,18)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(19,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(21,23)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(24,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_apc_unarmed is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,83)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+		]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(75,85)), // we won't really deal with the limited turrets
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,100) ), // gunner vulnerable
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+		CriticalEffect_GunJammed(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,20)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(21,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,18)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(19,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,20)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(21,23)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(24,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_apc_wheeled is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(31,75)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(31,75)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,83)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(31,75)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+		]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+        CriticalEffect_TransmissionDestroyed(Roll=(55,62)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(63,70)), // Transmission endommagée -> 50% vitesse
+		//CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(75,85)), // we won't really deal with the limited turrets
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,100) ), // gunner vulnerable
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+		CriticalEffect_GunJammed(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,20)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(21,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,18)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(19,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,15)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunnerKilled(Roll=(7,20)), // Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(21,23)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(24,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_armed_truck is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,83)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+		]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,51)), 
+        CriticalEffect_GunJammed(Roll=(52,59)), 
+		CriticalEffect_DriverKilled(Roll=(60,64)),
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(75,85)), // we won't really deal with the limited turrets
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,100) ), // gunner vulnerable
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+		CriticalEffect_GunJammed(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(7,20)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(21,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,21)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_Bounce(Roll=(7,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(15,23)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(24,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_basic_ifv is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_Bounce(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,24)),
+        CriticalEffect_TransmissionDamaged(Roll=(25,27)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(28,100)), // BOUNCE
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_Bounce(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+	]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,10)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(8,100)), // BOUNCE
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,20)),
+        CriticalEffect_BailedOut(Roll=(21,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_CommanderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_CommanderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_CommanderKilled(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_Bounce(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,24)),
+        CriticalEffect_TransmissionDamaged(Roll=(25,27)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(28,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_Bounce(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,10)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+	]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(8,100)), // BOUNCE
+	]
+)
+
+export CriticalEffectModule_btr is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,83)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+	]
+
+    EffectsOnTop =
+	[
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+		]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(75,85)), // we won't really deal with the limited turrets
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,100) ), // gunner vulnerable
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,10)),
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+		CriticalEffect_GunJammed(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_ShooterKilled(Roll=(91,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_Bounce(Roll=(21,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,18)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(19,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,20)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(21,23)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(24,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_CrewServed is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        CriticalEffect_GunJammed(Roll=(30,55)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_CrewKO(Roll=(56,85)),// Shooter KO -> Armes stop 10sec
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_GunJammed(Roll=(30,55)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_CrewKO(Roll=(56,85)),// Shooter KO -> Armes stop 10sec
+    ]
+
+    EffectsOnRear =
+    [
+        CriticalEffect_GunJammed(Roll=(30,55)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_CrewKO(Roll=(56,85)),// Shooter KO -> Armes stop 10sec
+    ]
+
+    EffectsOnTop =
+    [
+        CriticalEffect_GunJammed(Roll=(30,55)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_CrewKO(Roll=(56,85)),// Shooter KO -> Armes stop 10sec
+    ]
+
+    PierceEffectsOnFront =
+    [
+    ]
+
+    PierceEffectsOnSides =
+    [
+    ]
+
+    PierceEffectsOnRear =
+    [
+    ]
+
+    PierceEffectsOnTop =
+    [
+    ]
+
+    RicochetEffectsOnFront =
+    [
+    ]
+
+    RicochetEffectsOnSides =
+    [
+    ]
+
+    RicochetEffectsOnRear =
+    [
+	]
+    RicochetEffectsOnTop = 
+	[
+	]
+)
+
+export CriticalEffectModule_Helico is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+//had it as turbine engine failue but that doesn't work HelicoCriticalEffect_Turbine_Engine_Failure HelicoCriticalEffect_TailRotorDamaged
+    EffectsOnFront =
+    [
+        //CriticalEffect_CrewPanicked(Roll = (1,100)), crashes the game
+        HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (16,100)),
+    ]
+
+    EffectsOnSides =
+    [
+        //CriticalEffect_CrewPanicked(Roll = (1,100)),
+        HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (16,100)),
+    ]
+
+    EffectsOnRear =
+    [
+        //CriticalEffect_CrewPanicked(Roll = (1,15)),
+        HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (16,100)),
+    ]
+
+    EffectsOnTop = 
+	[
+        //CriticalEffect_CrewPanicked(Roll = (1,15)),
+        HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (16,100)), 
+	]
+
+    PierceEffectsOnFront = []
+
+    PierceEffectsOnSides = []
+
+    PierceEffectsOnRear = []
+
+    PierceEffectsOnTop = []
+
+    RicochetEffectsOnFront = []
+
+    RicochetEffectsOnSides = []
+
+    RicochetEffectsOnRear = []
+
+    RicochetEffectsOnTop = []
+)
+
+
+export CriticalEffectModule_Helico_Unarmed is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+
+        HelicoCriticalEffect_HUD(Roll = (1,5)),
+        HelicoCriticalEffect_CrewInjured(Roll = (6,10)),
+        HelicoCriticalEffect_MainRotorDamaged(Roll = (16,20)),
+        HelicoCriticalEffect_TailRotorDamaged(Roll = (21,27)),
+        HelicoCriticalEffect_turbineOnFire(Roll = (27,40)),
+        HelicoCriticalEffect_FuelTankOnFire(Roll = (41,45)),
+        HelicoCriticalEffect_FuelTankLeaking(Roll = (46,50)),
+        //HelicoCriticalEffect_WeaponsJammed(Roll = (51,55)),
+        HelicoCriticalEffect_Hydraulic_Fluid_Fire(Roll = (56,60)),
+        HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (61,100)),
+
+
+    ]
+
+    EffectsOnSides =
+    [
+
+        HelicoCriticalEffect_HUD(Roll = (1,5)),
+        HelicoCriticalEffect_CrewInjured(Roll = (6,10)),
+        HelicoCriticalEffect_MainRotorDamaged(Roll = (16,20)),
+        HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (21,27)),
+        HelicoCriticalEffect_turbineOnFire(Roll = (27,60)),
+        HelicoCriticalEffect_FuelTankOnFire(Roll = (61,65)),
+        HelicoCriticalEffect_FuelTankLeaking(Roll = (66,70)),
+        //HelicoCriticalEffect_WeaponsJammed(Roll = (71,75)),
+        HelicoCriticalEffect_Hydraulic_Fluid_Fire(Roll = (76,80)),
+        HelicoCriticalEffect_TailRotorDamaged(Roll = (81,100)),
+
+
+    ]
+
+    EffectsOnRear =
+    [
+
+        HelicoCriticalEffect_HUD(Roll = (1,5)),
+        HelicoCriticalEffect_CrewInjured(Roll = (6,10)),
+        HelicoCriticalEffect_MainRotorDamaged(Roll = (16,20)),
+        HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (21,27)),
+        HelicoCriticalEffect_turbineOnFire(Roll = (27,40)),
+        HelicoCriticalEffect_FuelTankOnFire(Roll = (41,45)),
+        HelicoCriticalEffect_FuelTankLeaking(Roll = (46,50)),
+        //HelicoCriticalEffect_WeaponsJammed(Roll = (51,55)),
+        HelicoCriticalEffect_Hydraulic_Fluid_Fire(Roll = (56,60)),
+        HelicoCriticalEffect_TailRotorDamaged(Roll = (61,100)),
+
+
+    ]
+
+    EffectsOnTop = 
+	[
+	
+		HelicoCriticalEffect_HUD(Roll = (1,5)),
+        HelicoCriticalEffect_CrewInjured(Roll = (6,10)),
+        HelicoCriticalEffect_MainRotorDamaged(Roll = (16,20)),
+        HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (21,27)),
+        HelicoCriticalEffect_turbineOnFire(Roll = (27,40)),
+        HelicoCriticalEffect_FuelTankOnFire(Roll = (41,45)),
+        HelicoCriticalEffect_FuelTankLeaking(Roll = (46,50)),
+        //HelicoCriticalEffect_WeaponsJammed(Roll = (51,55)),
+        HelicoCriticalEffect_Hydraulic_Fluid_Fire(Roll = (56,60)),
+        HelicoCriticalEffect_TailRotorDamaged(Roll = (61,100)),
+	
+	]
+
+    PierceEffectsOnFront = []
+    PierceEffectsOnSides = []
+    PierceEffectsOnRear = []
+    PierceEffectsOnTop = []
+
+    RicochetEffectsOnFront = []
+    RicochetEffectsOnSides = []
+    RicochetEffectsOnRear = []
+    RicochetEffectsOnTop = []
+)
+
+export CriticalEffectModule_modern_ifv is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,20)),
+        CriticalEffect_BailedOut(Roll=(21,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_CommanderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_CommanderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion_small(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_CommanderKilled(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,24)),
+        CriticalEffect_TransmissionDamaged(Roll=(25,27)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(28,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+   ]
+
+    RicochetEffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,10)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+	]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(8,100)), // BOUNCE
+	]
+)
+
+export CriticalEffectModule_modern_ifv_BMP3 is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,40)),
+        CriticalEffect_BailedOut(Roll=(41,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,30)),
+        CriticalEffect_BailedOut(Roll=(31,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_CommanderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,35)),
+        CriticalEffect_BailedOut(Roll=(36,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_CommanderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,15)),
+        CriticalEffect_BailedOut(Roll=(16,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_CommanderKilled(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,24)),
+        CriticalEffect_TransmissionDamaged(Roll=(25,27)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(28,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+   ]
+
+    RicochetEffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,10)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+	]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(8,100)), // BOUNCE
+	]
+)
+
+export CriticalEffectModule_OldArmor is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,40)),
+        CriticalEffect_BailedOut(Roll=(41,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100)), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,35)),
+        CriticalEffect_BailedOut(Roll=(36,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,45)),
+        CriticalEffect_BailedOut(Roll=(46,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,15)),
+        CriticalEffect_BailedOut(Roll=(16,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)),
+		//CriticalEffect_ShooterKilled(Roll=(1,100)),
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_Bounce(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,25)),
+		CriticalEffect_Bounce(Roll=(26,100)), // BOUNCE
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_Bounce(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+   ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+	]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(8,10)),
+		CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+	]
+)
+
+export CriticalEffectModule_OldArmor_headout is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,40)),
+        CriticalEffect_BailedOut(Roll=(41,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100)), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,35)),
+        CriticalEffect_BailedOut(Roll=(36,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+		//CriticalEffect_ShooterKilled(Roll=(1,100)),
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,45)),
+        CriticalEffect_BailedOut(Roll=(46,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,15)),
+        CriticalEffect_BailedOut(Roll=(16,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)),
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_Bounce(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(23,29)),
+		CriticalEffect_GunJammed(Roll=(30,32)),
+		CriticalEffect_Bounce(Roll=(33,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_Bounce(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(17,23)),
+		CriticalEffect_GunJammed(Roll=(24,26)),
+		CriticalEffect_Bounce(Roll=(27,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(16,22)),
+        CriticalEffect_Bounce(Roll=(23,100)), // BOUNCE
+	]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(8,18)),
+		CriticalEffect_GunJammed(Roll=(19,21)),
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+	]
+)
+
+export CriticalEffectModule_OldArmor_headout_wheeled is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,40)),
+        CriticalEffect_BailedOut(Roll=(41,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100)), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,35)),
+        CriticalEffect_BailedOut(Roll=(36,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+		//CriticalEffect_ShooterKilled(Roll=(1,100)),
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,45)),
+        CriticalEffect_BailedOut(Roll=(46,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,15)),
+        CriticalEffect_BailedOut(Roll=(16,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)),
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_Bounce(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(23,29)),
+		CriticalEffect_GunJammed(Roll=(30,32)),
+		CriticalEffect_Bounce(Roll=(33,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_Bounce(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(17,23)),
+		CriticalEffect_GunJammed(Roll=(24,26)),
+		CriticalEffect_Bounce(Roll=(27,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(16,22)),
+        CriticalEffect_Bounce(Roll=(23,100)), // BOUNCE
+	]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(8,18)),
+		CriticalEffect_GunJammed(Roll=(19,21)),
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+	]
+)
+
+export CriticalEffectModule_OldArmor_wheeled is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,40)),
+        CriticalEffect_BailedOut(Roll=(41,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100)), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,35)),
+        CriticalEffect_BailedOut(Roll=(36,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,45)),
+        CriticalEffect_BailedOut(Roll=(46,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,15)),
+        CriticalEffect_BailedOut(Roll=(16,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)),
+		//CriticalEffect_ShooterKilled(Roll=(1,100)),
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_Bounce(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,25)),
+		CriticalEffect_Bounce(Roll=(26,100)), // BOUNCE
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_Bounce(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+   ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+	]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(8,10)),
+		CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+	]
+)
+
+export CriticalEffectModule_SovArmor is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,50)), //50
+        CriticalEffect_BailedOut(Roll=(51,75)),  
+        CriticalEffect_TurretStuck(Roll=(76,86)), // Turret stuck -> no rotation tourelle //sometimes doesn't happen
+        CriticalEffect_GunJammed(Roll=(87,90)), 
+		CriticalEffect_DriverKilled(Roll=(91,95)), 
+        CriticalEffect_ShooterKilled(Roll=(96,100) ) // Crew panicked -> Deroute*) //sometimes doesn't happen
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,40)), //40
+        CriticalEffect_BailedOut(Roll=(41,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,76)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(77,86)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(87,90)),
+        CriticalEffect_DriverKilled(Roll=(91,95)), 
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,45)),//45
+        CriticalEffect_BailedOut(Roll=(46,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100))
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),//25
+        CriticalEffect_BailedOut(Roll=(26,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)),
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,25)),
+		CriticalEffect_Bounce(Roll=(26,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(8,10)),
+		CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_SovArmor_ERA is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,50)), //50
+        CriticalEffect_BailedOut(Roll=(51,75)),  
+        CriticalEffect_TurretStuck(Roll=(76,86)), // Turret stuck -> no rotation tourelle //sometimes doesn't happen
+        CriticalEffect_GunJammed(Roll=(87,90)), 
+		CriticalEffect_DriverKilled(Roll=(91,95)), 
+        CriticalEffect_ShooterKilled(Roll=(96,100) ) // Crew panicked -> Deroute*) //sometimes doesn't happen
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,40)), //40
+        CriticalEffect_BailedOut(Roll=(41,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,76)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(77,86)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(87,90)),
+        CriticalEffect_DriverKilled(Roll=(91,95)), 
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,45)),//45
+        CriticalEffect_BailedOut(Roll=(46,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100))
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),//25
+        CriticalEffect_BailedOut(Roll=(26,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)),
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,25)),
+		CriticalEffect_Bounce(Roll=(26,100)), // BOUNCE
+		CriticalEffect_ERA_hit(Roll=(6,16)), // BOUNCE
+		//CriticalEffect_ERA_hit(Roll=(6,16)), // BOUNCE
+		CriticalEffect_ERA_hit(Roll=(26,88)), // BOUNCE
+		CriticalEffect_Weakpoint(Roll=(93,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(8,10)),
+		CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_SovArmor_weakpoint is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,50)), //50
+        CriticalEffect_BailedOut(Roll=(51,75)),  
+        CriticalEffect_TurretStuck(Roll=(76,86)), // Turret stuck -> no rotation tourelle //sometimes doesn't happen
+        CriticalEffect_GunJammed(Roll=(87,90)), 
+		CriticalEffect_DriverKilled(Roll=(91,95)), 
+        CriticalEffect_ShooterKilled(Roll=(96,100) ) // Crew panicked -> Deroute*) //sometimes doesn't happen
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,40)), //40
+        CriticalEffect_BailedOut(Roll=(41,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,76)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(77,86)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(87,90)),
+        CriticalEffect_DriverKilled(Roll=(91,95)), 
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,45)),//45
+        CriticalEffect_BailedOut(Roll=(46,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100))
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),//25
+        CriticalEffect_BailedOut(Roll=(26,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)),
+    ]
+
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(23,25)),
+		CriticalEffect_Bounce(Roll=(26,88)), // BOUNCE
+		CriticalEffect_Weakpoint(Roll=(93,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(17,17)),
+		CriticalEffect_Bounce(Roll=(18,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+        CriticalEffect_Bounce(Roll=(16,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_GunJammed(Roll=(8,10)),
+		CriticalEffect_Bounce(Roll=(11,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_SupplyVehicle is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        /*CriticalEffect_AmmoExplosion(Roll=(1,40)),
+        CriticalEffect_BailedOut(Roll=(41,70)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100)),*/ // Crew panicked -> Deroute
+    ]
+
+    EffectsOnSides =
+    [
+        /*CriticalEffect_AmmoExplosion(Roll=(1,35)),
+        CriticalEffect_BailedOut(Roll=(36,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)),*/ // Loader wounded -> reload *0.5
+    ]
+
+    EffectsOnRear =
+    [
+        /*CriticalEffect_AmmoExplosion(Roll=(1,45)),
+        CriticalEffect_BailedOut(Roll=(46,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)),*/ // Loader wounded -> reload *0.5
+    ]
+
+    EffectsOnTop =
+    [
+        /*CriticalEffect_AmmoExplosion(Roll=(1,15)),
+        CriticalEffect_BailedOut(Roll=(16,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_GunJammed(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)),*/
+    ]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,80)),
+        CriticalEffect_BailedOut(Roll=(81,100)), 
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,80)),
+        CriticalEffect_BailedOut(Roll=(81,100)), 
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,80)),
+        CriticalEffect_BailedOut(Roll=(81,100)), 
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,80)),
+        CriticalEffect_BailedOut(Roll=(81,100)), 
+    ]
+
+    RicochetEffectsOnFront =
+    [
+        CriticalEffect_DriverKO(Roll=(1,2)), // Driver KO -> Full stop 10sec
+        CriticalEffect_TracksBroken(Roll=(3,12)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_Spalling(Roll=(13,18)), // Spalling -> perd 2PV
+		CriticalEffect_CrewPanicked(Roll=(19,24)),
+		CriticalEffect_Bounce(Roll=(25,100)), // BOUNCE
+    ]
+
+    RicochetEffectsOnSides =
+    [
+        CriticalEffect_DriverKO(Roll=(1,2)), // Driver KO -> Full stop 10sec
+        CriticalEffect_TracksBroken(Roll=(3,12)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_Spalling(Roll=(13,18)), // Spalling -> perd 2PV
+		CriticalEffect_CrewPanicked(Roll=(19,24)),
+		CriticalEffect_Bounce(Roll=(25,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_DriverKO(Roll=(1,2)), // Driver KO -> Full stop 10sec
+        CriticalEffect_TracksBroken(Roll=(3,12)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_Spalling(Roll=(13,18)), // Spalling -> perd 2PV
+		CriticalEffect_CrewPanicked(Roll=(19,24)),
+		CriticalEffect_Bounce(Roll=(25,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+        CriticalEffect_DriverKO(Roll=(1,2)), // Driver KO -> Full stop 10sec
+        CriticalEffect_TracksBroken(Roll=(3,12)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_Spalling(Roll=(13,18)), // Spalling -> perd 2PV
+		CriticalEffect_CrewPanicked(Roll=(19,24)),
+		CriticalEffect_Bounce(Roll=(25,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_truck is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+    ]
+
+    EffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,83)), // Transmission endommagée -> 50% vitesse
+   ]
+
+    EffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+	]
+
+    EffectsOnTop =
+	[
+        CriticalEffect_TracksBroken(Roll=(1,30)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(76,90)), // Transmission endommagée -> 50% vitesse
+		]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_BailedOut(Roll=(11,59)), 
+		CriticalEffect_DriverKilled(Roll=(60,64)),
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_BailedOut(Roll=(11,61)),
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,100) ), // gunner vulnerable
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_BailedOut(Roll=(11,54)), 
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_BailedOut(Roll=(9,65)),
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+    ]
+
+    RicochetEffectsOnFront =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(7,20)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(21,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(16,21)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_Bounce(Roll=(7,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+        CriticalEffect_TracksBroken(Roll=(1,6)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_TransmissionDamaged(Roll=(15,23)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_Bounce(Roll=(24,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_WestArmor is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+		CriticalEffect_BailedOut(Roll=(25,71)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,20)),
+        CriticalEffect_BailedOut(Roll=(21,50)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_LoaderKilled(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)), 
+    ]
+//removed a bunch of KO/panic effects because since I can't offset autocannon effects now, they happen too often I reduced other effects
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(23,29)),
+		CriticalEffect_GunJammed(Roll=(30,32)),
+		CriticalEffect_Bounce(Roll=(33,100)), // BOUNCE
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(17,23)),
+		CriticalEffect_GunJammed(Roll=(24,26)),
+		CriticalEffect_Bounce(Roll=(27,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(16,22)),
+        CriticalEffect_Bounce(Roll=(23,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(8,18)),
+		CriticalEffect_GunJammed(Roll=(19,21)),
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_WestArmor_Abrams is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+		CriticalEffect_BailedOut(Roll=(25,71)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,20)),
+        CriticalEffect_BailedOut(Roll=(21,50)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_LoaderKilled(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)), 
+    ]
+//removed a bunch of KO/panic effects because since I can't offset autocannon effects now, they happen too often I reduced other effects
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(23,29)),
+		CriticalEffect_GunJammed(Roll=(30,32)),
+		CriticalEffect_Bounce(Roll=(33,95)), // BOUNCE
+        CriticalEffect_Weakpoint(Roll=(97,100)), 
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(17,23)),
+		CriticalEffect_GunJammed(Roll=(24,26)),
+		CriticalEffect_Bounce(Roll=(27,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(16,22)),
+        CriticalEffect_Bounce(Roll=(23,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(8,18)),
+		CriticalEffect_GunJammed(Roll=(19,21)),
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_WestArmor_Challenger_mk2 is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+		CriticalEffect_BailedOut(Roll=(25,71)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,20)),
+        CriticalEffect_BailedOut(Roll=(21,50)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_LoaderKilled(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)), 
+    ]
+//removed a bunch of KO/panic effects because since I can't offset autocannon effects now, they happen too often I reduced other effects
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(23,29)),
+		CriticalEffect_GunJammed(Roll=(30,32)),
+		CriticalEffect_Bounce(Roll=(33,92)), // BOUNCE
+        CriticalEffect_Weakpoint(Roll=(95,100)), 
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(17,23)),
+		CriticalEffect_GunJammed(Roll=(24,26)),
+		CriticalEffect_Bounce(Roll=(27,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(16,22)),
+        CriticalEffect_Bounce(Roll=(23,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(8,18)),
+		CriticalEffect_GunJammed(Roll=(19,21)),
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+		]
+)
+
+export CriticalEffectModule_WestArmor_Challenger_mk3 is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+		CriticalEffect_BailedOut(Roll=(25,71)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,20)),
+        CriticalEffect_BailedOut(Roll=(21,50)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_LoaderKilled(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)), 
+    ]
+//removed a bunch of KO/panic effects because since I can't offset autocannon effects now, they happen too often I reduced other effects
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(23,29)),
+		CriticalEffect_GunJammed(Roll=(30,32)),
+		CriticalEffect_Bounce(Roll=(33,92)), // BOUNCE
+        CriticalEffect_Weakpoint(Roll=(98,100)), 
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(17,23)),
+		CriticalEffect_GunJammed(Roll=(24,26)),
+		CriticalEffect_Bounce(Roll=(27,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(16,22)),
+        CriticalEffect_Bounce(Roll=(23,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(8,18)),
+		CriticalEffect_GunJammed(Roll=(19,21)),
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+		]
+)
+
+
+export CriticalEffectModule_TestUnits is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll = (1,50)),
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll = (1,50)),
+    ]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll = (1,50)),
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll = (1,50)),
+    ]
+)
+
+
+export CriticalEffectModule_WestArmor_Leopard2 is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,100)
+
+    EffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(50,70)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(71,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+
+    ]
+
+    EffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,25)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(26,48)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_GunJammed(Roll=(49,55)),
+        CriticalEffect_TransmissionDamaged(Roll=(56,59)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+   ]
+
+    EffectsOnRear =
+    [
+		CriticalEffect_TracksBroken(Roll=(1,20)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    EffectsOnTop =
+	[
+		CriticalEffect_SightDamaged(Roll=(1,18)),
+		CriticalEffect_CompReset(Roll=(19,49)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+		CriticalEffect_GunJammed(Roll=(65,80)),
+        CriticalEffect_TransmissionDamaged(Roll=(81,84)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_SightDamaged(Roll=(85,90)), // extra chance with roof mounted sights on modern vehicles
+		CriticalEffect_CommanderKilled(Roll=(85,95)),
+	]
+
+    PierceEffectsOnFront =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,38)),
+		CriticalEffect_BailedOut(Roll=(39,71)), 
+		CriticalEffect_TurretStuck(Roll=(71,81)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(82,85)), 
+		CriticalEffect_DriverKilled(Roll=(86,90)),
+		CriticalEffect_LoaderKilled(Roll=(91,95)) , // Loader wounded -> reload *0.5
+        CriticalEffect_ShooterKilled(Roll=(96,100) ), // Crew panicked -> Deroute
+    ]
+
+    PierceEffectsOnSides =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,30)),
+        CriticalEffect_BailedOut(Roll=(31,50)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(62,71) ), // Transmission pétée -> 50% vitesse
+		CriticalEffect_TransmissionDamaged(Roll=(72,74)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(75,82)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_GunJammed(Roll=(83,85)),
+		CriticalEffect_DriverKilled(Roll=(86,90)), 
+        CriticalEffect_ShooterKilled(Roll=(91,95) ), // Crew panicked -> Deroute
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+	]
+
+    PierceEffectsOnRear =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,25)),
+        CriticalEffect_BailedOut(Roll=(26,54)), 
+		CriticalEffect_TurretStuck(Roll=(55,64)), // Turret stuck -> no rotation tourelle
+        CriticalEffect_TransmissionDestroyed(Roll=(65,82)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(83,90)), // Transmission endommagée -> 50% vitesse
+        CriticalEffect_ShooterKilled(Roll=(91,95)), 
+		CriticalEffect_LoaderKilled(Roll=(96,100)), // Loader wounded -> reload *0.5
+    ]
+
+    PierceEffectsOnTop =
+    [
+        CriticalEffect_AmmoExplosion(Roll=(1,8)),
+        CriticalEffect_BailedOut(Roll=(9,65)), 
+		CriticalEffect_TransmissionDestroyed(Roll=(66,75)), // Transmission pétée -> Full stop
+        CriticalEffect_TransmissionDamaged(Roll=(76,80)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TurretStuck(Roll=(81,90)), // Turret stuck -> no rotation tourelle
+		CriticalEffect_LoaderKilled(Roll=(91,95)), //may change to something else
+        CriticalEffect_ShooterKilled(Roll=(96,100)), 
+    ]
+//removed a bunch of KO/panic effects because since I can't offset autocannon effects now, they happen too often I reduced other effects
+    RicochetEffectsOnFront =
+    [
+		CriticalEffect_SightDamaged(Roll=(1,5)),
+		CriticalEffect_CompReset(Roll=(6,16)), //computer reset -> accuracy 0.5,would like aim time x2, aiming restart can't do those though
+        CriticalEffect_TracksBroken(Roll=(17,22)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(23,29)),
+		CriticalEffect_GunJammed(Roll=(30,32)),
+		CriticalEffect_Bounce(Roll=(33,90)), // BOUNCE
+        CriticalEffect_Weakpoint(Roll=(94,100)), 
+
+    ]
+    RicochetEffectsOnSides =
+    [
+		CriticalEffect_CompReset(Roll=(1,7)), //computer reset -> accuracy 0.5, aim time x2, aiming restart 
+        CriticalEffect_TracksBroken(Roll=(8,16)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(17,23)),
+		CriticalEffect_GunJammed(Roll=(24,26)),
+		CriticalEffect_Bounce(Roll=(27,100)), // BOUNCE
+       ]
+
+    RicochetEffectsOnRear =
+    [
+        CriticalEffect_TransmissionDamaged(Roll=(3,5)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_TracksBroken(Roll=(6,15)),// Shooter KO -> Armes stop 10sec
+		CriticalEffect_CommanderKilled(Roll=(16,22)),
+        CriticalEffect_Bounce(Roll=(23,100)), // BOUNCE
+        ]
+    RicochetEffectsOnTop = 
+	[
+		CriticalEffect_TransmissionDamaged(Roll=(1,7)), // Transmission endommagée -> 50% vitesse
+		CriticalEffect_CommanderKilled(Roll=(8,18)),
+		CriticalEffect_GunJammed(Roll=(19,21)),
+		CriticalEffect_Bounce(Roll=(22,100)), // BOUNCE
+		]
+)
+
+private template TemplateCriticalEffectModule_GroundUnit
+[
+    PackEffetCritique = PackEffetCritique_VehiculeStandard,
+]
+is TCriticalEffectModuleDescriptor
+(
+    Bounds = (1,200)
+
+    EffectsOnFront = <PackEffetCritique>
+    EffectsOnSides = <PackEffetCritique>
+    EffectsOnRear = <PackEffetCritique>
+    EffectsOnTop = <PackEffetCritique>
+
+    PierceEffectsOnFront = <PackEffetCritique>
+    PierceEffectsOnSides = <PackEffetCritique>
+    PierceEffectsOnRear = <PackEffetCritique>
+    PierceEffectsOnTop = []
+)
+
+//-------------------------------------------------------------------------------------
+// Liste d'effets
+//-------------------------------------------------------------------------------------
+PackEffetCritique_VehiculeSansTourelle is
+[
+    CriticalEffect_Incendiary(Roll = (1,1)),
+    CriticalEffect_EngineDamaged(Roll = (2,2)),
+    CriticalEffect_EngineDestroyed(Roll = (3,3)),
+    CriticalEffect_AmmoExplosion(Roll = (4,4)),
+    CriticalEffect_FuelExplosion(Roll = (5,5)),
+    CriticalEffect_CompReset(Roll = (6,6)),
+    // CriticalEffect_BailedOut(Roll = (7,7)),
+    CriticalEffect_ArmourCracked (Roll = (8,8)),
+    CriticalEffect_Spalling (Roll = (9,9)),
+    CriticalEffect_TracksBroken(Roll = (10,10)),
+]
+
+PackEffetCritique_VehiculeStandard is
+[
+    CriticalEffect_Incendiary(Roll = (1,1)),
+    CriticalEffect_EngineDamaged(Roll = (2,2)),
+    CriticalEffect_EngineDestroyed(Roll = (3,3)),
+    CriticalEffect_AmmoExplosion(Roll = (4,4)),
+    CriticalEffect_FuelExplosion(Roll = (5,5)),
+    CriticalEffect_CompReset(Roll = (6,6)),
+    // CriticalEffect_BailedOut(Roll = (7,7)),
+    CriticalEffect_ArmourCracked (Roll = (8,8)),
+    CriticalEffect_Spalling (Roll = (9,9)),
+    CriticalEffect_TracksBroken(Roll = (10,10)),
+    CriticalEffect_TurretStuck(Roll = (11,11)),
+]
+
+PackEffetCritique_VehiculeNonArme is
+[
+    CriticalEffect_Incendiary(Roll = (1,1)),
+    CriticalEffect_EngineDamaged(Roll = (2,2)),
+    CriticalEffect_EngineDestroyed(Roll = (3,3)),
+    CriticalEffect_FuelExplosion(Roll = (4,4)),
+    // CriticalEffect_BailedOut(Roll = (5,5)),
+    CriticalEffect_Spalling (Roll = (6,6)),
+]
+
+PackEffetCritique_HelicoArme is
+[
+    HelicoCriticalEffect_HUD(Roll = (1,1)),
+    HelicoCriticalEffect_CrewInjured(Roll = (2,2)),
+    HelicoCriticalEffect_MainRotorDamaged(Roll = (3,3)),
+    HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (4,4)),
+    HelicoCriticalEffect_turbineOnFire(Roll = (5,5)),
+    HelicoCriticalEffect_FuelTankOnFire(Roll = (6,6)),
+    HelicoCriticalEffect_FuelTankLeaking(Roll = (7,7)),
+    HelicoCriticalEffect_WeaponsJammed(Roll = (8,8)),
+    HelicoCriticalEffect_Hydraulic_Fluid_Fire(Roll = (9,9)),
+    HelicoCriticalEffect_TailRotorDamaged(Roll = (10,10)),
+]
+
+PackEffetCritique_HelicoNonArme is
+[
+    HelicoCriticalEffect_HUD(Roll = (1,1)),
+    HelicoCriticalEffect_CrewInjured(Roll = (2,2)),
+    HelicoCriticalEffect_MainRotorDamaged(Roll = (3,3)),
+    HelicoCriticalEffect_Turbine_Engine_Failure(Roll = (4,4)),
+    HelicoCriticalEffect_turbineOnFire(Roll = (5,5)),
+    HelicoCriticalEffect_FuelTankOnFire(Roll = (6,6)),
+    HelicoCriticalEffect_FuelTankLeaking(Roll = (7,7)),
+    HelicoCriticalEffect_Hydraulic_Fluid_Fire(Roll = (9,9)),
+    HelicoCriticalEffect_TailRotorDamaged(Roll = (10,10)),
+]
+
+//ammo explosiions now do more damage than fuel explosions
+CriticalEffect_AmmoExplosion_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC1'
+    HappeningKey = 'critical_ammo'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Effet_Meurt
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Ammo explosion -> degats 2PV
+template CriticalEffect_AmmoExplosion
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_AmmoExplosion_Desc
+)
+//ammo explosiions now do more damage than fuel explosions
+CriticalEffect_AmmoExplosion_small_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC1'
+    HappeningKey = 'critical_ammo'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_ammo_explosion_small
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Ammo explosion -> degats 2PV
+template CriticalEffect_AmmoExplosion_small
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_AmmoExplosion_small_Desc
+)
+// fuel explosion removes all fuel and costs 2 HP
+CriticalEffect_FuelExplosion_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC2'
+    HappeningKey = 'critical_fuel_explosion'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_4_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Fuel explosion -> -> perd 4PV
+template CriticalEffect_FuelExplosion
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_FuelExplosion_Desc
+)
+
+CriticalEffect_ArmourCracked_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC3'
+    HappeningKey = 'critical_hull_break'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Armour cracked -> mort, rupture de coque
+template CriticalEffect_ArmourCracked
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_ArmourCracked_Desc
+)
+
+CriticalEffect_CrewKilled_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC5'
+    HappeningKey = 'critical_crew_dead'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Bailed_Out
+    TimeOut = -1
+    RepairCost = 100
+    Unique = true
+    DisplayOnDeath = false
+)
+// Crew killed -> Bail out
+template CriticalEffect_CrewKilled
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_CrewKilled_Desc
+)
+CriticalEffect_BailedOut_Desc is TCriticalEffectDescriptor //custom labels are broken for now in critics but see the labels file when restored
+(
+    Token = 'KNOCKOUT'//'CRITIC5'
+    HappeningKey = 'critical_crew_dead'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Bailed_Out
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Bailed out
+template CriticalEffect_BailedOut
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_BailedOut_Desc
+)
+CriticalEffect_Weakpoint_Desc is TCriticalEffectDescriptor //custom labels are broken for now in critics but see the labels file when restored
+(
+    Token = 'KNOCKOUT'//'WKPNT'
+    HappeningKey = 'critical_crew_dead'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Weakpoint
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Bailed out
+template CriticalEffect_Weakpoint
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_Weakpoint_Desc
+)
+
+CriticalEffect_TransmissionDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'PWRDAMAG'//'PWRDAMAG'
+    HappeningKey = 'critical_engine_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Vitesse_50
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Transmission endommagée -> 50% vitesse
+template CriticalEffect_TransmissionDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_TransmissionDamaged_Desc
+)
+
+CriticalEffect_TransmissionDestroyed_Desc is TCriticalEffectDescriptor
+(
+    Token = 'PWRDESTR'//'PWRDESTR' //CRITIC7 is the right label but doesn't work
+    HappeningKey = 'critical_engine_destroyed'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Full_Stop
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Transmission pétée -> Full stop
+template CriticalEffect_TransmissionDestroyed
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_TransmissionDestroyed_Desc
+)
+CriticalEffect_EngineDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC8'//'PWRDAMAG'
+    HappeningKey = 'critical_engine_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Vitesse_50
+    TimeOut = -1
+    RepairCost = 50
+    Unique = false
+    DisplayOnDeath = false
+)
+// Moteur endommagée -> 50% vitesse
+template CriticalEffect_EngineDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_EngineDamaged_Desc
+)
+
+CriticalEffect_EngineDestroyed_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC9'//'PWRDESTR'
+    HappeningKey = 'critical_engine_destroyed'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Full_Stop
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = false
+)
+// Moteur pété -> Full stop
+template CriticalEffect_EngineDestroyed
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_EngineDestroyed_Desc
+)
+
+CriticalEffect_RoughGround_Desc is TCriticalEffectDescriptor
+(
+    Token = 'ROUGHGND'//'PWRDAMAG'
+    HappeningKey = 'critical_engine_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Vitesse_50
+    TimeOut = 45
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Transmission endommagée -> 50% vitesse
+template CriticalEffect_RoughGround
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_RoughGround_Desc
+)
+
+CriticalEffect_BoggedDown_Desc is TCriticalEffectDescriptor
+(
+    Token = 'BOGGED'
+    HappeningKey = 'critical_track_broke'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Full_Stop
+    TimeOut = 450 //this is probably too fast
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Track broken -> no rotation
+template CriticalEffect_BoggedDown
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_BoggedDown_Desc
+)
+
+CriticalEffect_TracksBroken_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC10'
+    HappeningKey = 'critical_track_broke'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Chenille_Detruite
+    TimeOut = 900 //this is probably too fast
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Track broken -> no rotation
+template CriticalEffect_TracksBroken
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_TracksBroken_Desc
+)
+
+CriticalEffect_TurretStuck_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC13'
+    HappeningKey = 'critical_gun_turret_stuck'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Tourelle_Bloquee
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Turret stuck -> no rotation tourelle
+template CriticalEffect_TurretStuck
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_TurretStuck_Desc
+)
+
+CriticalEffect_GunJammed_Desc is TCriticalEffectDescriptor
+(
+    Token = 'GUNDESTR' //CRITIC14 was tag
+    HappeningKey = 'critical_gun_turret_stuck'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Stop_Armes
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Gun Jammed -> plus de tir
+template CriticalEffect_GunJammed
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_GunJammed_Desc
+)
+
+CriticalEffect_GunnerKilled_Desc is TCriticalEffectDescriptor
+(
+    Token = 'GNRKILLD'
+    HappeningKey = 'critical_crew'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Slow_Armes
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Gun Jammed -> plus de tir
+template CriticalEffect_GunnerKilled
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_GunnerKilled_Desc
+)
+
+CriticalEffect_ShooterKilled_Desc is TCriticalEffectDescriptor
+(
+    Token = 'GNRKILLD' // 'CRITIC15'
+    HappeningKey = 'critical_crew'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Slow_Armes
+    TimeOut = -1
+    RepairCost = 185 //100*SupplyCorr
+    Unique = false
+    DisplayOnDeath = false
+)
+// Shooter killed -> Armes stop 30sec
+template CriticalEffect_ShooterKilled
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_ShooterKilled_Desc
+)
+
+CriticalEffect_LoaderKilled_Desc is TCriticalEffectDescriptor
+(
+    Token = 'LDRKILLD' //'CRITIC16'
+    HappeningKey = 'critical_crew'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Slow_Reload
+    TimeOut = -1
+    RepairCost = 185//100*SupplyCorr
+    Unique = false
+    DisplayOnDeath = false
+)
+// Loader killed -> no reload 30sec
+template CriticalEffect_LoaderKilled
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_LoaderKilled_Desc
+)
+
+CriticalEffect_DriverKilled_Desc is TCriticalEffectDescriptor
+(
+    Token = 'DRVKILLD' //'CRITIC17'
+    HappeningKey = 'critical_crew'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_nodriver
+    TimeOut = -1
+    RepairCost = 185//100*SupplyCorr
+    Unique = false
+    DisplayOnDeath = false
+)
+// Driver killed -> Full stop 30sec
+template CriticalEffect_DriverKilled
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_DriverKilled_Desc
+)
+
+CriticalEffect_CommanderKilled_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CMDRKILD' //'CRITIC4' //needs a new tag
+    HappeningKey = 'critical_crew'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_nocommander
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Driver killed -> Full stop 30sec
+template CriticalEffect_CommanderKilled
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_CommanderKilled_Desc
+)
+
+CriticalEffect_SightDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'SIGHTGON'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_primary_sight_lost //UnitEffect_Critic_Visee_50 new more comprehensive effect
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Laser range damaged -> Précision 0.5
+template CriticalEffect_SightDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_SightDamaged_Desc
+)
+
+CriticalEffect_LoaderWounded_Desc is TCriticalEffectDescriptor
+(
+    Token = 'LDRWOUND'
+    HappeningKey = 'critical_gun_turret_stuck'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Reload_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = false
+)
+// Gun breech damaged -> reload *0.5
+template CriticalEffect_LoaderWounded
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_LoaderWounded_Desc
+)
+CriticalEffect_Incendiary_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC20'
+    HappeningKey = 'critical_incendiary'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_3_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = true
+    DisplayOnDeath = true
+)
+// Engine Incendiary -> perd 3PV
+template CriticalEffect_Incendiary
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_Incendiary_Desc
+)
+
+CriticalEffect_Spalling_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC21'
+    HappeningKey = 'critical_spalling'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Spalling -> perd 2PV
+template CriticalEffect_Spalling
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_Spalling_Desc
+)
+
+CriticalEffect_CrewPanicked_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC23'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 30
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Crew panicked -> Deroute
+template CriticalEffect_CrewPanicked
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_CrewPanicked_Desc
+)
+
+CriticalEffect_ERA_hit_Desc is TCriticalEffectDescriptor
+(
+    Token = 'BOUNCE1'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_ERA_hit_tag
+    TimeOut = 0.2
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Crew panicked -> Deroute
+template CriticalEffect_ERA_hit
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_ERA_hit_Desc
+)
+CriticalEffect_Bounce_Desc is TCriticalEffectDescriptor
+(
+    Token = 'BOUNCE1'
+    EffectsPack = nil
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// BOUNCE
+template CriticalEffect_Bounce
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_Bounce_Desc
+)
+
+CriticalEffect_ShooterKO_Desc is TCriticalEffectDescriptor
+(
+    Token = 'GNRK0'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Stop_Armes
+    TimeOut = 30
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Shooter KO -> Armes stop 10sec
+template CriticalEffect_ShooterKO
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_ShooterKO_Desc
+)
+
+CriticalEffect_LoaderKO_Desc is TCriticalEffectDescriptor
+(
+    Token = 'LDRKO'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Stop_Reload
+    TimeOut = 30
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Loader KO -> no reload 10sec
+template CriticalEffect_LoaderKO
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_LoaderKO_Desc
+)
+
+CriticalEffect_DriverKO_Desc is TCriticalEffectDescriptor
+(
+    Token = 'DRVKO'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Full_Stop
+    TimeOut = 20
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Driver KO -> Full stop 10sec
+template CriticalEffect_DriverKO
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_DriverKO_Desc
+)
+
+CriticalEffect_CrewKO_Desc is TCriticalEffectDescriptor
+(
+    Token = 'BOUNCE5'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Bailed_Out
+    TimeOut = 20
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Crew KO -> Bailout 10sec
+template CriticalEffect_CrewKO
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_CrewKO_Desc
+)
+CriticalEffect_CompReset_Desc is TCriticalEffectDescriptor
+(
+    Token = 'BOUNCE6'
+    HappeningKey = 'critical_compreset'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_comp_reset
+    TimeOut = 90
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Computer reset -> Précision 0.5
+template CriticalEffect_CompReset
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/CriticalEffect_CompReset_Desc
+)
+
+
+// ****************************************************************************************************************************************
+// *** Critiques d'avions *****************************************************************************************************************
+// ****************************************************************************************************************************************
+
+AirplaneCriticalEffect_WingRippedOff_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC101'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Effet_Meurt
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Wing ripped off -> mort
+template AirplaneCriticalEffect_WingRippedOff
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_WingRippedOff_Desc
+)
+AirplaneCriticalEffect_EngineOnFire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC103'
+    HappeningKey = 'critical_engine_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Engine on fire -> RTB
+template AirplaneCriticalEffect_EngineOnFire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_EngineOnFire_Desc
+)
+
+AirplaneCriticalEffect_FuelTankOnFire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC104'
+    HappeningKey = 'critical_tank_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Fuel tank on fire -> RTB
+template AirplaneCriticalEffect_FuelTankOnFire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_FuelTankOnFire_Desc
+)
+AirplaneCriticalEffect_PilotInjured_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC106'
+    HappeningKey = 'critical_pilot'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = true
+)
+// Pilot injured -> Deroute
+template AirplaneCriticalEffect_PilotInjured
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_PilotInjured_Desc
+)
+
+AirplaneCriticalEffect_WeaponsJammed_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC107'
+    HappeningKey = 'computer_down'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Stop_Armes
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = false
+)
+// Firing calculator failure -> No more shots
+template AirplaneCriticalEffect_WeaponsJammed
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_WeaponsJammed_Desc
+)
+
+AirplaneCriticalEffect_PilotUnconscious_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC109'
+    HappeningKey = 'critical_pilot'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Pilot unconscious -> lose control during 5s
+template AirplaneCriticalEffect_PilotUnconscious
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_PilotUnconscious_Desc
+)
+
+AirplaneCriticalEffect_EngineDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC111'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Engine_Damage//UnitEffect_Critic_Deroute // UnitEffect_Critic_Pert_2_PV
+    TimeOut = -1
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Engine damaged -> lose control during 5s
+template AirplaneCriticalEffect_EngineDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_EngineDamaged_Desc
+)
+
+AirplaneCriticalEffect_PilotPanicked_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC112'
+    HappeningKey = 'critical_pilot'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 10
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Pilot Panicked -> Deroute
+template AirplaneCriticalEffect_PilotPanicked
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_PilotPanicked_Desc
+)
+
+AirplaneCriticalEffect_OilLeak_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC114'
+    HappeningKey = 'critical_HUD'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = false
+)
+// HUD failure -> Précision 0.5
+template AirplaneCriticalEffect_OilLeak
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_OilLeak_Desc
+)
+
+AirplaneCriticalEffect_PropellerDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC115'
+    HappeningKey = 'critical_tank_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Hydraulic fluid fire -> Loss 1 HP
+template AirplaneCriticalEffect_PropellerDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_PropellerDamaged_Desc
+)
+
+AirplaneCriticalEffect_RadiatorDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC116'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Air intake damaged -> Loss 1 HP
+template AirplaneCriticalEffect_RadiatorDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_RadiatorDamaged_Desc
+)
+
+AirplaneCriticalEffect_EngineOverheating_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC117'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 10
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Engine Overheating -> Falling back
+template AirplaneCriticalEffect_EngineOverheating
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_EngineOverheating_Desc
+)
+AirplaneCriticalEffect_WingsDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC121'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Wings damaged -> Loss 1 HP
+template AirplaneCriticalEffect_WingsDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_WingsDamaged_Desc
+)
+
+AirplaneCriticalEffect_EngineStalling_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC122'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Engine stalling -> Falling back
+template AirplaneCriticalEffect_EngineStalling
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_EngineStalling_Desc
+)
+
+AirplaneCriticalEffect_FloatCarburatorFailure_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC123'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Turbine engine failure -> lose control during 5s
+template AirplaneCriticalEffect_FloatCarburatorFailure
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_FloatCarburatorFailure_Desc
+)
+
+AirplaneCriticalEffect_FuelTankLeaking_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC124'
+    HappeningKey = 'critical_leak'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Fuel tank leaking -> Loss 1 HP
+template AirplaneCriticalEffect_FuelTankLeaking
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_FuelTankLeaking_Desc
+)
+
+AirplaneCriticalEffect_AileronDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC125'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Aileron damaged -> Loss 1 HP
+template AirplaneCriticalEffect_AileronDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_AileronDamaged_Desc
+)
+
+AirplaneCriticalEffect_RadiatorOverheating_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC126'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Deroute
+    TimeOut = 10
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Radiator Overheating -> Falling back
+template AirplaneCriticalEffect_RadiatorOverheating
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_RadiatorOverheating_Desc
+)
+
+AirplaneCriticalEffect_TailDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC127'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Tail damaged -> Loss 1 HP
+template AirplaneCriticalEffect_TailDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_TailDamaged_Desc
+)
+
+AirplaneCriticalEffect_RudderDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC128'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Rudder damaged -> Loss 1 HP
+template AirplaneCriticalEffect_RudderDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_RudderDamaged_Desc
+)
+
+AirplaneCriticalEffect_ElevatorDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC129'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Elevator damaged -> Loss 1 HP
+template AirplaneCriticalEffect_ElevatorDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/AirplaneCriticalEffect_ElevatorDamaged_Desc
+)
+
+// ****************************************************************************************************************************************
+// *** Critiques d'helicos *****************************************************************************************************************
+// ****************************************************************************************************************************************
+
+HelicoCriticalEffect_HUD_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC114'
+    HappeningKey = 'critical_HUD'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = false
+)
+// HUD failure -> Précision 0.5
+template HelicoCriticalEffect_HUD
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_HUD_Desc
+)
+
+HelicoCriticalEffect_FuelTankLeaking_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC124'
+    HappeningKey = 'critical_helico_leak'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = false
+)
+// Fuel tank leaking -> Loss 1 HP
+template HelicoCriticalEffect_FuelTankLeaking
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_FuelTankLeaking_Desc
+)
+
+HelicoCriticalEffect_TailRotorDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC130'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Effet_Meurt
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Tail rotor damaged -> Loss 1 HP
+template HelicoCriticalEffect_TailRotorDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_TailRotorDamaged_Desc
+)
+
+HelicoCriticalEffect_MainRotorDamaged_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC131'
+    HappeningKey = 'structural_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_2_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Main rotor damaged -> Loss 1 HP
+template HelicoCriticalEffect_MainRotorDamaged
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_MainRotorDamaged_Desc
+)
+
+HelicoCriticalEffect_Turbine_Engine_Failure_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC123'
+    HappeningKey = 'critical_reactor_damaged'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Effet_Meurt
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Turbine engine failure -> Loss 1 HP
+template HelicoCriticalEffect_Turbine_Engine_Failure
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_Turbine_Engine_Failure_Desc
+)
+
+HelicoCriticalEffect_turbineOnFire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC132'
+    HappeningKey = 'critical_engine_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_4_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// turbine on fire -> dmg
+template HelicoCriticalEffect_turbineOnFire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_turbineOnFire_Desc
+)
+
+HelicoCriticalEffect_FuelTankOnFire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC104'
+    HappeningKey = 'critical_tank_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Pert_4_PV
+    TimeOut = 5
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Fuel tank on fire -> dmg
+template HelicoCriticalEffect_FuelTankOnFire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_FuelTankOnFire_Desc
+)
+
+
+HelicoCriticalEffect_CrewInjured_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC134'
+    HappeningKey = 'critical_pilot'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Visee_50
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = true
+)
+// Crew injured -> perte precision
+template HelicoCriticalEffect_CrewInjured
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_CrewInjured_Desc
+)
+
+HelicoCriticalEffect_WeaponsJammed_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC133'
+    HappeningKey = 'computer_down'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Stop_Armes
+    TimeOut = -1
+    RepairCost = 100
+    Unique = false
+    DisplayOnDeath = false
+)
+// Weapon system failure -> No more shots
+template HelicoCriticalEffect_WeaponsJammed
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_WeaponsJammed_Desc
+)
+
+HelicoCriticalEffect_Hydraulic_Fluid_Fire_Desc is TCriticalEffectDescriptor
+(
+    Token = 'CRITIC115'
+    HappeningKey = 'critical_tank_fire'
+    EffectsPack = $/GFX/EffectCapacity/UnitEffect_Critic_Perd_1_PV
+    TimeOut = 0
+    RepairCost = -1
+    Unique = false
+    DisplayOnDeath = true
+)
+// Hydraulic fluid fire -> Loss 1 HP
+template HelicoCriticalEffect_Hydraulic_Fluid_Fire
+[
+    Roll
+] is TCriticalEffect
+(
+    Roll = <Roll>
+    Descriptor = ~/HelicoCriticalEffect_Hydraulic_Fluid_Fire_Desc
+)

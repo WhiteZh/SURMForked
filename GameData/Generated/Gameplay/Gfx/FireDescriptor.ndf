@@ -1,0 +1,1192 @@
+// Ne pas éditer, ce fichier est généré par FireDescriptorFileWriter_Specific
+MeterCorr						  is 7.85
+
+export Descriptor_Fire_Smoke_Test is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7b23-6c92-473c-b24f-0212c1c6a252}
+    ClassNameForDebug  = 'Fire_Frag_Smoke_Test'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 1
+                TimeBeforeSpreading            = 1
+                TimeBeforeSpreadAttempt        = 1
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 5
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Howz_Canon_D20_Howitzer_152mm_SMOKE // Ammo_Degats_smoke
+                TimeBetweenBurns               = 80
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_Fumi152mm
+            ),
+
+    ]
+)
+export Descriptor_Fire_Frag_HEAT_VerySmall is TEntityDescriptor //Copperhead, AGM-114, etc
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{8e06d4ac-c853-499f-8a72-1a68db1f2424}
+    ClassNameForDebug  = 'Fire_Frag_HEAT_VerySmall'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 12
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_frag_HEAT_verysmall //Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = nil
+            ),
+
+    ]
+)
+export Descriptor_Fire_Frag_HEAT_Small is TEntityDescriptor //ATGMs, RPGs, etc
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{62375175-a8cc-52d7-b1eb-0913cfddf34c}
+    ClassNameForDebug  = 'Fire_Frag_HEAT_Small'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 13
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_frag_HEAT_small
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = nil//$/GFX/Weapon/Descriptor_Smoke_FumiDust_small //the dust cloud prevents sucessive hits unrealistically
+            ),
+
+    ]
+)
+export Descriptor_Fire_Frag_HEAT_Medium is TEntityDescriptor //Copperhead, AGM-114, etc
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{52375175-a8cc-42d7-b1ea-0913cfdaa34c}
+    ClassNameForDebug  = 'Fire_Frag_HEAT_Medium'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 30
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_frag_HEAT_med 
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDust
+            ),
+
+    ]
+)
+export Descriptor_Fire_tank_wreck is TEntityDescriptor //wrecks block LOS and provide cover
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{b918f8ae-14d0-4368-b984-9cdb9560541c}
+    ClassNameForDebug  = 'Fire_Frag_tank_wreck'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 12
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_wreck //Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_Fumi_tank_wreck
+            ),
+
+    ]
+)
+export Descriptor_Fire_Frag_HEAT_Large is TEntityDescriptor //Maverick
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{0ae53a5d-c125-4718-b582-bb000cb0e788}
+    ClassNameForDebug  = 'Fire_Frag_HEAT_Large'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = BombRadiusCorr * 60
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_frag_HEAT_large //Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDustBomb
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_Arty is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7a43-6d22-483c-b34f-0212c1c6a252}
+    ClassNameForDebug  = 'Fire_Direct_hit_Arty'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 12
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_Arty //Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDust
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_HeavyMortar is TEntityDescriptor //only using for the S-13 right now, but may add to mortars
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7a43-6d22-383c-c34f-0210c1c6a252}
+    ClassNameForDebug  = 'Direct_hit_HeavyMortar'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 8
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_HeavyMortar //Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDust
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_AerialRocket_127 is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329d7a48-6d38-483b-b34f-5212c1d6a253}
+    ClassNameForDebug  = 'Direct_hit_AerialRocket_127'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 8
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_AerialRocket_127 //Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDust
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_AerialRocket_80 is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329d7a43-6d33-483b-b34f-0212c1c6a253}
+    ClassNameForDebug  = 'Direct_hit_AerialRocket_80'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 2
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_AerialRocket_80 //Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDust
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_AerialRocket_70 is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{7cf39db2-232c-4817-8bf1-668c3ea0862c}
+    ClassNameForDebug  = 'Direct_hit_AerialRocket_70'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 3
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_AerialRocket_70 //Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDust
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_250lb is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{cfec28d3-1d4e-4e1d-9038-119968ec179d}
+    ClassNameForDebug  = 'Fire_Direct_hit_250lb'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 20
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_250lb//Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDustBomb
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_500lb is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7a13-6c22-473c-b34f-0212c1c6a252}
+    ClassNameForDebug  = 'Fire_Direct_hit_500lb'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 20
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_500lb//Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDustBomb
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_1000lb is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7a13-6c22-483c-c34f-0212c1c6f252}
+    ClassNameForDebug  = 'Fire_Direct_hit_1000lb'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 28
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_1000lb//Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDustBomb
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_2000lb is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7a14-6c22-474c-c34f-0212c1c6a252}
+    ClassNameForDebug  = 'Fire_Direct_hit_2000lb'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 26
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_2000lb//Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDustBomb
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_MICLIC is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{529c7a14-6c22-474d-c34f-1212c1c6a253}
+    ClassNameForDebug  = 'Fire_Direct_hit_MICLIC'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 26
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_MICLIC//Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDustBomb
+            ),
+
+    ]
+)
+export Descriptor_Fire_Direct_hit_3000lb is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7a13-6c23-474c-b34f-0212c1c6a252}
+    ClassNameForDebug  = 'Fire_Direct_hit_3000lb'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 0.19
+                TimeBeforeSpreading            = 0.2
+                TimeBeforeSpreadAttempt        = 0.2
+                SpreadProbability              = 0.0
+                IsNewFireProbability           = 0.0
+                RadiusGRU                         = 60
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_direct_hit_3000lb//Ammo_Degats_cluster
+                TimeBetweenBurns               = 0.1
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDustBomb
+            ),
+
+    ]
+)
+export Descriptor_Fire_Cluster_Test is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7a13-6b22-473c-b24f-0212c1c6a252}
+    ClassNameForDebug  = 'Fire_Cluster_Test'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        ApparenceModel is
+            TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                     Radius               = 1
+                     FX                   = $/GFX/GameFx/fx_binder_fire
+                     Density              = 1
+            ))
+            DefaultVisibility  = true
+            ),
+
+        // Fire
+            TFireModuleDescriptor
+            (
+                TimeToLive                     = 1.5
+                TimeBeforeSpreading            = 1.5
+                TimeBeforeSpreadAttempt        = 0.1
+                SpreadProbability              = 1.0
+                IsNewFireProbability           = 1.0
+                RadiusGRU                         = 212 * RangeCorr
+                AmmunitionForBurn              = $/GFX/Weapon/Ammo_Canon_HE_120mm_L44_late//Ammo_Degats_cluster
+                TimeBetweenBurns               = 5
+                OverridenSpreadDescriptor      = nil
+                SmokeDescriptor                = nil
+            ),
+
+    ]
+)
+export Descriptor_Fire_Incendie is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{329c7b13-6b92-473c-b24f-0212c1c6a252}
+    ClassNameForDebug  = 'Fire_Incendie'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 27 * 26 * 2.83
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 60
+            TimeBeforeSpreading            = 10
+            TimeBeforeSpreadAttempt        = 10
+            SpreadProbability              = 0.5
+            IsNewFireProbability           = 0.5
+            RadiusGRU                      = 27
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_incendie
+            TimeBetweenBurns               = 5
+            IgniteDistricts                = false
+            OverridenSpreadDescriptor      = nil
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiIncendie_small
+        ),
+    ]
+)
+export Descriptor_Fire_Dust is TEntityDescriptor //smaller weapons
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{94b3b62b-1d83-4537-860f-aa3f1f809c16}
+    ClassNameForDebug  = 'Fire_Dust'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 15 * 26
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 0.1
+            TimeBeforeSpreading            = 10
+            TimeBeforeSpreadAttempt        = 10
+            SpreadProbability              = 0.0
+            IsNewFireProbability           = 0.0
+            RadiusGRU                         = 10
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_dust
+            TimeBetweenBurns               = 5
+            OverridenSpreadDescriptor      = nil
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDust_small
+        ),
+    ]
+)
+export Descriptor_Fire_Bomb_Dust is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{b16db59b-5016-4592-9464-fb69aa244997}
+    ClassNameForDebug  = 'Fire_Bomb_Dust'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 15 * 26
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 0.1
+            TimeBeforeSpreading            = 10
+            TimeBeforeSpreadAttempt        = 10
+            SpreadProbability              = 0.0
+            IsNewFireProbability           = 0.0
+            RadiusGRU                         = 10
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_dust_bomb
+            TimeBetweenBurns               = 5
+            OverridenSpreadDescriptor      = nil
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiDustBomb
+        ),
+    ]
+)
+export Descriptor_Fire_Crater_arty is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{355dcd93-6afd-41ab-ad3e-214aa0a2961e}
+    ClassNameForDebug  = 'Fire_Crater_arty'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 15 * 26
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 0.1
+            TimeBeforeSpreading            = 10
+            TimeBeforeSpreadAttempt        = 10
+            SpreadProbability              = 0.0
+            IsNewFireProbability           = 0.0
+            RadiusGRU                         = 10
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_dust
+            TimeBetweenBurns               = 5
+            OverridenSpreadDescriptor      = nil
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_Fumi_crater_med
+        ),
+    ]
+)
+export Descriptor_Fire_Crater_med is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{a6dadd71-3989-4414-a61c-7e99f7e1c80d}
+    ClassNameForDebug  = 'Fire_Crater_med'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 15 * 26
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 0.1
+            TimeBeforeSpreading            = 10
+            TimeBeforeSpreadAttempt        = 10
+            SpreadProbability              = 0.0
+            IsNewFireProbability           = 0.0
+            RadiusGRU                         = 10
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_dust
+            TimeBetweenBurns               = 5
+            OverridenSpreadDescriptor      = nil
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_Fumi_crater_med
+        ),
+    ]
+)
+export Descriptor_Fire_Crater_large is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{d3fb2841-775e-488b-98a8-5702abb10a16}
+    ClassNameForDebug  = 'Fire_Crater_large'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 15 * 26
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 0.1
+            TimeBeforeSpreading            = 10
+            TimeBeforeSpreadAttempt        = 10
+            SpreadProbability              = 0.0
+            IsNewFireProbability           = 0.0
+            RadiusGRU                         = 10
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_dust
+            TimeBetweenBurns               = 5
+            OverridenSpreadDescriptor      = nil
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_Fumi_crater_large
+        ),
+    ]
+)
+export Descriptor_Fire_Napalm is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{38066a34-ab59-4a5e-98c2-9c65879f679e}
+    ClassNameForDebug  = 'Fire_Napalm'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 177 * 26 * 2.83
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 60
+            TimeBeforeSpreading            = 1
+            TimeBeforeSpreadAttempt        = 1
+            SpreadProbability              = 1.0
+            IsNewFireProbability           = 0.5
+            RadiusGRU                      = 177
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_napalm
+            TimeBetweenBurns               = 5
+            IgniteDistricts                = false
+            OverridenSpreadDescriptor      = Descriptor_Fire_Incendie
+            SmokeDescriptor                = Descriptor_Smoke_FumiNapalm
+        ),
+    ]
+)
+export Descriptor_Fire_NapalmCluster is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{4e44dc5d-f1e6-4a4d-8f65-91d96c87d60a}
+    ClassNameForDebug  = 'Fire_NapalmCluster'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 75 * 26 * 2.83
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 60
+            TimeBeforeSpreading            = 1
+            TimeBeforeSpreadAttempt        = 1
+            SpreadProbability              = 1.0
+            IsNewFireProbability           = 0.5
+            RadiusGRU                         = 9
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_napalm_leger_Cluster
+            TimeBetweenBurns               = 5
+            OverridenSpreadDescriptor      = Descriptor_Fire_Incendie
+            SmokeDescriptor                = Descriptor_Smoke_FumiIncendie
+        ),
+    ]
+)
+export Descriptor_Fire_NapalmCluster_petit is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{45a8401c-18e8-41ec-90fb-944ef6c74002}
+    ClassNameForDebug  = 'Fire_NapalmCluster_petit'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 7 * 26
+                 FX                   = $/GFX/GameFx/fx_binder_fire
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 30
+            TimeBeforeSpreading            = 1
+            TimeBeforeSpreadAttempt        = 1
+            SpreadProbability              = 1.0
+            IsNewFireProbability           = 0.5
+            RadiusGRU                         = 7
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_napalm_leger_Cluster_petit
+            TimeBetweenBurns               = 5
+            OverridenSpreadDescriptor      = Descriptor_Fire_Incendie
+            SmokeDescriptor                = Descriptor_Smoke_FumiIncendie
+        ),
+    ]
+)
+export Descriptor_Fire_NapalmLeger is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{13815b3d-41eb-46d1-8ab4-703566fb3f26}
+    ClassNameForDebug  = 'Fire_NapalmLeger'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 53 * 26 * 2.83
+                 FX                   = $/GFX/GameFx/fx_binder_fire_Napalm_Leger
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 60
+            TimeBeforeSpreading            = 1
+            TimeBeforeSpreadAttempt        = 1
+            SpreadProbability              = 1.0
+            IsNewFireProbability           = 0.5
+            RadiusGRU                      = 53
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_napalm_leger
+            TimeBetweenBurns               = 5
+            IgniteDistricts                = false
+            OverridenSpreadDescriptor      = Descriptor_Fire_Incendie
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiNapalmleger
+        ),
+    ]
+)
+export Descriptor_Fire_NapalmLourd is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{390d2ca4-fd9d-4341-a998-10a910f7b03f}
+    ClassNameForDebug  = 'Fire_NapalmLourd'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 64 * MeterCorr * 26
+                 FX                   = $/GFX/GameFx/fx_binder_fire_Napalm_Lourd
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 75
+            TimeBeforeSpreading            = 1
+            TimeBeforeSpreadAttempt        = 1
+            SpreadProbability              = 1.0
+            IsNewFireProbability           = 0.5
+            RadiusGRU                      = 64
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_napalm_lourd
+            TimeBetweenBurns               = 1
+            IgniteDistricts                = false
+            OverridenSpreadDescriptor      = Descriptor_Fire_Incendie
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiNapalmlourd
+        ),
+    ]
+)
+export Descriptor_Fire_NapalmSpecial is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{79147f5f-0b6c-4955-94b6-f750cc084614}
+    ClassNameForDebug  = 'Fire_NapalmSpecial'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                Radius               = 53 * 26 * 2.83
+                FX                   = $/GFX/GameFx/fx_binder_fire_Napalm_Leger
+                Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 30
+            TimeBeforeSpreading            = 1
+            TimeBeforeSpreadAttempt        = 1
+            SpreadProbability              = 1.0
+            IsNewFireProbability           = 0.5
+            RadiusGRU                      = 53
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_napalm_leger
+            TimeBetweenBurns               = 5
+            IgniteDistricts                = false
+            OverridenSpreadDescriptor      = Descriptor_Fire_Incendie
+            SmokeDescriptor                = nil
+        ),
+    ]
+)
+export Descriptor_Fire_NapalmMoyen is TEntityDescriptor
+(
+    World              = WorldIndices_Fires
+    DescriptorId       = GUID:{9f8584c1-0d2c-40fd-888e-b5f9a86597ff}
+    ClassNameForDebug  = 'Fire_NapalmMoyen'
+    ModulesDescriptors = [
+        ~/SimpleTypeUnitModuleDescriptor,
+        ~/EmptyTagsModuleDescriptor,
+        ~/FirePositionModuleDescriptor,
+        ~/LinkTeamModuleDescriptor,
+        TApparenceModuleDescriptor
+        (
+            ReferenceMesh  = $/GFX/DepictionResources/Rien
+            Depiction  = TTimelyDepictionReceiverFactory( DepictionDescriptor = Template_DescriptorFire_Depiction
+            (
+                 Radius               = 55 * MeterCorr * 26
+                 FX                   = $/GFX/GameFx/fx_binder_fire_Napalm_Moyen
+                 Density              = 1
+            ))
+            DefaultVisibility  = true
+        ),
+        TFireModuleDescriptor
+        (
+            TimeToLive                     = 75
+            TimeBeforeSpreading            = 1
+            TimeBeforeSpreadAttempt        = 1
+            SpreadProbability              = 1.0
+            IsNewFireProbability           = 0.5
+            RadiusGRU                      = 55
+            AmmunitionForBurn              = $/GFX/Weapon/Ammo_Degats_napalm_buratino
+            TimeBetweenBurns               = 1
+            IgniteDistricts                = false
+            OverridenSpreadDescriptor      = Descriptor_Fire_Incendie
+            SmokeDescriptor                = $/GFX/Weapon/Descriptor_Smoke_FumiNapalmlourd
+        ),
+    ]
+)

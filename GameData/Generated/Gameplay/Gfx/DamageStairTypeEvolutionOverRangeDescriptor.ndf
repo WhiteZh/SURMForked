@@ -1,0 +1,415 @@
+// Ne pas éditer, ce fichier est généré par DamageStairTypeEvolutionOverRangeFileWriter
+
+
+export DamageTypeEvolutionOverRangeDescriptor_AP1_1Km is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 175.0
+   AP = 1.0
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP1_AC_Helo is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 350.0
+   AP = 1.0
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_Balle_500 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 500.0
+   AP = 1.0
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_DCA is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 700.0
+   AP = 1.0
+)
+//AP 10 T-10M
+export DamageTypeEvolutionOverRangeDescriptor_T10M is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 950.0
+   AP = 1.0
+)
+//AP 28
+export DamageTypeEvolutionOverRangeDescriptor_M829A1 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 925.0
+   AP = 1.0
+)
+//AP 26
+export DamageTypeEvolutionOverRangeDescriptor_DM33_BM42 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 985.0
+   AP = 1.0
+)
+//AP 24
+export DamageTypeEvolutionOverRangeDescriptor_AP24 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 1100.0
+   AP = 1.0
+)
+//AP 22
+export DamageTypeEvolutionOverRangeDescriptor_AP22 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 1185.0
+   AP = 1.0
+)
+//AP 21
+export DamageTypeEvolutionOverRangeDescriptor_M833 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 1235.0
+   AP = 1.0
+)
+//AP 19
+export DamageTypeEvolutionOverRangeDescriptor_Rapira is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 1400.0
+   AP = 1.0
+)
+//AP 16
+export DamageTypeEvolutionOverRangeDescriptor_D10 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 1640.0
+   AP = 1.0
+)
+//AP 12 APBC
+export DamageTypeEvolutionOverRangeDescriptor_D44 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 450.0
+   AP = 1.0
+)
+//AP 12 CN90
+export DamageTypeEvolutionOverRangeDescriptor_CN90 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 850.0
+   AP = 1.0
+)
+//AP 9 APBC
+export DamageTypeEvolutionOverRangeDescriptor_S53 is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 570.0
+   AP = 1.0
+)
+//AP 5 GAU-8
+export DamageTypeEvolutionOverRangeDescriptor_heavyAC is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 1200.0
+   AP = 1.0
+)
+//AP 4-5 25mm and RARDEN
+export DamageTypeEvolutionOverRangeDescriptor_heavyAC_APDS is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 1400.0
+   AP = 1.0
+)
+//AP 3 2A42
+export DamageTypeEvolutionOverRangeDescriptor_heavyAC_AP is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 600.0
+   AP = 1.0
+)
+//AP 5 GAU-8
+export DamageTypeEvolutionOverRangeDescriptor_lightAC is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 1000.0
+   AP = 1.0
+)
+//AP 5 GAU-8
+export DamageTypeEvolutionOverRangeDescriptor_lightAC_AP is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 600.0
+   AP = 1.0
+)
+//KPVT
+export DamageTypeEvolutionOverRangeDescriptor_heavyMG is TStairsDamageTypeEvolutionOverRangeDescriptor
+(
+   DistanceGRU = 600.0
+   AP = 1.0
+)
+
+/*
+// Ne pas éditer, ce fichier est généré par DamageTypeEvolutionOverRangeFileWriter
+
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_12_17 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 70.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_13_18 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 72.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_15_20 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 75.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_16_21 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 76.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_16_22 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 72.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_19_25 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 76.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_20_26 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 76.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_2_6 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 33.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AP_3_7 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 42.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_Chute_Lente is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (5.0, 100.0),
+       (12.5, 99.0),
+       (25.0, 97.0),
+       (37.5, 94.0),
+       (50.0, 90.0),
+       (62.5, 85.0),
+       (75.0, 79.0),
+       (100.0, 65.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_Chute_Rapide is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (5.0, 99.0),
+       (12.5, 98.0),
+       (25.0, 96.0),
+       (37.5, 92.0),
+       (50.0, 86.0),
+       (62.5, 78.0),
+       (75.0, 69.0),
+       (100.0, 48.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_Chute_Tres_Lente is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (5.0, 100.0),
+       (12.5, 99.0),
+       (25.0, 98.0),
+       (37.5, 96.0),
+       (50.0, 94.0),
+       (62.5, 91.0),
+       (75.0, 88.0),
+       (100.0, 80.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_Chute_Tres_Rapide is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (5.0, 99.0),
+       (12.5, 97.0),
+       (25.0, 94.0),
+       (37.5, 88.0),
+       (50.0, 80.0),
+       (62.5, 70.0),
+       (75.0, 58.0),
+       (100.0, 32.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_Default is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (5.0, 99.0),
+       (100.0, 5.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_Test is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (100.0, 0.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_WRD is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 200.0),
+       (100.0, 100.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_WRD_5500 is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 70.0),
+   ]
+)
+//4km
+export DamageTypeEvolutionOverRangeDescriptor_APFSDS is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+        (1.00,	100.00),
+		(12.50,	98.0),
+		(25.00,	96.0),
+		(37.50,	95.0),
+		(50.00,	93.0),
+		(62.50,	91.0),
+		(75.00,	89.0),
+		(87.50,	87.0),
+		(100.00, 84.0),
+   ]
+)
+//3.5 km
+export DamageTypeEvolutionOverRangeDescriptor_APFSDS_3_5km is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+        (1.00,	100.00),
+		(14.29,	98.0),
+		(28.57,	96.0),
+		(42.86,	95.0),
+		(57.14,	93.0),
+		(71.43,	91.0),
+		(85.71,	89.0),
+		(100.00, 87.0),
+   ]
+)
+//3 km
+export DamageTypeEvolutionOverRangeDescriptor_APFSDS_Pact is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+	   (1.00,	100.00),
+	   (16.67,	98.0),
+	   (33.33,	96.0),
+	   (50.00,	95.0),
+	   (66.67,	93.0),
+	   (83.33,	91.0),
+	   (100.00, 89.0),
+   ]
+)
+//2.5 km
+export DamageTypeEvolutionOverRangeDescriptor_APFSDS_2_5km is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+        (1.00,	100.00),
+		(20.0,	98.0),
+		(40.00,	96.0),
+		(60.0,	95.0),
+		(80.00,	93.0),
+		(100.0,	91.0),
+   ]
+)
+export DamageTypeEvolutionOverRangeDescriptor_APFSDS_2km is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+	   (1.00,	100.00),
+	   (25.0,	98.0),
+	   (50.0,	96.0),
+	   (75.0,	95.0),
+	   (100.0,	93.0),
+   ]
+)
+export DamageTypeEvolutionOverRangeDescriptor_light_Autocannon is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 50.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_MG is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 67.0),
+   ]
+)
+
+
+export DamageTypeEvolutionOverRangeDescriptor_heavy_Autocannon is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100.0),
+       (100.0, 67.0),
+   ]
+)
+
+export DamageTypeEvolutionOverRangeDescriptor_AA_Autocannon is TDamageTypeEvolutionOverRangeDescriptor
+(
+   DamageTypeEvolutionOverRange =
+   [
+       (1.0, 100),
+	   (50.0, 100),
+       (100.0, 100),
+   ]
+)
+*/
