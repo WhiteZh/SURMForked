@@ -48,12 +48,16 @@ public class UnitVisibilityModifier {
             var surmUnit = surmTacticalUnits.get(key);
             var warnoUnit = warnoTacticalUnits.get(key);
 
-            surmUnit.getSubDescriptor(TScannerConfigurationDescriptorView.class).get().replaceWith(
-                    warnoUnit.getSubDescriptor(TScannerConfigurationDescriptorView.class).get()
-            );
-            surmUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get().replaceWith(
-                    warnoUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get()
-            );
+            try {
+                surmUnit.getSubDescriptor(TScannerConfigurationDescriptorView.class).get().replaceWith(
+                        warnoUnit.getSubDescriptor(TScannerConfigurationDescriptorView.class).get()
+                );
+                surmUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get().replaceWith(
+                        warnoUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get()
+                );
+            } catch (UnsupportedOperationException e) {
+                System.out.printf("unit %s: %s\n", key, e.getMessage());
+            }
         }
     }
 
@@ -87,7 +91,7 @@ public class UnitVisibilityModifier {
 
             if (line.startsWith("export")) {
                 unitStartLine = lineNumber;
-                unitName = line.splitWithDelimiters("\\s+", 3)[1];
+                unitName = line.split("\\s+", 3)[1];
             } else if (line.startsWith(")") && unitStartLine > 0) {
                 arr.put(unitName, new TEntityDescriptorView(source, unitStartLine, lineNumber, unitName));
                 unitStartLine = 0;
@@ -95,7 +99,7 @@ public class UnitVisibilityModifier {
             }
         }
         if (unitStartLine != 0) {
-            throw new AssertionError("unitStartLine is not -1 at the end of file");
+            throw new AssertionError("unitStartLine is not 0 at the end of file");
         }
 
         return arr;
