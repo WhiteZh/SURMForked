@@ -81,7 +81,7 @@ public class UnitVisibilityModifier {
     }
 
     private static HashMap<String, TEntityDescriptorView> parseFile(List<String> source) {
-        var arr = new HashMap<String, TEntityDescriptorView>();
+        var res = new HashMap<String, TEntityDescriptorView>();
 
         int unitStartLine = 0;
         String unitName = null;
@@ -93,7 +93,7 @@ public class UnitVisibilityModifier {
                 unitStartLine = lineNumber;
                 unitName = line.split("\\s+", 3)[1];
             } else if (line.startsWith(")") && unitStartLine > 0) {
-                arr.put(unitName, new TEntityDescriptorView(source, unitStartLine, lineNumber, unitName));
+                res.put(unitName, new TEntityDescriptorView(source, unitStartLine, lineNumber, unitName));
                 unitStartLine = 0;
                 unitName = null;
             }
@@ -102,6 +102,6 @@ public class UnitVisibilityModifier {
             throw new AssertionError("unitStartLine is not 0 at the end of file");
         }
 
-        return arr;
+        return res;
     }
 }
