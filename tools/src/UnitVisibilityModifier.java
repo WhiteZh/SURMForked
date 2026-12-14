@@ -1,8 +1,10 @@
 import descriptor.TEntityDescriptorView;
 import descriptor.TScannerConfigurationDescriptorView;
 import descriptor.TVisibilityModuleDescriptorView;
+import util.BatchedReplacementManager;
 
 import java.io.*;
+import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -32,12 +34,19 @@ public class UnitVisibilityModifier {
         var surmTacticalUnits = parseFile(surmTacticalUnitsSource);
         var warnoTacticalUnits = parseFile(warnoTactiaclUnitsSource);
 
-        merge(surmTacticalUnits, warnoTacticalUnits);
+        var surmSourceBatchedReplacementManager = new BatchedReplacementManager(surmTacticalUnitsSource);
+
+        merge(surmTacticalUnits, warnoTacticalUnits, surmSourceBatchedReplacementManager);
+
+        var output = surmSourceBatchedReplacementManager.make();
+
+        Files.write(modRootPath.resolve(tacticalUnitsRelativePath), output);
     }
 
     private static void merge(
             HashMap<String, TEntityDescriptorView> surmTacticalUnits,
-            HashMap<String, TEntityDescriptorView> warnoTacticalUnits
+            HashMap<String, TEntityDescriptorView> warnoTacticalUnits,
+            BatchedReplacementManager batchedReplacementManager
     ) {
         for (var key : surmTacticalUnits.keySet()) {
             if (!warnoTacticalUnits.containsKey(key)) {
@@ -52,11 +61,21 @@ public class UnitVisibilityModifier {
                 surmUnit.getSubDescriptor(TScannerConfigurationDescriptorView.class).get().replaceWith(
                         warnoUnit.getSubDescriptor(TScannerConfigurationDescriptorView.class).get()
                 );
+            } catch (UnsupportedOperationException e) {
+                surmUnit.getSubDescriptor(TScannerConfigurationDescriptorView.class).get().registerBatchReplacementWith(
+                        warnoUnit.getSubDescriptor(TScannerConfigurationDescriptorView.class).get(),
+                        batchedReplacementManager
+                );
+            }
+            try {
                 surmUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get().replaceWith(
                         warnoUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get()
                 );
             } catch (UnsupportedOperationException e) {
-                System.out.printf("unit %s: %s\n", key, e.getMessage());
+                surmUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get().registerBatchReplacementWith(
+                        warnoUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get(),
+                        batchedReplacementManager
+                );
             }
         }
     }
