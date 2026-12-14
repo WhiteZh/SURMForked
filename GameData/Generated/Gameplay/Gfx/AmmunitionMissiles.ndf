@@ -88,7 +88,7 @@ Ammo_AA_AIM120A_AMRAAM is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -154,7 +154,7 @@ Ammo_AA_AIM132_ASRAAM is TAmmunitionDescriptor  //unused
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -220,7 +220,7 @@ Ammo_AA_AIM54_Phoenix is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0.0),
         ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -287,7 +287,7 @@ Ammo_AA_AIM7E_Sparrow is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -353,7 +353,7 @@ Ammo_AA_AIM7F_Sparrow is TAmmunitionDescriptor  //needs work unused
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -418,7 +418,7 @@ Ammo_AA_AIM7M_Sparrow is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -485,7 +485,7 @@ Ammo_AA_AIM7P_Sparrow is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -552,7 +552,7 @@ Ammo_AA_AIM9H_Sidewinder is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0.0),
         ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -618,7 +618,7 @@ Ammo_AA_AIM9J_Sidewinder is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -684,7 +684,7 @@ Ammo_AA_AIM9L_Sidewinder is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -749,7 +749,7 @@ Ammo_AA_AIM9L_Sidewinder_upgrade is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0.0),
         ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -815,7 +815,7 @@ Ammo_AA_AIM9M_Sidewinder is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -882,7 +882,7 @@ Ammo_AA_AIM9N_Sidewinder is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0),
         ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -948,7 +948,7 @@ Ammo_AA_AIM9P_Sidewinder is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1014,7 +1014,7 @@ Ammo_AA_AIM9P_Sidewinder_x2 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1079,7 +1079,7 @@ Ammo_AA_Matra_R530 is TAmmunitionDescriptor  //not going to use medium range AAM
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1144,7 +1144,7 @@ Ammo_AA_Matra_Super_530D is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1209,7 +1209,7 @@ Ammo_AA_Matra_Super_530F is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1275,7 +1275,7 @@ Ammo_AA_R13M is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1340,7 +1340,7 @@ Ammo_AA_R13M1 is TAmmunitionDescriptor //can'tfind info on an M1 variant
             (EBaseHitValueModifier/Targeted, 0.0),
         ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -1405,7 +1405,7 @@ Ammo_AA_R23R_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1470,7 +1470,7 @@ Ammo_AA_R24MR_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1535,7 +1535,7 @@ Ammo_AA_R24R_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1595,7 +1595,7 @@ Ammo_AA_R27ER_Vympel is TAmmunitionDescriptor  //needs work unused
         ]
         DistanceToTarget = false
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1660,7 +1660,7 @@ Ammo_AA_R27R_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1726,7 +1726,7 @@ Ammo_AA_R27T_Vympel is TAmmunitionDescriptor  //upgrade to ET stats
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1791,7 +1791,7 @@ Ammo_AA_R33_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1857,7 +1857,7 @@ Ammo_AA_R37_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1922,7 +1922,7 @@ Ammo_AA_R3R is TAmmunitionDescriptor  //needs work unused
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -1982,7 +1982,7 @@ Ammo_AA_R40RD1 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2042,7 +2042,7 @@ Ammo_AA_R40TD1 is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0.0),
         ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2108,7 +2108,7 @@ Ammo_AA_R550_Magic is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2174,7 +2174,7 @@ Ammo_AA_R550_Magic_II is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2240,7 +2240,7 @@ Ammo_AA_R60_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2306,7 +2306,7 @@ Ammo_AA_R60_Vympel_helo is TAmmunitionDescriptor  //unused
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2372,7 +2372,7 @@ Ammo_AA_R60M_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2435,7 +2435,7 @@ Ammo_AA_R60M_Vympel_x2 is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0.0),
         ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2501,7 +2501,7 @@ Ammo_AA_R60M_Vympel_helo is TAmmunitionDescriptor  //slight range penalty due to
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2567,7 +2567,7 @@ Ammo_AA_R73_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2633,7 +2633,7 @@ Ammo_AA_R77_Vympel is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2694,7 +2694,7 @@ Ammo_AA_R98MR is TAmmunitionDescriptor //no look down shoot down
             (EBaseHitValueModifier/Targeted, 0.0),
         ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -2757,7 +2757,7 @@ Ammo_AA_R98MT is TAmmunitionDescriptor //no look down radar but still IR guided
             (EBaseHitValueModifier/Targeted, 0.0),
         ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2822,7 +2822,7 @@ Ammo_AA_Skyflash is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2887,7 +2887,7 @@ Ammo_AA_Skyflash_SuperTEMP is TAmmunitionDescriptor  //should use a 0.55 correct
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -2954,7 +2954,7 @@ Ammo_AGM_9K121_Vikhr is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3023,7 +3023,7 @@ Ammo_AGM_9K121_Vikhr_x12 is TAmmunitionDescriptor  //shorter range from heli
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3092,7 +3092,7 @@ Ammo_AGM_9K121_Vikhr_x16 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3161,7 +3161,7 @@ Ammo_AGM_9K121_Vikhr_x16_avion is TAmmunitionDescriptor
         ]
         DistanceToTarget = false
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3226,7 +3226,7 @@ Ammo_AGM_9M114M_Ataka_x4 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3289,7 +3289,7 @@ Ammo_AGM_9M114M_Ataka_x8 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3357,7 +3357,7 @@ Ammo_AGM_9M114M_KokonM is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3427,7 +3427,7 @@ Ammo_AGM_9M114M_KokonM_x16 is TAmmunitionDescriptor  //There is a 9m114m, m1 and
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3497,7 +3497,7 @@ Ammo_AGM_9M114M_KokonM_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3567,7 +3567,7 @@ Ammo_AGM_9M114M_KokonM_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3637,7 +3637,7 @@ Ammo_AGM_9M114M_KokonM_x6 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3707,7 +3707,7 @@ Ammo_AGM_9M114M_KokonM_x8 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3773,7 +3773,7 @@ Ammo_AGM_9M14_MalyutkaP_x4 is TAmmunitionDescriptor  //unused
         DistanceToTarget = false
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3837,7 +3837,7 @@ Ammo_AGM_9M14_MalyutkaP_x6 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 120.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -3907,7 +3907,7 @@ Ammo_AGM_9M17P_FalangaM_x4 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -3975,7 +3975,7 @@ Ammo_AGM_9M17P_FalangaP is TAmmunitionDescriptor  //unused
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4047,7 +4047,7 @@ Ammo_AGM_9M17P_FalangaP_x2 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -4115,7 +4115,7 @@ Ammo_AGM_9M17P_FalangaP_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4185,7 +4185,7 @@ Ammo_AGM_9M17P_FalangaP_x4_ground is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4255,7 +4255,7 @@ Ammo_AGM_9M17P_FalangaP_x6 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4326,7 +4326,7 @@ Ammo_Arty_Copperhead is TAmmunitionDescriptor  //good sized HEAT warhead
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                        = 75.0
+    AimingTime                        = 75.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -4397,7 +4397,7 @@ Ammo_Arty_Krasnopol is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4466,7 +4466,7 @@ Ammo_AGM_AGM114A is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4535,7 +4535,7 @@ Ammo_AGM_AGM114A_x16 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4602,7 +4602,7 @@ Ammo_AGM_AGM114A_x16_LOAL is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 21.0
+    AimingTime                      = 21.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4671,7 +4671,7 @@ Ammo_AGM_AGM114A_x2_salve is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4740,7 +4740,7 @@ Ammo_AGM_AGM114A_x2_sol is TAmmunitionDescriptor  //needs work
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 5.0
+    AimingTime                      = 5.0 * 0.65
     TimeBetweenTwoSalvos              = 40.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4809,7 +4809,7 @@ Ammo_AGM_AGM114A_x2_sol_LOAL is TAmmunitionDescriptor  //needs work
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 20.0
+    AimingTime                      = 20.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4878,7 +4878,7 @@ Ammo_AGM_AGM114A_x4 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -4945,7 +4945,7 @@ Ammo_AGM_AGM114A_x4_LOAL is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 21.0
+    AimingTime                      = 21.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5014,7 +5014,7 @@ Ammo_AGM_AGM114A_x8 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5081,7 +5081,7 @@ Ammo_AGM_AGM114A_x8_LOAL is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 21.0
+    AimingTime                      = 21.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5153,7 +5153,7 @@ Ammo_AGM_AGM122_Sidearm is TAmmunitionDescriptor
         ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -5223,7 +5223,7 @@ Ammo_AGM_AGM45_Shrike is TAmmunitionDescriptor  //probably going to remove
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5293,7 +5293,7 @@ Ammo_AGM_AGM65B_Maverick is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5363,7 +5363,7 @@ Ammo_AGM_AGM65D_Maverick is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5433,7 +5433,7 @@ Ammo_AGM_AGM65E_Maverick is TAmmunitionDescriptor  //needs work I think this is 
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.5
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5503,7 +5503,7 @@ Ammo_AGM_AGM65G_Maverick is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.5
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -5573,7 +5573,7 @@ Ammo_AGM_AGM88_HARM is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5645,7 +5645,7 @@ Ammo_AGM_AJ_168_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 2.5
+    AimingTime                      = 2.5 * 0.65
     TimeBetweenTwoSalvos              = 8.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5718,7 +5718,7 @@ Ammo_AGM_ALARM is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5790,7 +5790,7 @@ Ammo_AGM_ARMAT is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5855,7 +5855,7 @@ Ammo_AGM_AS11_x2 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5918,7 +5918,7 @@ Ammo_AGM_AS11_x2_air is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -5981,7 +5981,7 @@ Ammo_AGM_AS11_x4 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6049,7 +6049,7 @@ Ammo_AGM_AS30 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6120,7 +6120,7 @@ Ammo_AGM_AS30L is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6193,7 +6193,7 @@ Ammo_AGM_AS37_Martel is TAmmunitionDescriptor  //removing SEAD missiles
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6265,7 +6265,7 @@ Ammo_AGM_AS37_Martel_x2 is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6335,7 +6335,7 @@ Ammo_AGM_BGM71_TOW_x8 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6406,7 +6406,7 @@ Ammo_AGM_BGM71C_FITOW_x8 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6476,7 +6476,7 @@ Ammo_AGM_BGM71C_ITOW_x8 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6546,7 +6546,7 @@ Ammo_AGM_BGM71D_TOW_2_x4 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6616,7 +6616,7 @@ Ammo_AGM_BGM71D_TOW_2_x8 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6686,7 +6686,7 @@ Ammo_AGM_HOT1 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6756,7 +6756,7 @@ Ammo_AGM_HOT1_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6826,7 +6826,7 @@ Ammo_AGM_HOT1_x6 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 14.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6896,7 +6896,7 @@ Ammo_AGM_HOT2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -6966,7 +6966,7 @@ Ammo_AGM_HOT2_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7036,7 +7036,7 @@ Ammo_AGM_HOT2_x6 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 14.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7105,7 +7105,7 @@ Ammo_AGM_Kh23M is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7175,7 +7175,7 @@ Ammo_AGM_Kh23M_helo is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7246,7 +7246,7 @@ Ammo_AGM_Kh25ML is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7318,7 +7318,7 @@ Ammo_AGM_Kh25MP is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7391,7 +7391,7 @@ Ammo_AGM_Kh25MR is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -7462,7 +7462,7 @@ Ammo_AGM_Kh25MPU is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7534,7 +7534,7 @@ Ammo_AGM_Kh28_X28 is TAmmunitionDescriptor  //will remove SEAD missiles
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7604,7 +7604,7 @@ Ammo_AGM_Kh29D is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7670,7 +7670,7 @@ Ammo_AGM_Kh29L is TAmmunitionDescriptor  // needs work
         ]
         DistanceToTarget = false
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7742,7 +7742,7 @@ Ammo_AGM_Kh29T is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7814,7 +7814,7 @@ Ammo_AGM_Kh31P is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7886,7 +7886,7 @@ Ammo_AGM_Kh58U is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_AntiRadar
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -7957,7 +7957,7 @@ Ammo_AGM_Kh66 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -8024,7 +8024,7 @@ Ammo_AGM_S25LD is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -8087,7 +8087,7 @@ Ammo_AGM_SS11_TCA_x4 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8150,7 +8150,7 @@ Ammo_AGM_SS11_x2 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8216,7 +8216,7 @@ Ammo_AGM_SS11_x4 is TAmmunitionDescriptor
         DistanceToTarget = false
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8286,7 +8286,7 @@ Ammo_ATGM_9K111_Fagot is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8352,7 +8352,7 @@ Ammo_ATGM_9K111M_Fagot_M is TAmmunitionDescriptor
         DistanceToTarget = false
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 8.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -8419,7 +8419,7 @@ Ammo_ATGM_9K111M_Fagot_M_IFV is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 8.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -8489,7 +8489,7 @@ Ammo_ATGM_9K121_Vikhr is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8559,7 +8559,7 @@ Ammo_ATGM_9M112_1_Kobra is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 4.5
+    AimingTime                      = 4.5 * 0.65
     TimeBetweenTwoSalvos              = 42.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -8629,7 +8629,7 @@ Ammo_ATGM_9M113_Konkurs_BMP2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 9.0
+    AimingTime                      = 9.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8701,7 +8701,7 @@ Ammo_ATGM_9M113_Konkurs_x3 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 15.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -8769,7 +8769,7 @@ Ammo_ATGM_9M113_KonkursM_BMP2_late is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 9.0
+    AimingTime                      = 9.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8838,7 +8838,7 @@ Ammo_ATGM_9M113_Konkurs_x5 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.0
+    AimingTime                      = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 75.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8908,7 +8908,7 @@ Ammo_ATGM_9M113_KonkursM is TAmmunitionDescriptor  //konkurs M not in service un
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -8978,7 +8978,7 @@ Ammo_ATGM_9M113_KonkursM_team is TAmmunitionDescriptor  //konkurs M not in servi
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9049,7 +9049,7 @@ Ammo_ATGM_9M113_KonkursM_late is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9119,7 +9119,7 @@ Ammo_ATGM_9M113_KonkursM_late_team is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9190,7 +9190,7 @@ Ammo_ATGM_9M113_KonkursM_late_x5 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.0
+    AimingTime                      = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 75.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9260,7 +9260,7 @@ Ammo_ATGM_9M114_Shturm_MTLB is TAmmunitionDescriptor  //change to ataka which wa
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9326,7 +9326,7 @@ Ammo_ATGM_9M114M_Ataka is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9394,7 +9394,7 @@ Ammo_ATGM_9M114M_KokonM is TAmmunitionDescriptor  //changed to 9M114M2
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9464,7 +9464,7 @@ Ammo_ATGM_9M114M_KokonM_thermbaric is TAmmunitionDescriptor  //changed to Ataka 
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9533,7 +9533,7 @@ Ammo_ATGM_9M117_Bastion is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.0
+    AimingTime                      = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9605,7 +9605,7 @@ Ammo_ATGM_9M117_Bastion_IFV is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -9673,7 +9673,7 @@ Ammo_ATGM_9M117M_Arkan is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 4.5
+    AimingTime                      = 4.5 * 0.65
     TimeBetweenTwoSalvos              = 9.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -9745,7 +9745,7 @@ Ammo_ATGM_9M119M_Invar is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -9813,7 +9813,7 @@ Ammo_ATGM_9M119M_RefleksM is TAmmunitionDescriptor  //reduce to 19 AP if it's no
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 4.5
+    AimingTime                        = 4.5 * 0.65
     TimeBetweenTwoSalvos              = 42.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -9883,7 +9883,7 @@ Ammo_ATGM_9M119M_Refleks is TAmmunitionDescriptor  //reduce to 19 AP if it's not
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 4.5
+    AimingTime                        = 4.5 * 0.65
     TimeBetweenTwoSalvos              = 42.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -9953,7 +9953,7 @@ Ammo_ATGM_9M119M_Svir is TAmmunitionDescriptor  //needs work
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 7.0
+    AimingTime                        = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 42.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -10023,7 +10023,7 @@ Ammo_ATGM_9M128_Agona is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 4.5
+    AimingTime                        = 4.5 * 0.65
     TimeBetweenTwoSalvos              = 42.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -10093,7 +10093,7 @@ Ammo_ATGM_9M14_MalyutkaP is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 9.0
+    AimingTime                      = 9.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10163,7 +10163,7 @@ Ammo_ATGM_9M14_MalyutkaM is TAmmunitionDescriptor //MCLOS for BMPs
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 9.0
+    AimingTime                      = 9.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10229,7 +10229,7 @@ Ammo_ATGM_9M14_MalyutkaP_x2 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10297,7 +10297,7 @@ Ammo_ATGM_9M14_MalyutkaP_x4 is TAmmunitionDescriptor  //needs work
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.0
+    AimingTime                      = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10367,7 +10367,7 @@ Ammo_ATGM_9M14_MalyutkaP_x6 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.0
+    AimingTime                      = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 90.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10439,7 +10439,7 @@ Ammo_ATGM_9M14_MalyutkaP_IFV is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -10507,7 +10507,7 @@ Ammo_ATGM_9k111M_Faktoriya is TAmmunitionDescriptor  //using this as a Fagot upg
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10577,7 +10577,7 @@ Ammo_ATGM_9k111M_Faktoriya_team is TAmmunitionDescriptor  //using this as a Fago
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10644,7 +10644,7 @@ Ammo_ATGM_ADATS is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.5
+    AimingTime                        = 2.5 * 0.65
     TimeBetweenTwoSalvos              = 320.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -10716,7 +10716,7 @@ Ammo_ATGM_AS11_x2 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -10781,7 +10781,7 @@ Ammo_ATGM_AS11_x4 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 120.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10849,7 +10849,7 @@ Ammo_ATGM_BGM71_TOW is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10919,7 +10919,7 @@ Ammo_ATGM_BGM71_TOW_team is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -10990,7 +10990,7 @@ Ammo_ATGM_BGM71_TOW_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 35.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11061,7 +11061,7 @@ Ammo_ATGM_BGM71_TOW_x4 is TAmmunitionDescriptor  //
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11131,7 +11131,7 @@ Ammo_ATGM_BGM71_TOW_x8 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11201,7 +11201,7 @@ Ammo_ATGM_BGM71C_ITOW is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11271,7 +11271,7 @@ Ammo_ATGM_BGM71C_ITOW_team is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11342,7 +11342,7 @@ Ammo_ATGM_BGM71C_ITOW_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 35.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11414,7 +11414,7 @@ Ammo_ATGM_BGM71C_ITOW_x2_IFV is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 14.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -11482,7 +11482,7 @@ Ammo_ATGM_BGM71C_ITOW_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11552,7 +11552,7 @@ Ammo_ATGM_BGM71C_ITOW_x8 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11621,7 +11621,7 @@ Ammo_ATGM_BGM71D_TOW_2 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 6.0  //This ammmo gets used by both vehicles and teams, teams should be 4 seconds, vehicles 8 seconds
+    AimingTime                      = 6.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11690,7 +11690,7 @@ Ammo_ATGM_BGM71D_TOW_2_team is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 6.0  //This ammmo gets used by both vehicles and teams, teams should be 4 seconds, vehicles 8 seconds
+    AimingTime                      = 6.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11759,7 +11759,7 @@ Ammo_ATGM_BGM71D_TOW_2A is TAmmunitionDescriptor  //it's 1989 so TOW-2A with tan
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 5.0  //This ammmo gets used by both vehicles and teams, teams should be 4 seconds, vehicles 8 seconds
+    AimingTime                      = 5.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11827,7 +11827,7 @@ Ammo_ATGM_BGM71D_TOW_2A_team is TAmmunitionDescriptor  //it's 1989 so TOW-2A wit
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 5.0  //This ammmo gets used by both vehicles and teams, teams should be 4 seconds, vehicles 8 seconds
+    AimingTime                      = 5.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11898,7 +11898,7 @@ Ammo_ATGM_BGM71D_TOW_2_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 35.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -11970,7 +11970,7 @@ Ammo_ATGM_BGM71D_TOW_2_x2_IFV is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 14.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -12038,7 +12038,7 @@ Ammo_ATGM_BGM71D_TOW_2_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12108,7 +12108,7 @@ Ammo_ATGM_BGM71D_TOW_2_x8 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12178,7 +12178,7 @@ Ammo_ATGM_BGM71D_TOW_2A_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 6.0
+    AimingTime                        = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 35.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -12250,7 +12250,7 @@ Ammo_ATGM_BGM71D_TOW_2A_x2_IFV is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 6.0
+    AimingTime                        = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 35.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -12320,7 +12320,7 @@ Ammo_ATGM_HOT1 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12390,7 +12390,7 @@ Ammo_ATGM_HOT1_x4 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12460,7 +12460,7 @@ Ammo_ATGM_HOT1_x6 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12530,7 +12530,7 @@ Ammo_ATGM_HOT2 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12600,7 +12600,7 @@ Ammo_ATGM_HOT2_x2 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12670,7 +12670,7 @@ Ammo_ATGM_HOT2_x3 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12740,7 +12740,7 @@ Ammo_ATGM_HOT2_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 40.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12810,7 +12810,7 @@ Ammo_ATGM_HOT2_x6 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12880,7 +12880,7 @@ Ammo_ATGM_MGM551C_Shillelagh is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -12949,7 +12949,7 @@ Ammo_ATGM_MILAN is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 6.0  //used by both vehicles and infantry teams, will need to decide on aim time or add new ammo
+    AimingTime                      = 6.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13018,7 +13018,7 @@ Ammo_ATGM_MILAN_team is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 6.0  //used by both vehicles and infantry teams, will need to decide on aim time or add new ammo
+    AimingTime                      = 6.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13088,7 +13088,7 @@ Ammo_ATGM_MILAN_2 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 6.0  //used by both vehicles and infantry teams, will need to decide on aim time or add new ammo
+    AimingTime                      = 6.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13157,7 +13157,7 @@ Ammo_ATGM_MILAN_2_team is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 6.0  //used by both vehicles and infantry teams, will need to decide on aim time or add new ammo
+    AimingTime                      = 6.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13228,7 +13228,7 @@ Ammo_ATGM_MILAN_2_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 40.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13300,7 +13300,7 @@ Ammo_ATGM_MILAN_2_IFV is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -13370,7 +13370,7 @@ Ammo_ATGM_MILAN_IFV is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -13434,7 +13434,7 @@ Ammo_ATGM_SS11_x4 is TAmmunitionDescriptor  //needs work unused
         DistanceToTarget = false
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13504,7 +13504,7 @@ Ammo_ATGM_Swingfire is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 15.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13574,7 +13574,7 @@ Ammo_ATGM_Swingfire_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.0
+    AimingTime                      = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 40.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13646,7 +13646,7 @@ Ammo_ATGM_Swingfire_x4 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -13714,7 +13714,7 @@ Ammo_ATGM_Swingfire_x5 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.0
+    AimingTime                      = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 75.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13784,7 +13784,7 @@ Ammo_ATGM_9K115_Metis_M is TAmmunitionDescriptor  //actual metis-M
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13854,7 +13854,7 @@ Ammo_ATGM_9K115_Metis is TAmmunitionDescriptor  //standard metis should be same 
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -13920,7 +13920,7 @@ Ammo_ATGM_Eryx is TAmmunitionDescriptor
         DistanceToTarget = false
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 7.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -13990,7 +13990,7 @@ Ammo_ATGM_SuperDragon_II_SWI is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 1.5
+    AimingTime                        = 1.5 * 0.65
     TimeBetweenTwoSalvos              = 7.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -14059,7 +14059,7 @@ Ammo_Bomb_BGL_400_x1 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14131,7 +14131,7 @@ Ammo_Bomb_BGL_400_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14203,7 +14203,7 @@ Ammo_Bomb_CPU_123_x1 is TAmmunitionDescriptor  //now labeled GBU-16 (correct?)
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14275,7 +14275,7 @@ Ammo_Bomb_CPU_123_x2 is TAmmunitionDescriptor  //now GBU-16
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14347,7 +14347,7 @@ Ammo_Bomb_GBU_10_x1 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14419,7 +14419,7 @@ Ammo_Bomb_GBU_10_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14491,7 +14491,7 @@ Ammo_Bomb_GBU_12_x1 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14563,7 +14563,7 @@ Ammo_Bomb_GBU_12_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14635,7 +14635,7 @@ Ammo_Bomb_GBU_27_x1 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14707,7 +14707,7 @@ Ammo_Bomb_GBU_27_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14779,7 +14779,7 @@ Ammo_Bomb_KAB_1500Kr_x1 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14851,7 +14851,7 @@ Ammo_Bomb_KAB_1500Kr_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14917,7 +14917,7 @@ Ammo_Bomb_KAB_1500L_x1 is TAmmunitionDescriptor  //unused needs work
         ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -14982,7 +14982,7 @@ Ammo_Bomb_KAB_1500L_x2 is TAmmunitionDescriptor
         ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15047,7 +15047,7 @@ Ammo_Bomb_KAB_1500L_x3 is TAmmunitionDescriptor
         ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15119,7 +15119,7 @@ Ammo_Bomb_KAB_500Kr_x1 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15191,7 +15191,7 @@ Ammo_Bomb_KAB_500Kr_x2 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15258,7 +15258,7 @@ Ammo_Bomb_KAB_500L_x1 is TAmmunitionDescriptor
         ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15323,7 +15323,7 @@ Ammo_Bomb_KAB_500L_x2 is TAmmunitionDescriptor
         ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15388,7 +15388,7 @@ Ammo_Bomb_KAB_500L_x4 is TAmmunitionDescriptor
         ]
     )
     MaxSuccessiveHitCount             = 1
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 1.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15458,7 +15458,7 @@ Ammo_FakeRoquette_S_24 is TAmmunitionDescriptor
          ]
 		 DistanceToTarget = true
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 0.5
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15528,7 +15528,7 @@ Ammo_FakeRoquette_S_24_helo is TAmmunitionDescriptor  //unused needs work
          ]
 		 DistanceToTarget = true
     )
-    AimingTime                      = 0.0
+    AimingTime                      = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 0.5
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15596,7 +15596,7 @@ Ammo_Javelin is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.5  //manually aimed a bit faster (but need to keep LOS)
+    AimingTime                      = 8.5   * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15662,7 +15662,7 @@ Ammo_Javelin_LML is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.5
+    AimingTime                      = 7.5 * 0.65
     TimeBetweenTwoSalvos              = 30.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15728,7 +15728,7 @@ Ammo_Javelin_LML_team is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.5
+    AimingTime                      = 7.5 * 0.65
     TimeBetweenTwoSalvos              = 30.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15797,7 +15797,7 @@ Ammo_M47_DRAGON is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15863,7 +15863,7 @@ Ammo_M47_DRAGON_Bipied is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 2.2
+    AimingTime                      = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 7.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -15931,7 +15931,7 @@ Ammo_M47_DRAGON_II is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16001,7 +16001,7 @@ Ammo_M47_DRAGON_II_Bipied_SWI is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 7.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -16069,7 +16069,7 @@ Ammo_M47_DRAGON_II_SWI is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 7.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -16136,7 +16136,7 @@ Ammo_MANPAD_Blowpipe is TAmmunitionDescriptor //1% hit rate
 		 DistanceToTarget = false
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 11.5  //manual guidance is slow
+    AimingTime                      = 11.5   * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16204,7 +16204,7 @@ Ammo_MANPAD_FIM43 is TAmmunitionDescriptor  //wrong supply
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16272,7 +16272,7 @@ Ammo_MANPAD_FIM92 is TAmmunitionDescriptor  //stinger C
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16340,7 +16340,7 @@ Ammo_MANPAD_FIM92_A is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16407,7 +16407,7 @@ Ammo_MANPAD_Javelin is TAmmunitionDescriptor
 		 DistanceToTarget = false
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.5  //a bit faster since it's manually aimed
+    AimingTime                      = 8.5   * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16475,7 +16475,7 @@ Ammo_MANPAD_Strela2M is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16540,7 +16540,7 @@ Ammo_MANPAD_Strela3 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 10.5
+    AimingTime                        = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -16608,7 +16608,7 @@ Ammo_MANPAD_igla is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 10.5
+    AimingTime                        = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -16675,7 +16675,7 @@ Ammo_MissileAA_9K38_Igla_c is TAmmunitionDescriptor  //no idea what this is supp
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 10.5
+    AimingTime                        = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -16743,7 +16743,7 @@ Ammo_Mistral is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16811,7 +16811,7 @@ Ammo_Mistral_Celtic_x4 is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -16880,7 +16880,7 @@ Ammo_SAM_3M9M1_x3 is TAmmunitionDescriptor
     )
     MaxSuccessiveHitCount             = 3
     Guidance                          = Guidance_Radar
-    AimingTime                        = 1.0
+    AimingTime                        = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -16949,7 +16949,7 @@ Ammo_SAM_5V27D_x2 is TAmmunitionDescriptor
     )
     MaxSuccessiveHitCount             = 3
     Guidance                          = Guidance_Radar
-    AimingTime                        = 1.0
+    AimingTime                        = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -17019,7 +17019,7 @@ Ammo_SAM_5V27D_x4 is TAmmunitionDescriptor
     )
     MaxSuccessiveHitCount             = 3
     Guidance                          = Guidance_Radar
-    AimingTime                        = 1.0
+    AimingTime                        = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -17089,7 +17089,7 @@ Ammo_Mortar_Merlin is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 20.0
+    AimingTime                      = 20.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17156,7 +17156,7 @@ Ammo_SAM_9M311_Tunguska_x8 is TAmmunitionDescriptor
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 8.0  //a little long but that's what I can find, might reduce as low as 7 seconds
+    AimingTime                      = 8.0   * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17221,7 +17221,7 @@ Ammo_SAM_9M33 is TAmmunitionDescriptor  //unused
              (EBaseHitValueModifier/Targeted, 0.0),
          ]
     )
-    AimingTime                      = 12.0  //literature indicates aim time 26 seconds or more
+    AimingTime                      = 12.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17287,7 +17287,7 @@ Ammo_SAM_9M330_Tor_x8 is TAmmunitionDescriptor  //needs work
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 160.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17353,7 +17353,7 @@ Ammo_SAM_9M336_x3 is TAmmunitionDescriptor  //going to remove the kub
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 26.0
+    AimingTime                      = 26.0 * 0.65
     TimeBetweenTwoSalvos              = 120.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17419,7 +17419,7 @@ Ammo_SAM_9M33M2_x6 is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 16.0  //what data I can find says 16-26 seconds or more, not sure how to handle this
+    AimingTime                      = 16.0   * 0.65
     TimeBetweenTwoSalvos              = 120.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17486,7 +17486,7 @@ Ammo_SAM_9M38M1_x4 is TAmmunitionDescriptor  //Buk will be removed
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 19.0 //maybe should be 22, sources vary
+    AimingTime                      = 19.0  * 0.65
     TimeBetweenTwoSalvos              = 160.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17549,7 +17549,7 @@ Ammo_SAM_9M8M3_x2 is TAmmunitionDescriptor
     )
     MaxSuccessiveHitCount             = 3
     Guidance                          = Guidance_Radar
-    AimingTime                      = 60.0
+    AimingTime                      = 60.0 * 0.65
     TimeBetweenTwoSalvos              = 240.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17611,7 +17611,7 @@ Ammo_SAM_ADATS is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.5
+    AimingTime                        = 2.5 * 0.65
     TimeBetweenTwoSalvos              = 320.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -17679,7 +17679,7 @@ Ammo_SAM_Aspide_1A_x4 is TAmmunitionDescriptor
     )
     MaxSuccessiveHitCount             = 3
     Guidance                          = Guidance_Radar
-    AimingTime                        = 11.0
+    AimingTime                        = 11.0 * 0.65
     TimeBetweenTwoSalvos              = 160.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -17749,7 +17749,7 @@ Ammo_SAM_BLOODHOUND_x1 is TAmmunitionDescriptor
     )
     MaxSuccessiveHitCount             = 3
     Guidance                          = Guidance_Radar
-    AimingTime                        = 1.0
+    AimingTime                        = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 30.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -17815,7 +17815,7 @@ Ammo_SAM_FASTA_Strela2M_x4 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17880,7 +17880,7 @@ Ammo_SAM_FASTA_Strela2M_x4_TOWED is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 48.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -17949,7 +17949,7 @@ Ammo_SAM_FIM92_Stinger_CS_x2 is TAmmunitionDescriptor
         ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 1.0
+    AimingTime                        = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -18018,7 +18018,7 @@ Ammo_SAM_FIM92_Stinger_CS is TAmmunitionDescriptor  //unused
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 15.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18086,7 +18086,7 @@ Ammo_SAM_FIM92_Stinger_CS_x4 is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 60.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18154,7 +18154,7 @@ Ammo_SAM_FIM92_Stinger_x4 is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 120.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18222,7 +18222,7 @@ Ammo_SAM_FIM92_Stinger_x8 is TAmmunitionDescriptor  //needs work
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 120.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18290,7 +18290,7 @@ Ammo_SAM_FIM92C is TAmmunitionDescriptor  //unused
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18356,7 +18356,7 @@ Ammo_SAM_I_Hawk is TAmmunitionDescriptor  //will be removed
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18423,7 +18423,7 @@ Ammo_SAM_I_Hawk_x3 is TAmmunitionDescriptor  //will be removed
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 22.0  //guess, just copied from the Kub
+    AimingTime                      = 22.0   * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18491,7 +18491,7 @@ Ammo_SAM_Igla is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 10.5
+    AimingTime                        = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -18558,7 +18558,7 @@ Ammo_SAM_IglaN is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 10.5
+    AimingTime                        = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -18625,7 +18625,7 @@ Ammo_SAM_IglaN_1M is TAmmunitionDescriptor //unused
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 10.5
+    AimingTime                        = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -18693,7 +18693,7 @@ Ammo_SAM_IglaV is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 15.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18761,7 +18761,7 @@ Ammo_SAM_IglaV_x4 is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 60.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18828,7 +18828,7 @@ Ammo_SAM_MIM72A is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 270.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18895,7 +18895,7 @@ Ammo_SAM_MIM72F is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 270.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -18963,7 +18963,7 @@ Ammo_SAM_MIM72G is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.0
+    AimingTime                      = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 270.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19031,7 +19031,7 @@ Ammo_SAM_MIM72G_towed is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 8.0
+    AimingTime                      = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 270.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19100,7 +19100,7 @@ Ammo_SAM_Mistral is TAmmunitionDescriptor
 		 DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19163,7 +19163,7 @@ Ammo_SAM_R440_x4 is TAmmunitionDescriptor
     )
     MaxSuccessiveHitCount             = 3
     Guidance                          = Guidance_Radar
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19229,7 +19229,7 @@ Ammo_SAM_RAPIER is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19295,7 +19295,7 @@ Ammo_SAM_RAPIER_DARKFIRE_x6 is TAmmunitionDescriptor  //a bit unclear but I don'
          ]
     )
      //Guidance                          = Guidance_Radar
-    AimingTime                      = 5.0
+    AimingTime                      = 5.0 * 0.65
     TimeBetweenTwoSalvos              = 100.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19362,7 +19362,7 @@ Ammo_SAM_RAPIER_FSA_x4 is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 5.0
+    AimingTime                      = 5.0 * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19429,7 +19429,7 @@ Ammo_SAM_RAPIER_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19496,7 +19496,7 @@ Ammo_SAM_RAPIER_x8 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 120.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19564,7 +19564,7 @@ Ammo_SAM_ROLAND is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19631,7 +19631,7 @@ Ammo_SAM_ROLAND_1 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19698,7 +19698,7 @@ Ammo_SAM_ROLAND_1_x2 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19764,7 +19764,7 @@ Ammo_SAM_ROLAND_2 is TAmmunitionDescriptor  //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19830,7 +19830,7 @@ Ammo_SAM_ROLAND_2_x2 is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19896,7 +19896,7 @@ Ammo_SAM_ROLAND_3 is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -19962,7 +19962,7 @@ Ammo_SAM_ROLAND_3_x2 is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20028,7 +20028,7 @@ Ammo_SAM_ROLAND_3_x2_towed is TAmmunitionDescriptor
          ]
     )
     Guidance                          = Guidance_Radar
-    AimingTime                      = 6.0
+    AimingTime                      = 6.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20094,7 +20094,7 @@ Ammo_SAM_Stinger is TAmmunitionDescriptor //unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20161,7 +20161,7 @@ Ammo_SAM_Strela1_x4 is TAmmunitionDescriptor
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 9.5
+    AimingTime                        = 9.5 * 0.65
     TimeBetweenTwoSalvos              = 40.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -20228,7 +20228,7 @@ Ammo_SAM_Strela10_x4 is TAmmunitionDescriptor  //9K35M
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20295,7 +20295,7 @@ Ammo_SAM_Strela10_x4_FASTA is TAmmunitionDescriptor //needs work
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.0
+    AimingTime                      = 7.0 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20362,7 +20362,7 @@ Ammo_SAM_Strela10M3_x4 is TAmmunitionDescriptor  //needs work now really an M4 w
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 6.5
+    AimingTime                      = 6.5 * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20429,7 +20429,7 @@ Ammo_SAM_Strela2_x12 is TAmmunitionDescriptor //needs work unused  // (kinda wro
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 7.5
+    AimingTime                      = 7.5 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20496,7 +20496,7 @@ Ammo_SAM_Strela2_x2 is TAmmunitionDescriptor  //needs work unused
          ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 1.0
+    AimingTime                      = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20560,7 +20560,7 @@ Ammo_SAM_Strela2_x4 is TAmmunitionDescriptor
         ]
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 3.0
+    AimingTime                      = 3.0 * 0.65
     TimeBetweenTwoSalvos              = 80.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20625,7 +20625,7 @@ Ammo_SAM_Strela2M_x2 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                      = 10.5
+    AimingTime                      = 10.5 * 0.65
     TimeBetweenTwoSalvos              = 40.0
     TimeBetweenTwoSalvos_Min           = -1.0
     TimeBetweenTwoSalvos_Max           = -1.0
@@ -20694,7 +20694,7 @@ Ammo_SAM_Strela2M_x2_Static is TAmmunitionDescriptor //unused
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.5
+    AimingTime                        = 2.5 * 0.65
     TimeBetweenTwoSalvos              = 20.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -20762,7 +20762,7 @@ Ammo_Starstreak_x3 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.5
+    AimingTime                        = 2.5 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -20821,7 +20821,7 @@ Ammo_IRCM_guided is TAmmunitionDescriptor
          ]
         DistanceToTarget = false
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 0.2
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -20879,7 +20879,7 @@ Ammo_Flares_guided is TAmmunitionDescriptor
          ]
         DistanceToTarget = false
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 0.5
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -20937,7 +20937,7 @@ Ammo_Exhaust_Cooler_guided is TAmmunitionDescriptor
          ]
         DistanceToTarget = false
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 0.2
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21006,7 +21006,7 @@ Ammo_AA_AIM9B_Sidewinder is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0),
         ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21074,7 +21074,7 @@ Ammo_AA_Python3 is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0),
         ]
     )
-    AimingTime                        = 0.0
+    AimingTime                        = 0.0 * 0.65
     TimeBetweenTwoSalvos              = 2.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21145,7 +21145,7 @@ Ammo_AGM_3M6_Shmel_x3 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 5.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21217,7 +21217,7 @@ Ammo_AGM_AS12_x2 is TAmmunitionDescriptor
         ]
         DistanceToTarget = true
     )
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 6.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21288,7 +21288,7 @@ Ammo_AGM_BGM71D_TOW_2_x8_M65 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21359,7 +21359,7 @@ Ammo_ATGM_MAPATS is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 8.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21430,7 +21430,7 @@ Ammo_ATGM_MSS_12AC is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.2
+    AimingTime                        = 2.2 * 0.65
     TimeBetweenTwoSalvos              = 8.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21501,7 +21501,7 @@ Ammo_GGM_Nimrod is TAmmunitionDescriptor
             (EBaseHitValueModifier/Targeted, 0),
         ]
     )
-    AimingTime                        = 2.0
+    AimingTime                        = 2.0 * 0.65
     TimeBetweenTwoSalvos              = 30.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21570,7 +21570,7 @@ Ammo_RBS70 is TAmmunitionDescriptor
         DistanceToTarget = true
     )
     MaxSuccessiveHitCount             = 3
-    AimingTime                        = 2.8
+    AimingTime                        = 2.8 * 0.65
     TimeBetweenTwoSalvos              = 12.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
@@ -21640,7 +21640,7 @@ Ammo_SAM_ROLAND_2_x2_radar is TAmmunitionDescriptor
     )
     MaxSuccessiveHitCount             = 3
     Guidance                          = Guidance_Radar
-    AimingTime                        = 1.0
+    AimingTime                        = 1.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
