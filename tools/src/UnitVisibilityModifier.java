@@ -9,6 +9,7 @@ import java.nio.file.Path;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.zip.ZipFile;
 
 public class UnitVisibilityModifier {
@@ -101,6 +102,36 @@ public class UnitVisibilityModifier {
             Map.entry("Descriptor_Unit_BGS_RFA", "Descriptor_Unit_Feldgendarmerie_RFA")
     );
 
+    private static final Set<String> blacklistedUnits = Set.of(
+            "Descriptor_Unit_Commandos_Para_CMD_POL",
+            "Descriptor_Unit_Howz_M46_130mm_POL",
+            "Descriptor_Unit_M106A1_HOWZ_DK",
+            "Descriptor_Unit_Mi_8MT_POL",
+            "Descriptor_Unit_OT_65_CMD_POL",
+            "Descriptor_Unit_DCA_AZP_S60_Reserve_SOV",
+            "Descriptor_Unit_Mi_24P_TCH",
+            "Descriptor_Unit_F4F_Phantom_II_RKT1_RFA",
+            "Descriptor_Unit_Leopard_2A1_NL",
+            "Descriptor_Unit_BTR_60_PA_DDR",
+            "Descriptor_Unit_M38A1_MP_NL",
+            "Descriptor_Unit_BMP_1P_reco_POL",
+            "Descriptor_Unit_BDX_Mortar_81_BEL",
+            "Descriptor_Unit_Mi_26_trans_SOV",
+            "Descriptor_Unit_Engineers_Geb_RFA_RFA",
+            "Descriptor_Unit_Alouette_III_trans_DK",
+            "Descriptor_Unit_DCA_ZU_23_2_Reserve_SOV",
+            "Descriptor_Unit_HMGteam_AGS17_POL",
+            "Descriptor_Unit_F4_Phantom_GR2_NPLM_UK",
+            "Descriptor_Unit_F4C_Phantom_II_CLU_ESP",
+            "Descriptor_Unit_Mi_6_trans_SOV",
+            "Descriptor_Unit_Star_266_trans_POL",
+            "Descriptor_Unit_Marder_Roland_2_capture_DDR",
+            "Descriptor_Unit_CGage_V150_Commando_US",
+
+            // excluded from FORK version
+            "Descriptor_Unit_Chasseurs_Appui_FR"
+    );
+
     public static void main(String[] args) throws IOException {
         if (args.length != 1) {
             throw new IllegalArgumentException(
@@ -134,6 +165,10 @@ public class UnitVisibilityModifier {
             BatchedReplacementManager batchedReplacementManager
     ) {
         for (var key : surmTacticalUnits.keySet()) {
+            if (blacklistedUnits.contains(key)) {
+                continue;
+            }
+
             var aliasKey = aliasUnitNames.getOrDefault(key, key);
             if (!warnoTacticalUnits.containsKey(aliasKey)) {
                 System.out.println("SURM unique unit: " + key);
