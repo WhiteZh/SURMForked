@@ -1,5 +1,7 @@
 package descriptor;
 
+import util.BatchedReplacementManager;
+
 import java.util.List;
 
 public abstract class DescriptorViewBase<T extends DescriptorViewBase<T>> implements Descriptor<T> {
@@ -38,5 +40,9 @@ public abstract class DescriptorViewBase<T extends DescriptorViewBase<T>> implem
         for (int i = 0; i < lines.size(); ++i) {
             source.set(lineStart - 1 + i, lines.get(i));
         }
+    }
+
+    public void registerBatchReplacementWith(Descriptor<T> other, BatchedReplacementManager batchedReplacementManager) {
+        batchedReplacementManager.register(lineStart - 1, lineEnd - lineStart + 1, other.getLinesOfCode());
     }
 }
