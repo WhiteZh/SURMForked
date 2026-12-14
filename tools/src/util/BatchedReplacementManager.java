@@ -35,9 +35,9 @@ public final class BatchedReplacementManager {
         var res = new ArrayList<String>();
 
         for (int i = 0; i < source.size(); ++i) {
-            var transaction = transactions.getFirst();
+            var transaction = transactions.isEmpty() ? null : transactions.getFirst();
 
-            if (i < transaction.startIndex) {
+            if (transaction == null || i < transaction.startIndex) {
                 res.add(source.get(i));
                 continue;
             }
