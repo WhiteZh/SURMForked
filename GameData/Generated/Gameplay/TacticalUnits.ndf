@@ -9693,7 +9693,7 @@ export Descriptor_Unit_81mm_mortar_US_non_para is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.1
+            UnitConcealmentBonus = 1.5
         ),
         VehicleApparenceModuleDescriptor
         (
@@ -9762,14 +9762,14 @@ export Descriptor_Unit_81mm_mortar_US_non_para is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6100 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 2000.0 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 1000.0 ),
+                ( EOpticalStrength/Standard, 1590.0 ),
+                ( EOpticalStrength/LowAltitude, 1590.0 ),
+                ( EOpticalStrength/HighAltitude, 353.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -20146,7 +20146,7 @@ export Descriptor_Unit_AMX_13_90mm_CMD_FR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 1.4
+            UnitConcealmentBonus = 1.5
         ),
         VehicleApparenceModuleDescriptor
         (
@@ -20236,14 +20236,14 @@ export Descriptor_Unit_AMX_13_90mm_CMD_FR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2050 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4000 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -55347,7 +55347,7 @@ export Descriptor_Unit_Light_Inf_Plt_HQ_US is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.0
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -55426,14 +55426,14 @@ export Descriptor_Unit_Light_Inf_Plt_HQ_US is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -55633,7 +55633,7 @@ export Descriptor_Unit_Plt_HQ_NG_US is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.0
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -55712,14 +55712,14 @@ export Descriptor_Unit_Plt_HQ_NG_US is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -68943,7 +68943,7 @@ export Descriptor_Unit_BGS_RFA is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.5
+            UnitConcealmentBonus = 2.0
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -69027,8 +69027,8 @@ export Descriptor_Unit_BGS_RFA is TEntityDescriptor
                 ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, 7067.0 ),
-                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
                 ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
@@ -69225,7 +69225,7 @@ export Descriptor_Unit_BGS_Ziel_RFA is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 4.0
+            UnitConcealmentBonus = 2.0
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -69304,15 +69304,14 @@ export Descriptor_Unit_BGS_Ziel_RFA is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -69512,7 +69511,7 @@ export Descriptor_Unit_BGS_Gruppe_RFA is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.0
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -69591,14 +69590,14 @@ export Descriptor_Unit_BGS_Gruppe_RFA is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -121489,14 +121488,14 @@ export Descriptor_Unit_Challenger_1_Mk3_CMD_UK is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer * 3100 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4000 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -173872,7 +173871,7 @@ export Descriptor_Unit_Airborne_CCo_FO_US is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -173951,14 +173950,14 @@ export Descriptor_Unit_Airborne_CCo_FO_US is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -174152,7 +174151,7 @@ export Descriptor_Unit_CCo_FO_US is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -174231,14 +174230,14 @@ export Descriptor_Unit_CCo_FO_US is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -174428,7 +174427,7 @@ export Descriptor_Unit_BCo_FO_US is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -174507,14 +174506,14 @@ export Descriptor_Unit_BCo_FO_US is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -174704,7 +174703,7 @@ export Descriptor_Unit_BCo_FO_M270_US is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -174783,14 +174782,14 @@ export Descriptor_Unit_BCo_FO_M270_US is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -174980,7 +174979,7 @@ export Descriptor_Unit_BCo_FO_M110_US is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -175059,14 +175058,14 @@ export Descriptor_Unit_BCo_FO_M110_US is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -175256,7 +175255,7 @@ export Descriptor_Unit_FO_NGF_USMC_US is TEntityDescriptor //ANGLICO naval gunfi
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -175335,14 +175334,14 @@ export Descriptor_Unit_FO_NGF_USMC_US is TEntityDescriptor //ANGLICO naval gunfi
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -180202,7 +180201,7 @@ export Descriptor_Unit_FV101_Scorpion_para_CMD_BEL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 1.0
+            UnitConcealmentBonus = 1.5
         ),
         VehicleApparenceModuleDescriptor
         (
@@ -180292,14 +180291,14 @@ export Descriptor_Unit_FV101_Scorpion_para_CMD_BEL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2050 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4000 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -184871,7 +184870,7 @@ export Descriptor_Unit_FV107_Scimitar_para_CMD_BEL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 1.0
+            UnitConcealmentBonus = 1.5
         ),
         VehicleApparenceModuleDescriptor
         (
@@ -184961,14 +184960,14 @@ export Descriptor_Unit_FV107_Scimitar_para_CMD_BEL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2050 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4000 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -187983,14 +187982,14 @@ export Descriptor_Unit_FV4201_Chieftain_Mk6_CMD_UK is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2050 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4000 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -188522,14 +188521,14 @@ export Descriptor_Unit_FV4201_Chieftain_Mk9_CMD_UK is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2050 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4000 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -296982,14 +296981,14 @@ export Descriptor_Unit_Leopard_1A1A2_CMD_RFA is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*139.9 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4000 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -341369,14 +341368,14 @@ export Descriptor_Unit_M1A1_Abrams_CMD_cav_US is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer* 2600 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4000 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -438247,7 +438246,7 @@ export Descriptor_Unit_Naval_Rifle_PltHQ_POL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.0
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -438326,14 +438325,14 @@ export Descriptor_Unit_Naval_Rifle_PltHQ_POL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -507352,7 +507351,7 @@ export Descriptor_Unit_FO_CAN is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -507431,14 +507430,14 @@ export Descriptor_Unit_FO_CAN is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -507636,7 +507635,7 @@ export Descriptor_Unit_FO_BN_CAN is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -507715,14 +507714,14 @@ export Descriptor_Unit_FO_BN_CAN is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -508453,7 +508452,7 @@ export Descriptor_Unit_FO_DDR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -508532,14 +508531,14 @@ export Descriptor_Unit_FO_DDR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -508729,7 +508728,7 @@ export Descriptor_Unit_FO_BM21_DDR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -508808,14 +508807,14 @@ export Descriptor_Unit_FO_BM21_DDR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -509005,7 +509004,7 @@ export Descriptor_Unit_FO_122_DDR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -509084,14 +509083,14 @@ export Descriptor_Unit_FO_122_DDR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -509281,7 +509280,7 @@ export Descriptor_Unit_FO_130_DDR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -509360,14 +509359,14 @@ export Descriptor_Unit_FO_130_DDR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -509557,7 +509556,7 @@ export Descriptor_Unit_FO_152_DDR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -509636,14 +509635,14 @@ export Descriptor_Unit_FO_152_DDR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -509833,7 +509832,7 @@ export Descriptor_Unit_FO_BCo_DDR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -509912,14 +509911,14 @@ export Descriptor_Unit_FO_BCo_DDR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -510682,7 +510681,7 @@ export Descriptor_Unit_FO_ESP is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -510761,15 +510760,14 @@ export Descriptor_Unit_FO_ESP is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -510966,7 +510964,7 @@ export Descriptor_Unit_FO_BN_ESP is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -511045,15 +511043,14 @@ export Descriptor_Unit_FO_BN_ESP is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -512325,7 +512322,7 @@ export Descriptor_Unit_FO_BEL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -512404,15 +512401,14 @@ export Descriptor_Unit_FO_BEL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -512601,7 +512597,7 @@ export Descriptor_Unit_FO_BCo_BEL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -512680,15 +512676,14 @@ export Descriptor_Unit_FO_BCo_BEL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -512877,7 +512872,7 @@ export Descriptor_Unit_FO_BCo_203_BEL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -512956,15 +512951,14 @@ export Descriptor_Unit_FO_BCo_203_BEL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -513153,7 +513147,7 @@ export Descriptor_Unit_airborne_FO_FR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 4.0
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -513232,14 +513226,14 @@ export Descriptor_Unit_airborne_FO_FR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -513432,7 +513426,7 @@ export Descriptor_Unit_FO_BCo_FR is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -513511,14 +513505,14 @@ export Descriptor_Unit_FO_BCo_FR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -518373,7 +518367,7 @@ export Descriptor_Unit_FO_NL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -518452,14 +518446,14 @@ export Descriptor_Unit_FO_NL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -518647,7 +518641,7 @@ export Descriptor_Unit_FO_110_NL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -518726,14 +518720,14 @@ export Descriptor_Unit_FO_110_NL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -518921,7 +518915,7 @@ export Descriptor_Unit_FO_BCO_NL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -519000,14 +518994,14 @@ export Descriptor_Unit_FO_BCO_NL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -519480,7 +519474,7 @@ export Descriptor_Unit_FO_POL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -519559,14 +519553,14 @@ export Descriptor_Unit_FO_POL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -519763,7 +519757,7 @@ export Descriptor_Unit_FO_152_POL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -519842,14 +519836,14 @@ export Descriptor_Unit_FO_152_POL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -520046,7 +520040,7 @@ export Descriptor_Unit_FO_122_POL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -520125,14 +520119,14 @@ export Descriptor_Unit_FO_122_POL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -520329,7 +520323,7 @@ export Descriptor_Unit_FO_BCo_POL is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -520408,14 +520402,14 @@ export Descriptor_Unit_FO_BCo_POL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -525050,7 +525044,7 @@ export Descriptor_Unit_FO_RFA is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -525129,14 +525123,14 @@ export Descriptor_Unit_FO_RFA is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -525325,7 +525319,7 @@ export Descriptor_Unit_FO_BCo_RFA is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -525404,14 +525398,14 @@ export Descriptor_Unit_FO_BCo_RFA is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -525600,7 +525594,7 @@ export Descriptor_Unit_FO_BCo_MLRS_RFA is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -525679,14 +525673,14 @@ export Descriptor_Unit_FO_BCo_MLRS_RFA is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -525875,7 +525869,7 @@ export Descriptor_Unit_FO_BCo_M110_RFA is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -525954,14 +525948,14 @@ export Descriptor_Unit_FO_BCo_M110_RFA is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -526150,7 +526144,7 @@ export Descriptor_Unit_FO_BCo_2pz_RFA is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -526229,14 +526223,14 @@ export Descriptor_Unit_FO_BCo_2pz_RFA is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -526705,7 +526699,7 @@ export Descriptor_Unit_FO_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -526784,14 +526778,14 @@ export Descriptor_Unit_FO_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -526980,7 +526974,7 @@ export Descriptor_Unit_FO_krasnopol_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -527059,14 +527053,14 @@ export Descriptor_Unit_FO_krasnopol_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -527255,7 +527249,7 @@ export Descriptor_Unit_FO_BM21_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -527334,14 +527328,14 @@ export Descriptor_Unit_FO_BM21_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -527530,7 +527524,7 @@ export Descriptor_Unit_FO_122_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -527609,14 +527603,14 @@ export Descriptor_Unit_FO_122_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -527805,7 +527799,7 @@ export Descriptor_Unit_FO_152_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -527884,14 +527878,14 @@ export Descriptor_Unit_FO_152_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -528080,7 +528074,7 @@ export Descriptor_Unit_FO_BCo_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -528159,14 +528153,14 @@ export Descriptor_Unit_FO_BCo_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -528355,7 +528349,7 @@ export Descriptor_Unit_FO_BCo_203_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -528434,14 +528428,14 @@ export Descriptor_Unit_FO_BCo_203_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -528630,7 +528624,7 @@ export Descriptor_Unit_FO_BCo_BM27_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -528709,14 +528703,14 @@ export Descriptor_Unit_FO_BCo_BM27_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -528905,7 +528899,7 @@ export Descriptor_Unit_FO_BCo_BM30_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -528984,14 +528978,14 @@ export Descriptor_Unit_FO_BCo_BM30_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -529180,7 +529174,7 @@ export Descriptor_Unit_FO_BCo_Heavy_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -529259,14 +529253,14 @@ export Descriptor_Unit_FO_BCo_Heavy_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -529455,7 +529449,7 @@ export Descriptor_Unit_FO_BCo_AB_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -529534,14 +529528,14 @@ export Descriptor_Unit_FO_BCo_AB_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -529734,7 +529728,7 @@ export Descriptor_Unit_airborne_FO_SOV is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -529813,14 +529807,14 @@ export Descriptor_Unit_airborne_FO_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -531441,7 +531435,7 @@ export Descriptor_Unit_FO_TCH is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -531520,15 +531514,14 @@ export Descriptor_Unit_FO_TCH is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -531724,7 +531717,7 @@ export Descriptor_Unit_FO_152_TCH is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -531803,15 +531796,14 @@ export Descriptor_Unit_FO_152_TCH is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -532007,7 +531999,7 @@ export Descriptor_Unit_FO_BN_TCH is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -532086,15 +532078,14 @@ export Descriptor_Unit_FO_BN_TCH is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
-            OpticalStrengths = MAP
-            [
-                (EOpticalStrength/Standard, OpticalStrengthReducer*2000 * ScoutOpticBonus),
-                (EOpticalStrength/LowAltitude, OpticAltCorr * 3500 * ScoutOpticBonus),
-                (EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 * ScoutOpticBonus)
+            OpticalStrengths = MAP [
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -533400,7 +533391,7 @@ export Descriptor_Unit_FO_UK is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -533479,14 +533470,14 @@ export Descriptor_Unit_FO_UK is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -533677,7 +533668,7 @@ export Descriptor_Unit_FO_105_UK is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -533756,14 +533747,14 @@ export Descriptor_Unit_FO_105_UK is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -533954,7 +533945,7 @@ export Descriptor_Unit_FO_BCo_UK is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -534033,14 +534024,14 @@ export Descriptor_Unit_FO_BCo_UK is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -534231,7 +534222,7 @@ export Descriptor_Unit_FO_BCo_M270_UK is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -534310,14 +534301,14 @@ export Descriptor_Unit_FO_BCo_M270_UK is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -534508,7 +534499,7 @@ export Descriptor_Unit_FO_BCo_M110_UK is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.5
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -534587,14 +534578,14 @@ export Descriptor_Unit_FO_BCo_M110_UK is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 7067.0 ),
+                ( EOpticalStrength/LowAltitude, 7067.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -574972,14 +574963,14 @@ export Descriptor_Unit_T72M1_Wilk_CMD_POL is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*1780 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 1500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 2000.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -578746,14 +578737,14 @@ export Descriptor_Unit_T72S_CMD_TCH is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*1780 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 1500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 2000.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -579297,14 +579288,14 @@ export Descriptor_Unit_T72S_CMD_DDR is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*1780 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 1500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 2000.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -583824,14 +583815,14 @@ export Descriptor_Unit_T80U_K5_SOV is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*1780 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 1500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 2000.0 ),
+                ( EOpticalStrength/Standard, 2473.0 ),
+                ( EOpticalStrength/LowAltitude, 2473.0 ),
+                ( EOpticalStrength/HighAltitude, 706.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
@@ -624585,7 +624576,7 @@ export Descriptor_Unit_Vysadkari_PLT_TCH is TEntityDescriptor
         ),
         TVisibilityModuleDescriptor
         (
-            UnitConcealmentBonus = 2.8
+            UnitConcealmentBonus = 2.0
         ),
         InfantryApparenceModuleDescriptor
         (
@@ -624664,14 +624655,14 @@ export Descriptor_Unit_Vysadkari_PLT_TCH is TEntityDescriptor
         TScannerConfigurationDescriptor
         (
             VisionRangesGRU = MAP [
-                ( EVisionRange/Standard, 6000 ),
-                ( EVisionRange/LowAltitude, 11370 ),
-                ( EVisionRange/HighAltitude, 12370 ),
+                ( EVisionRange/Standard, 3500.0 ),
+                ( EVisionRange/LowAltitude, 4947.0 ),
+                ( EVisionRange/HighAltitude, 5654.0 ),
             ]
             OpticalStrengths = MAP [
-                ( EOpticalStrength/Standard, OpticalStrengthReducer*2000 ),
-                ( EOpticalStrength/LowAltitude, OpticAltCorr * 3500 ),
-                ( EOpticalStrength/HighAltitude, OpticAltCorr * 4500.0 ),
+                ( EOpticalStrength/Standard, 3180.0 ),
+                ( EOpticalStrength/LowAltitude, 3180.0 ),
+                ( EOpticalStrength/HighAltitude, 1413.0 ),
             ]
         ),
         TReverseScannerWithIdentificationDescriptor
