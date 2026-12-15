@@ -14,13 +14,13 @@
 // AccCorrHE						  is 0.65 // for direct fire HE and HEAT apply on top of standard acc corr to account for greater drop
 // AccCorrHEAT						  is 0.8 // for flatter shooting NATO HEAT rounds
 // AccCorrHEAC						  is 0.2 // for HE autocannons
-// AccCorrRifle				      is 0.2 // 0.04 
+// AccCorrRifle				      is 0.2 // 0.04
 // AccCorrCarb				      	  is 0.15 // 0.05
 // AccCorrMG						  is 0.1 // 0.02
 // AccCorrSMG						  is 0.12 // 0.04
 // AccCorrRKT						  is 0.23//33 // 0.4
 // AccCorrATGM						  is 1.3 // 0.4
-// AccCorrMANPAD					  is 0.6923076923 //cuts stinger A to 9% accuracy which aligns to 20%	
+// AccCorrMANPAD					  is 0.6923076923 //cuts stinger A to 9% accuracy which aligns to 20%
 // AccCorrAirRKT					  is 0.5
 // AccCorrAA						  is 0.07 // 0.05
 // AccCorrSniper					  is 10.0 //offsets inf size accuracy reduction (maybe too agressive)
@@ -41,7 +41,7 @@
 // RangeCorrAAM					  is 0.55
 // BombRadiusCorr					  is 1.5
 // GRUCorr							  is 0.00489908621//0.00465142368 //0.01359141195
-// ArtyAimTimeCorr					  is 1.28
+// ArtyAimTimeCorr					  is 1.0
 
 Ammo_Arty_Off_Map_Tochka_U is TAmmunitionDescriptor //155 area barrage
 (
@@ -91,7 +91,7 @@ Ammo_Arty_Off_Map_Tochka_U is TAmmunitionDescriptor //155 area barrage
     TimeBetweenTwoSalvos_Max          = 10.0
     ShotsCountPerSalvo                    = 1
     NbSalvosShootOnPosition           = 1
-    SupplyCost                        = 100.0 
+    SupplyCost                        = 100.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -154,7 +154,7 @@ Ammo_Arty_Off_Map_ATACMS is TAmmunitionDescriptor //155 area barrage
     TimeBetweenTwoSalvos_Max          = 10.0
     ShotsCountPerSalvo                    = 1
     NbSalvosShootOnPosition           = 1
-    SupplyCost                        = 100.0 
+    SupplyCost                        = 100.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -188,7 +188,7 @@ Ammo_Arty_Off_Map_122_area_suppress is TAmmunitionDescriptor //122 area suppress
 	CorrectedShotDispersionMultiplier = 0.25
 	RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -217,7 +217,7 @@ Ammo_Arty_Off_Map_122_area_suppress is TAmmunitionDescriptor //122 area suppress
     TimeBetweenTwoSalvos_Min          = 9.1
     TimeBetweenTwoSalvos_Max          = 11.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
 	NbSalvosShootOnPosition           = 7
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -282,7 +282,7 @@ Ammo_Arty_Off_Map_DPICM is TAmmunitionDescriptor //155 DPICM
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -345,7 +345,7 @@ Ammo_Arty_Off_Map_105_area_suppress is TAmmunitionDescriptor //155 area barrage
     TimeBetweenTwoSalvos_Min          = 9.1
     TimeBetweenTwoSalvos_Max          = 11.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 7
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -410,7 +410,7 @@ Ammo_Arty_Off_Map_105_point is TAmmunitionDescriptor //155 area barrage
     TimeBetweenTwoSalvos_Max          = 6.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 7
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -474,7 +474,7 @@ Ammo_Arty_Off_Map_105_area is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Max          = 6.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 15
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -538,7 +538,7 @@ Ammo_Arty_Off_Map_105_smoke is TAmmunitionDescriptor //155 area smoke
     TimeBetweenTwoSalvos_Max          = 6.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 15
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -571,7 +571,7 @@ Ammo_Arty_Off_Map_122_area is TAmmunitionDescriptor //122 area barrage fires way
 	CorrectedShotDispersionMultiplier = 0.25
 	RadiusSplashPhysicalDamagesGRU    = 33
     PhysicalDamages                   = 4.05
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -601,7 +601,7 @@ Ammo_Arty_Off_Map_122_area is TAmmunitionDescriptor //122 area barrage fires way
     TimeBetweenTwoSalvos_Max          = 6.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 18
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -666,7 +666,7 @@ Ammo_Arty_Off_Map_122_area_airburst is TAmmunitionDescriptor //122 area barrage 
     TimeBetweenTwoSalvos_Max          = 6.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 18
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -700,7 +700,7 @@ Ammo_Arty_Off_Map_130_area is TAmmunitionDescriptor //122 area barrage fires way
     RadiusSplashPhysicalDamagesGRU    = ((36) )
     PhysicalDamages                   = 4.15
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -730,7 +730,7 @@ Ammo_Arty_Off_Map_130_area is TAmmunitionDescriptor //122 area barrage fires way
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 15
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -764,7 +764,7 @@ Ammo_Arty_Off_Map_122_area_full_battalion is TAmmunitionDescriptor //122 area ba
 	CorrectedShotDispersionMultiplier = 0.25
 	RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -794,7 +794,7 @@ Ammo_Arty_Off_Map_122_area_full_battalion is TAmmunitionDescriptor //122 area ba
     TimeBetweenTwoSalvos_Max          = 6.0
     ShotsCountPerSalvo                    = 18
     NbSalvosShootOnPosition           = 15
-    SupplyCost                        = 1800.0 
+    SupplyCost                        = 1800.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -858,7 +858,7 @@ Ammo_Arty_Off_Map_122_smoke is TAmmunitionDescriptor //155 area smoke
     TimeBetweenTwoSalvos_Max          = 6.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 15
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -1013,7 +1013,7 @@ Ammo_Arty_Off_Map_BM30_300mm is TAmmunitionDescriptor //155 area barrage
     TimeBetweenTwoFx                  = 0.3
     MaximumRangeGRU                   = 22290
     AngleDispersion                   = 0.0
-    DispersionAtMaxRangeGRU           = 4*((750)) //currently guessing similar to BM-27 lacking better sources 
+    DispersionAtMaxRangeGRU           = 4*((750)) //currently guessing similar to BM-27 lacking better sources
     DispersionAtMinRangeGRU           = 4*((750))
     SalvoShotsSorted          		  = false
 	CorrectedShotDispersionMultiplier = 0.25
@@ -1148,7 +1148,7 @@ Ammo_Arty_Off_Map_Teruel_HE is TAmmunitionDescriptor //155 area barrage
     RadiusSplashPhysicalDamagesGRU    = 33 //122 rockets supposedly don't fragment quite as well
     PhysicalDamages                   = 4.45
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr * 57 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr * 57
     SuppressDamages                   = ArtySuppressCorr * 140.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -1277,7 +1277,7 @@ Ammo_Arty_Off_Map_BM21_122mm is TAmmunitionDescriptor //155 area barrage
     RadiusSplashPhysicalDamagesGRU    = 30 //122 rockets supposedly don't fragment quite as well
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -1339,7 +1339,7 @@ Ammo_Arty_Off_Map_LARS_110mm is TAmmunitionDescriptor //155 area barrage
     DispersionAtMinRangeGRU           = 4*((350))
     SalvoShotsSorted          		  = false
 	CorrectedShotDispersionMultiplier = 0.25
-	RadiusSplashPhysicalDamagesGRU    = 30 
+	RadiusSplashPhysicalDamagesGRU    = 30
     PhysicalDamages                   = 3.285
     RadiusSplashSuppressDamagesGRU    = (ArtySuppressRadCorr *75 )
     SuppressDamages                   = ArtySuppressCorr * 115.0
@@ -1378,7 +1378,7 @@ Ammo_Arty_Off_Map_LARS_110mm is TAmmunitionDescriptor //155 area barrage
     AffichageMunitionParSalve         = 216
     SmokeDescriptor                   = nil
     IgnoreInflammabilityConditions    = true
-    FireDescriptor                    = $/GFX/Weapon/Descriptor_Fire_Direct_hit_Arty  
+    FireDescriptor                    = $/GFX/Weapon/Descriptor_Fire_Direct_hit_Arty
     FireTriggeringProbability         = 1.0
     IsHarmlessForAllies               = false
     PiercingWeapon                    = false
@@ -1435,7 +1435,7 @@ Ammo_Arty_Off_Map_M107_175mm is TAmmunitionDescriptor //203 area barrage
     TimeBetweenTwoSalvos_Min          = 22.0
     TimeBetweenTwoSalvos_Max          = 26.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -1499,7 +1499,7 @@ Ammo_Arty_Off_Map_203_area is TAmmunitionDescriptor //203 area barrage
     TimeBetweenTwoSalvos_Min          = 24.0
     TimeBetweenTwoSalvos_Max          = 28.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 6
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -1563,7 +1563,7 @@ Ammo_Arty_Off_Map_203_area_pion is TAmmunitionDescriptor //203 area barrage
     TimeBetweenTwoSalvos_Min          = 24.0
     TimeBetweenTwoSalvos_Max          = 28.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 6
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -1628,7 +1628,7 @@ Ammo_Arty_Off_Map_203_point is TAmmunitionDescriptor //203 point barrage
     TimeBetweenTwoSalvos_Max          = 36.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -1692,7 +1692,7 @@ Ammo_Arty_Off_Map_203_point_pion is TAmmunitionDescriptor //203 point barrage
     TimeBetweenTwoSalvos_Max          = 20.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -1758,7 +1758,7 @@ Ammo_Arty_Off_Map_Mk7_406mm_Mk145 is TAmmunitionDescriptor //16in/50 Mk 7 Iowa c
     TimeBetweenTwoSalvos_Min          = 28.0
     TimeBetweenTwoSalvos_Max          = 32.0
     ShotsCountPerSalvo                    = 9
-    SupplyCost                        = 900.0 
+    SupplyCost                        = 900.0
     NbSalvosShootOnPosition           = 5
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -1822,7 +1822,7 @@ Ammo_Arty_Off_Map_Mk7_406mm_Mk146 is TAmmunitionDescriptor //16in/50 Mk 7 Iowa c
     TimeBetweenTwoSalvos_Min          = 28.0
     TimeBetweenTwoSalvos_Max          = 32.0
     ShotsCountPerSalvo                    = 9
-    SupplyCost                        = 900.0 
+    SupplyCost                        = 900.0
     NbSalvosShootOnPosition           = 5
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -1886,7 +1886,7 @@ Ammo_Arty_Off_Map_MRSI is TAmmunitionDescriptor //155 area barrage
     TimeBetweenTwoSalvos_Max          = 0.6
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 5
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -1901,7 +1901,7 @@ Ammo_Arty_Off_Map_MRSI is TAmmunitionDescriptor //155 area barrage
     PitchForParabolic                 = 0.7853981633974483
     DamageTypeEvolutionOverRangeDescriptor  = nil
 )
-Ammo_Arty_Off_Map_Precis_Rapide is TAmmunitionDescriptor //155 point 
+Ammo_Arty_Off_Map_Precis_Rapide is TAmmunitionDescriptor //155 point
 (
     DescriptorId                      = GUID:{8865652e-6a86-49cf-95d9-50d3b4958c6c}
     WeaponCursorType                  = Weapon_Cursor_CorrectedArtillery
@@ -1949,7 +1949,7 @@ Ammo_Arty_Off_Map_Precis_Rapide is TAmmunitionDescriptor //155 point
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 6 //needs work (was 12, which seems excessive)
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -2014,7 +2014,7 @@ Ammo_Arty_Off_Map_Precis_Soutenu is TAmmunitionDescriptor //area barrage FIST //
     TimeBetweenTwoSalvos_Max          = 10.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 12
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -2077,7 +2077,7 @@ Ammo_Arty_Off_Map_Zone_Rapide_smoke is TAmmunitionDescriptor //155 area smoke
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -2140,7 +2140,7 @@ Ammo_Arty_Off_Map_Zone_Rapide_152_smoke is TAmmunitionDescriptor //152 area smok
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -2203,7 +2203,7 @@ Ammo_Arty_Off_Map_155_full_batt is TAmmunitionDescriptor //155 area barrage full
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 18
-    SupplyCost                        = 1800.0 
+    SupplyCost                        = 1800.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -2267,7 +2267,7 @@ Ammo_Arty_Off_Map_Zone_Rapide is TAmmunitionDescriptor //155 area barrage
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -2332,7 +2332,7 @@ Ammo_Arty_Off_Map_Zone_Rapide_airburst is TAmmunitionDescriptor //155 area barra
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -2395,7 +2395,7 @@ Ammo_Arty_Off_Map_Zone_Rapide_152 is TAmmunitionDescriptor //152 area barrage
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -2460,7 +2460,7 @@ Ammo_Arty_Off_Map_Zone_Rapide_152_airburst is TAmmunitionDescriptor //152 area b
     TimeBetweenTwoSalvos_Min          = 4.0
     TimeBetweenTwoSalvos_Max          = 8.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     NbSalvosShootOnPosition           = 12
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -2524,7 +2524,7 @@ Ammo_Arty_Off_Map_Zone_Soutenu is TAmmunitionDescriptor //area suppress //curren
     TimeBetweenTwoSalvos_Max          = 14.0
     ShotsCountPerSalvo                    = 6
     NbSalvosShootOnPosition           = 7
-    SupplyCost                        = 600.0 
+    SupplyCost                        = 600.0
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
     SimultaneousShotsCount          = 1
@@ -2872,7 +2872,7 @@ Ammo_AutoCanon_AP_23mm_NS23 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = AC_AP_corr * 0.18
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 102 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 102 * 0.1209058738
     SuppressDamages                   = 15.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -2934,7 +2934,7 @@ Ammo_AutoCanon_AP_25mm_KBA is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = AC_AP_corr * 0.22
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 106 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 106 * 0.1209058738
     SuppressDamages                   = 19.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -2980,7 +2980,7 @@ Ammo_AutoCanon_AP_25mm_M242_Bushmaster_Late is TAmmunitionDescriptor
     DescriptorId                      = GUID:{fdc977ef-9565-45ee-a4f7-1491a6013504}
     WeaponCursorType                  = Weapon_Cursor_FastCanon
     MinMaxCategory                    = MinMax_AutocanonHE
-    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=4) 
+    Arme                              = TDamageTypeRTTI(Family=DamageFamily_ap Index=4)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetitM242APFSDST'
     FxPower                           = EFXPower/Moyen
@@ -3866,7 +3866,7 @@ Ammo_AutoCanon_HE_23mm_Bitube_Gsh23L is TAmmunitionDescriptor
     MinimumRangeGRU                   = 4
     AngleDispersion                   = 0.0
     DispersionAtMaxRangeGRU           = 8
-	DispersionAtMinRangeGRU           = 1												 
+	DispersionAtMinRangeGRU           = 1
     SalvoShotsSorted          		  = false
     RadiusSplashPhysicalDamagesGRU    = ((17) * 0.1209058738 )
     PhysicalDamages                   = 0.4
@@ -3937,7 +3937,7 @@ Ammo_AutoCanon_HE_23mm_NS23 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 3
     PhysicalDamages                   = 0.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738
     SuppressDamages                   = ACSuppressCorr * 25.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -4003,7 +4003,7 @@ Ammo_AutoCanon_HE_25mm_KBA is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 3
     PhysicalDamages                   = 0.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738
     SuppressDamages                   = ACSuppressCorr * 28.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -4626,7 +4626,7 @@ Ammo_AutoCanon_HE_M693_F1_20mm is TAmmunitionDescriptor
     AffichageMunitionParSalve         = 10
     SmokeDescriptor                   = nil
     FireDescriptor                    = nil
-    FireTriggeringProbability         = 0.05											
+    FireTriggeringProbability         = 0.05
     IsHarmlessForAllies               = false
     PiercingWeapon                    = false
     TandemCharge                      = false
@@ -4845,7 +4845,7 @@ Ammo_Bomb_BIN_375kg_Napalm_x6 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 58
     PhysicalDamages                   = 2.38
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 272 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 272 * 0.1209058738
     SuppressDamages                   = 449.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -5708,10 +5708,10 @@ Ammo_Bomb_BME_330C_277kg_x6 is TAmmunitionDescriptor //needs work unused
     DispersionAtMaxRangeGRU           = ((50))
     DispersionAtMinRangeGRU           = ((50))
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 248 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 248 * 0.1209058738
     PhysicalDamages                   = 2.16
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 450 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 450 * 0.1209058738
     SuppressDamages                   = 225.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -5772,10 +5772,10 @@ Ammo_Bomb_BRF_1000kg_x2 is TAmmunitionDescriptor //needs work
     DispersionAtMaxRangeGRU           = ((50))
     DispersionAtMinRangeGRU           = ((50))
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 340 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 340 * 0.1209058738
     PhysicalDamages                   = 13.2
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 200 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 200 * 0.1209058738
     SuppressDamages                   = 1320.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -8288,7 +8288,7 @@ Ammo_Bomb_GBU_24_x1 is TAmmunitionDescriptor //potentially needs to be in the mi
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 1
-    SupplyCost                        = 100.0 
+    SupplyCost                        = 100.0
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -8353,7 +8353,7 @@ Ammo_Bomb_GBU_24_x2 is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 2
-    SupplyCost                        = 200.0 
+    SupplyCost                        = 200.0
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -11163,10 +11163,10 @@ Ammo_Bomb_ODAB_500PM_500kg_Thermobaric_x2 is TAmmunitionDescriptor //needs work
     DispersionAtMaxRangeGRU           = ((500) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 160 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 160 * 0.1209058738
     PhysicalDamages                   = 3.5
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 330 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 330 * 0.1209058738
     SuppressDamages                   = 800.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -11231,7 +11231,7 @@ Ammo_Bomb_ODAB_500PM_500kg_Thermobaric_x4 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 145
     PhysicalDamages                   = 3.5
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 330 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 330 * 0.1209058738
     SuppressDamages                   = 800.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -12183,10 +12183,10 @@ Ammo_Canon_AP_100mm_D10T_early_HEAT is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 10
     DispersionAtMinRangeGRU           = 1
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738
     SuppressDamages                   = 90.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -12429,7 +12429,7 @@ Ammo_Canon_AP_105mm_CN105 is TAmmunitionDescriptor //unused
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738
     SuppressDamages                   = 94.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -12909,7 +12909,7 @@ Ammo_Canon_AP_105mm_CN_105_F1_late_ESP is TAmmunitionDescriptor //unused
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 15 
+    RadiusSplashSuppressDamagesGRU    = 15
     SuppressDamages                   = 71.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -13150,7 +13150,7 @@ Ammo_Canon_AP_105mm_L7_Centurion is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 15 
+    RadiusSplashSuppressDamagesGRU    = 15
     SuppressDamages                   = 79.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -13535,7 +13535,7 @@ Ammo_Canon_AP_105mm_L7A3_BE is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 15 
+    RadiusSplashSuppressDamagesGRU    = 15
     SuppressDamages                   = 79.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -13596,7 +13596,7 @@ Ammo_Canon_AP_105mm_L7A3_CAN is TAmmunitionDescriptor //these had a SABCA comput
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 15 
+    RadiusSplashSuppressDamagesGRU    = 15
     SuppressDamages                   = 79.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -13766,7 +13766,7 @@ Ammo_Canon_AP_105mm_L7A3_Leo1A4 is TAmmunitionDescriptor
     DamageTypeEvolutionOverRangeDescriptor  = ~/DamageTypeEvolutionOverRangeDescriptor_Rapira
 )
 Ammo_Canon_AP_105mm_L7A3_Leo1A5 is TAmmunitionDescriptor
-(														
+(
     DescriptorId                      = GUID:{e069793a-03e7-4a7b-8fbb-92b1b059dcf4}
     WeaponCursorType                  = Weapon_Cursor_Canon
     MinMaxCategory                    = MinMax_CanonAP
@@ -14092,7 +14092,7 @@ Ammo_Canon_AP_105mm_M68 is TAmmunitionDescriptor //M774 since these are all NG t
     DispersionAtMaxRangeGRU           = ((300) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((50) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 3 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 3 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
     RadiusSplashSuppressDamagesGRU    = 101
@@ -14343,7 +14343,7 @@ Ammo_Canon_AP_105mm_M68_M48A5 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 15 
+    RadiusSplashSuppressDamagesGRU    = 15
     SuppressDamages                   = 79.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -15707,10 +15707,10 @@ Ammo_Canon_AP_120_mm_L11A5_Mk8 is TAmmunitionDescriptor //needs work
     DispersionAtMaxRangeGRU           = ((300) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((50) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 60 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 60 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 120 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 120 * 0.1209058738
     SuppressDamages                   = 82.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -17308,7 +17308,7 @@ Ammo_Canon_AP_125_mm_2A46_T72M2 is TAmmunitionDescriptor //wilk
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738
     SuppressDamages                   = 85.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -17367,7 +17367,7 @@ Ammo_Canon_AP_125_mm_2A46M is TAmmunitionDescriptor //T-72S only so 1A40-1 FCS w
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738
     SuppressDamages                   = 85.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -17426,7 +17426,7 @@ Ammo_Canon_AP_125_mm_2A46M_SOV is TAmmunitionDescriptor //T-72B only so 1A40-1 F
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738
     SuppressDamages                   = 85.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -17485,7 +17485,7 @@ Ammo_Canon_AP_125_mm_2A46M_wSvir_SOV is TAmmunitionDescriptor //T-72B only so 1A
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738
     SuppressDamages                   = 85.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -17544,7 +17544,7 @@ Ammo_Canon_AP_125_mm_2A46M_wSvir is TAmmunitionDescriptor //T-72B only so 1A40-1
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 124 * 0.1209058738
     SuppressDamages                   = 85.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -17845,7 +17845,7 @@ Ammo_Canon_AP_125_mm_2A46_2 is TAmmunitionDescriptor //needs work
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 15 
+    RadiusSplashSuppressDamagesGRU    = 15
     SuppressDamages                   = 85.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -17966,7 +17966,7 @@ Ammo_Canon_AP_2A18_122mm is TAmmunitionDescriptor
 	RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
 	ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -18150,7 +18150,7 @@ Ammo_Canon_AP_2B16_NONA_K_120mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738
     SuppressDamages                   = 120.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -18644,7 +18644,7 @@ Ammo_Canon_AP_76mm_M32A1_Walker is TAmmunitionDescriptor //needs work unused
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 113 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 113 * 0.1209058738
     SuppressDamages                   = 64.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -19015,10 +19015,10 @@ Ammo_Canon_AP_85mm_ASU is TAmmunitionDescriptor //needs work
     DispersionAtMaxRangeGRU           = ((300) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((50) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 3 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 3 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 90 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 90 * 0.1209058738
     SuppressDamages                   = 61.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -19196,7 +19196,7 @@ Ammo_Canon_AP_85mm_K52 is TAmmunitionDescriptor //needs work swappe to HEAT sinc
     DispersionAtMaxRangeGRU           = ((300) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((50) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 3 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 3 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
     RadiusSplashSuppressDamagesGRU    = 81
@@ -20237,7 +20237,7 @@ Ammo_Canon_AP_D30_122mm is TAmmunitionDescriptor
 	RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
 	ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -20360,7 +20360,7 @@ Ammo_Canon_AP_KS19_100mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 100 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 100 * 0.1209058738
     SuppressDamages                   = 68.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -25008,7 +25008,7 @@ Ammo_Canon_HE_105mmCN_105_F1_late_EM2 is TAmmunitionDescriptor
     TargetOnlyOneUnitInDistrict       = true
     HitRollRuleDescriptor = TDiceHitRollRuleDescriptor
     (
-        
+
          BaseCriticModifier = 15
          BaseHitValueModifiers =
          [
@@ -25072,7 +25072,7 @@ Ammo_Canon_HE_AP_105mmCN_105_F1_late_EM2 is TAmmunitionDescriptor
     TargetOnlyOneUnitInDistrict       = true
     HitRollRuleDescriptor = TDiceHitRollRuleDescriptor
     (
-        
+
          BaseCriticModifier = 15
          BaseHitValueModifiers =
          [
@@ -26199,7 +26199,7 @@ Ammo_Canon_HE_120_mm_L11A5_Mk9 is TAmmunitionDescriptor
     TandemCharge                      = false
     DamageTypeEvolutionOverRangeDescriptor  = nil
 )
-Ammo_Canon_HE_120_mm_L44 is TAmmunitionDescriptor 
+Ammo_Canon_HE_120_mm_L44 is TAmmunitionDescriptor
 (
     DescriptorId                      = GUID:{3315940b-d538-4169-b393-65708e0a49c2}
     WeaponCursorType                  = Weapon_Cursor_Canon
@@ -32392,7 +32392,7 @@ Ammo_Canon_HE_KS30_130mm is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 3
-    SupplyCost                        = 48.78 
+    SupplyCost                        = 48.78
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -32557,7 +32557,7 @@ Ammo_Canon_HE_direct_2A51_120mm is TAmmunitionDescriptor //needs work
     RadiusSplashPhysicalDamagesGRU    = ((36) )
     PhysicalDamages                   = 4.15
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -32620,7 +32620,7 @@ Ammo_Canon_HEAT_105mm_L7_Centurion_AVRE is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.7
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 126 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 126 * 0.1209058738
     SuppressDamages                   = 94.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -34021,10 +34021,10 @@ Ammo_Canon_HEAT_85mm_ASU is TAmmunitionDescriptor //needs work
     DispersionAtMaxRangeGRU           = ((300) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((50) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 9 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 9 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 108 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 108 * 0.1209058738
     SuppressDamages                   = 81.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -34912,7 +34912,7 @@ Ammo_DCA_1_canon_Bofors_upgrade_40mm_autoloader is TAmmunitionDescriptor
     TandemCharge                      = false
     DamageTypeEvolutionOverRangeDescriptor  = ~/DamageTypeEvolutionOverRangeDescriptor_DCA
 )
-Ammo_DCA_1_canon_Bofors_upgrade_40mm_plane is TAmmunitionDescriptor 
+Ammo_DCA_1_canon_Bofors_upgrade_40mm_plane is TAmmunitionDescriptor
 (
     DescriptorId                      = GUID:{7e5756e1-1f1e-4877-baba-e36484f3bcb9}
     WeaponCursorType                  = Weapon_Cursor_FastCanon
@@ -35911,7 +35911,7 @@ Ammo_DCA_1_canon_KS19_100mm_plane is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 1
-    SupplyCost                        = 34.14 
+    SupplyCost                        = 34.14
     NbSalvosShootOnPosition           = 4
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -35973,7 +35973,7 @@ Ammo_DCA_1_canon_KS30_130mm is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 3
-    SupplyCost                        = 48.78 
+    SupplyCost                        = 48.78
     NbSalvosShootOnPosition           = 4
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -36267,10 +36267,10 @@ Ammo_DCA_1_canon_T20_20mm is TAmmunitionDescriptor //unused
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 10 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 10 * 0.1209058738
     PhysicalDamages                   = 0.3
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 88 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 88 * 0.1209058738
     SuppressDamages                   = 30.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -37473,7 +37473,7 @@ Ammo_DCA_2_canon_Jod_23mm is TAmmunitionDescriptor //needs work
     Arme                              = TDamageTypeRTTI(Family=DamageFamily_balledca Index=1)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetitDualFK20HEFI'
-    FxPower                           = EFXPower/Moyen    
+    FxPower                           = EFXPower/Moyen
     TimeBetweenTwoShots               = 0.1
     TimeBetweenTwoFx                  = 0.06
     MaximumRangeGRU                   = 1500
@@ -37536,7 +37536,7 @@ Ammo_DCA_2_canon_Jod_23mm_plane is TAmmunitionDescriptor //needs work
     Arme                              = TDamageTypeRTTI(Family=DamageFamily_balledca Index=1)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetitDualFK20HEFI'
-    FxPower                           = EFXPower/Moyen    
+    FxPower                           = EFXPower/Moyen
     TimeBetweenTwoShots               = 0.1
     TimeBetweenTwoFx                  = 0.06
     MaximumRangeAirplaneGRU                    = 2500
@@ -37597,7 +37597,7 @@ Ammo_DCA_2_canon_Jod_towed_23mm is TAmmunitionDescriptor //needs work
     Arme                              = TDamageTypeRTTI(Family=DamageFamily_balledca Index=1)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetitDualFK20HEFI'
-    FxPower                           = EFXPower/Moyen    
+    FxPower                           = EFXPower/Moyen
     TimeBetweenTwoShots               = 0.1
     TimeBetweenTwoFx                  = 0.06
     MaximumRangeGRU                   = 1500
@@ -37661,7 +37661,7 @@ Ammo_DCA_2_canon_Jod_towed_23mm_plane is TAmmunitionDescriptor //needs work
     Arme                              = TDamageTypeRTTI(Family=DamageFamily_balledca Index=1)
     ProjectileType                    = EProjectileType/Obus
     ImpactHappening                   = 'CanonPetitDualFK20HEFI'
-    FxPower                           = EFXPower/Moyen    
+    FxPower                           = EFXPower/Moyen
     TimeBetweenTwoShots               = 0.1
     TimeBetweenTwoFx                  = 0.06
     MaximumRangeAirplaneGRU                    = 2500
@@ -39676,10 +39676,10 @@ Ammo_DCA_4_canon_KPV_14_5mm is TAmmunitionDescriptor //next 3 need work
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 126 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 126 * 0.1209058738
     SuppressDamages                   = 41.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -39702,7 +39702,7 @@ Ammo_DCA_4_canon_KPV_14_5mm is TAmmunitionDescriptor //next 3 need work
         DistanceToTarget = true
     )
 
-													  
+
     AimingTime                        = 8.0 * 0.65
     TimeBetweenTwoSalvos              = 0.5
     TimeBetweenTwoSalvos_Min          = -1.0
@@ -40030,7 +40030,7 @@ Ammo_DCA_4_canon_ZPU4_14_5mm is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 40
-    SupplyCost                        = 6.4  
+    SupplyCost                        = 6.4
     NbSalvosShootOnPosition           = 4
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -40092,7 +40092,7 @@ Ammo_DCA_4_canon_ZPU4_14_5mm_plane is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 40
-    SupplyCost                        = 6.4  
+    SupplyCost                        = 6.4
     NbSalvosShootOnPosition           = 4
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -40156,7 +40156,7 @@ Ammo_DCA_4_canon_ZPU4_towed_14_5mm is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 40
-    SupplyCost                        = 6.4  
+    SupplyCost                        = 6.4
     NbSalvosShootOnPosition           = 4
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -40510,7 +40510,7 @@ Ammo_DCA_4_canons_AZP_23_Amur_23mm_PSNR is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 3
     PhysicalDamages                   = 0.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = 46.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -40573,7 +40573,7 @@ Ammo_DCA_4_canons_AZP_23_Amur_23mm_PSNR_plane is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 0.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = 46.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -42654,7 +42654,7 @@ Ammo_FM_AKM is TAmmunitionDescriptor
     PhysicalDamages                   = 0.05
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
     TirIndirect                       = false
@@ -42784,7 +42784,7 @@ Ammo_FM_AKM_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.05
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
     TirIndirect                       = false
@@ -42848,7 +42848,7 @@ Ammo_FM_AKS_74 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -42911,7 +42911,7 @@ Ammo_FM_AKS_74_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -42975,7 +42975,7 @@ Ammo_FM_AK_74 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43368,7 +43368,7 @@ Ammo_FM_AK_74_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43432,7 +43432,7 @@ Ammo_FM_C7A1 is TAmmunitionDescriptor //needs work unused
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43496,7 +43496,7 @@ Ammo_FM_CETME_C is TAmmunitionDescriptor
     PhysicalDamages                   = 0.22
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43560,7 +43560,7 @@ Ammo_FM_CETME_L is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43623,7 +43623,7 @@ Ammo_FM_CETME_L_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43686,7 +43686,7 @@ Ammo_FM_CETME_C_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.22
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43749,7 +43749,7 @@ Ammo_FM_C7A1_fullauto is TAmmunitionDescriptor //needs work unused
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43813,7 +43813,7 @@ Ammo_FM_FAL is TAmmunitionDescriptor
     PhysicalDamages                   = 0.22
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -43877,7 +43877,7 @@ Ammo_FM_FAL_C1 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.22
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44006,7 +44006,7 @@ Ammo_FM_FAL_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.22
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44069,7 +44069,7 @@ Ammo_FM_FAL_C1_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.22
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44133,7 +44133,7 @@ Ammo_FM_FAMAS is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44196,7 +44196,7 @@ Ammo_FM_FAMAS_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44260,7 +44260,7 @@ Ammo_FM_FNC is TAmmunitionDescriptor
 	PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44323,7 +44323,7 @@ Ammo_FM_FNC_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44387,7 +44387,7 @@ Ammo_FM_FNC_Para is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44450,7 +44450,7 @@ Ammo_FM_FNC_Para_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44514,7 +44514,7 @@ Ammo_FM_G3KA4 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44577,7 +44577,7 @@ Ammo_FM_G3KA4_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44640,7 +44640,7 @@ Ammo_FM_G3KA4_DMR is TAmmunitionDescriptor
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44699,7 +44699,7 @@ Ammo_FM_Garand is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
     TirIndirect                       = false
@@ -44829,7 +44829,7 @@ Ammo_FM_KMS_72 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44892,7 +44892,7 @@ Ammo_FM_KMS_72_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -44955,7 +44955,7 @@ Ammo_FM_L1A1_SLR is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45019,7 +45019,7 @@ Ammo_FM_L85A1 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45081,7 +45081,7 @@ Ammo_FM_M1_Carbine is TAmmunitionDescriptor
     PhysicalDamages                   = 0.05
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
     TirIndirect                       = false
@@ -45144,7 +45144,7 @@ Ammo_FM_L85A1_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45208,7 +45208,7 @@ Ammo_FM_M14 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45271,7 +45271,7 @@ Ammo_FM_M14_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45335,7 +45335,7 @@ Ammo_FM_M16 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45398,7 +45398,7 @@ Ammo_FM_M16_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45462,7 +45462,7 @@ Ammo_FM_M16A1 is TAmmunitionDescriptor //needs work
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45526,7 +45526,7 @@ Ammo_FM_M16A2_C7A1 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45657,7 +45657,7 @@ Ammo_FM_M16A2_C7A1_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45720,7 +45720,7 @@ Ammo_FM_M16A1_fullauto is TAmmunitionDescriptor //needs work
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45783,7 +45783,7 @@ Ammo_FM_MAS_56 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1.2
-    SuppressDamages                   = BulletSuppressCorr * 21.0 
+    SuppressDamages                   = BulletSuppressCorr * 21.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45847,7 +45847,7 @@ Ammo_FM_Mpi_AKS_74NK is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45910,7 +45910,7 @@ Ammo_FM_Mpi_AKS_74NK_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -45974,7 +45974,7 @@ Ammo_FM_Mpi_AK_74N is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46103,7 +46103,7 @@ Ammo_FM_Mpi_AK_74N_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46167,7 +46167,7 @@ Ammo_FM_SIG_540 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46228,7 +46228,7 @@ Ammo_FM_SIG_540_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46290,7 +46290,7 @@ Ammo_FM_SIG_543 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46419,7 +46419,7 @@ Ammo_FM_SIG_543_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46483,7 +46483,7 @@ Ammo_FM_StG_941 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46546,7 +46546,7 @@ Ammo_FM_StG_941_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46610,7 +46610,7 @@ Ammo_FM_StG_942 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46739,7 +46739,7 @@ Ammo_FM_StG_942_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46803,7 +46803,7 @@ Ammo_FM_Tantal is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46866,7 +46866,7 @@ Ammo_FM_Tantal_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46930,7 +46930,7 @@ Ammo_FM_Vz58 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -46992,7 +46992,7 @@ Ammo_FM_Vz58_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.05
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -47056,7 +47056,7 @@ Ammo_FM_Vz58V is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -47118,7 +47118,7 @@ Ammo_FM_Vz58V_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.05
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
     TirIndirect                       = false
@@ -47182,7 +47182,7 @@ Ammo_FM_kbk_AK is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -47245,7 +47245,7 @@ Ammo_FM_kbk_AK_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.21
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -47309,7 +47309,7 @@ Ammo_FM_kbk_AKM is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -47570,7 +47570,7 @@ Ammo_FM_kbk_AKM_fullauto is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -47632,7 +47632,7 @@ Ammo_Gatling_AP_M197_20mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = AC_AP_corr * 0.15
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 92 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 92 * 0.1209058738
     SuppressDamages                   = 15.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -47906,7 +47906,7 @@ Ammo_Gatling_M197_20mm is TAmmunitionDescriptor
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
-    TirReflexe                        = true 
+    TirReflexe                        = true
     ProjectileSpeedGRU                = 850
     NoiseDissimulationMalus           = 1.5
     ShotsBeforeMaxNoise               = 20
@@ -48772,10 +48772,10 @@ Ammo_GatlingAir_ADEN_Mk4_30mm_x2 is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 8
     DispersionAtMinRangeGRU           = 0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 23 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 23 * 0.1209058738
     PhysicalDamages                   = 0.6
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 60 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 60 * 0.1209058738
     SuppressDamages                   = 36.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -48866,7 +48866,7 @@ Ammo_GatlingAir_AP_GAU8_30mm is TAmmunitionDescriptor //bookmark
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 120
-    SupplyCost                        = 2  
+    SupplyCost                        = 2
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -49128,7 +49128,7 @@ Ammo_GatlingAir_DEFA_30mm_x1 is TAmmunitionDescriptor
     CanShootOnPosition                = false
     CanShootWhileMoving               = true
     HasDeploymentTime                 = false
-    SimultaneousShotsCount          = 2 
+    SimultaneousShotsCount          = 2
     AffichageMunitionParSalve         = 42
     SmokeDescriptor                   = nil
     FireDescriptor                    = $/GFX/Weapon/Descriptor_Fire_Incendie
@@ -49387,7 +49387,7 @@ Ammo_GatlingAir_GAU8_30mm is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 120
-    SupplyCost                        = 2  
+    SupplyCost                        = 2
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -49422,10 +49422,10 @@ Ammo_GatlingAir_GSh_23_23mm is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 8
     DispersionAtMinRangeGRU           = 0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 20 * 0.1209058738
     PhysicalDamages                   = 0.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738
     SuppressDamages                   = ACSuppressCorr * 25.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -49551,10 +49551,10 @@ Ammo_GatlingAir_GSh_23_23mm_x3 is TAmmunitionDescriptor //unused
     DispersionAtMaxRangeGRU           = 8
     DispersionAtMinRangeGRU           = 0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 20 * 0.1209058738
     PhysicalDamages                   = 0.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738
     SuppressDamages                   = ACSuppressCorr * 25.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -49616,10 +49616,10 @@ Ammo_GatlingAir_Gsh_23_6_23mm is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 8
     DispersionAtMinRangeGRU           = 0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 20 * 0.1209058738
     PhysicalDamages                   = 0.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738
     SuppressDamages                   = ACSuppressCorr * 25.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -50273,10 +50273,10 @@ Ammo_GatlingAir_NR23_23mm_x3 is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 8
     DispersionAtMinRangeGRU           = 0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 20 * 0.1209058738
     PhysicalDamages                   = 0.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738
     SuppressDamages                   = 30.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -50461,7 +50461,7 @@ Ammo_Grenade_Satchel_Charge is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = ((10) * 0.1209058738 )
     DispersionAtMinRangeGRU           = 1
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 500 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 500 * 0.1209058738
     PhysicalDamages                   = 2.0
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = 21
@@ -50522,7 +50522,7 @@ Ammo_Grenade_US_mk2 is TAmmunitionDescriptor //unused may want to reintroduce bu
     DispersionAtMaxRangeGRU           = ((10) * 0.1209058738 )
     DispersionAtMinRangeGRU           = 1
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 500 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 500 * 0.1209058738
     PhysicalDamages                   = 2.0
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = 21
@@ -52026,7 +52026,7 @@ Ammo_HMG_team_12_7_mm_M2HB_M63 is TAmmunitionDescriptor
     TirIndirect                       = false
     TirReflexe                        = true
     ProjectileSpeedGRU                = 662
-    NoiseDissimulationMalus           = 4.0    
+    NoiseDissimulationMalus           = 4.0
 	ShotsBeforeMaxNoise               = 40
     TargetOnlyOneUnitInDistrict       = true
     HitRollRuleDescriptor = TDiceHitRollRuleDescriptor
@@ -52091,7 +52091,7 @@ Ammo_HMG_team_12_7_mm_NSV is TAmmunitionDescriptor
     TirIndirect                       = false
     TirReflexe                        = true
     ProjectileSpeedGRU                = 631
-    NoiseDissimulationMalus           = 4.0    
+    NoiseDissimulationMalus           = 4.0
 	ShotsBeforeMaxNoise               = 40
     TargetOnlyOneUnitInDistrict       = true
     HitRollRuleDescriptor = TDiceHitRollRuleDescriptor
@@ -52155,7 +52155,7 @@ Ammo_HMG_team_12_7_mm_NSV_6U6 is TAmmunitionDescriptor
     TirIndirect                       = false
     TirReflexe                        = true
     ProjectileSpeedGRU                = 631
-    NoiseDissimulationMalus           = 4.0    
+    NoiseDissimulationMalus           = 4.0
 	ShotsBeforeMaxNoise               = 40
     TargetOnlyOneUnitInDistrict       = true
     HitRollRuleDescriptor = TDiceHitRollRuleDescriptor
@@ -52220,7 +52220,7 @@ Ammo_HMG_team_14_5_mm_KPVT is TAmmunitionDescriptor
     TirIndirect                       = false
     TirReflexe                        = true
     ProjectileSpeedGRU                = 631
-    NoiseDissimulationMalus           = 4.0    
+    NoiseDissimulationMalus           = 4.0
 	ShotsBeforeMaxNoise               = 40
     TargetOnlyOneUnitInDistrict       = true
     HitRollRuleDescriptor = TDiceHitRollRuleDescriptor
@@ -52276,7 +52276,7 @@ Ammo_Howz_Canon_2A18_Howitzer_122mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -52409,7 +52409,7 @@ Ammo_Howz_Canon_2A18_Howitzer_122mm_TOWED is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -52499,7 +52499,7 @@ Ammo_Howz_Canon_2A36_SP_152mm is TAmmunitionDescriptor//needs work
             (EBaseHitValueModifier/Targeted, 0.0),
          ]
         DistanceToTarget = true
-    )			 
+    )
     AimingTime                        = 50.0 * 0.65
     TimeBetweenTwoSalvos              = 10.0
     TimeBetweenTwoSalvos_Min          = -1.0
@@ -52671,10 +52671,10 @@ Ammo_Howz_Canon_2A36_towed_152mm is TAmmunitionDescriptor //needs work
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.7
-    RadiusSplashPhysicalDamagesGRU    = 194 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 194 * 0.1209058738
     PhysicalDamages                   = 3.1
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 388 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 388 * 0.1209058738
     SuppressDamages                   = 194.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -52804,10 +52804,10 @@ Ammo_Howz_Canon_2A44_Howitzer_203mm is TAmmunitionDescriptor
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.7
-    RadiusSplashPhysicalDamagesGRU    = 269 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 269 * 0.1209058738
     PhysicalDamages                   = 4.466
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 538 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 538 * 0.1209058738
     SuppressDamages                   = 264.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -52969,7 +52969,7 @@ Ammo_Howz_Canon_2A44_Howitzer_203mm_late is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 2
-    SupplyCost                        = 200 
+    SupplyCost                        = 200
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -53036,7 +53036,7 @@ Ammo_Howz_Canon_2A44_Howitzer_203mm_late_SMOKE is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 2
-    SupplyCost                        = 200 
+    SupplyCost                        = 200
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -53073,7 +53073,7 @@ Ammo_Howz_Canon_2A51_Howitzer_120mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = ((36) )
     PhysicalDamages                   = 4.15
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -53368,7 +53368,7 @@ Ammo_Howz_Canon_2A64_152mm is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 170.76 
+    SupplyCost                        = 170.76
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -53433,7 +53433,7 @@ Ammo_Howz_Canon_2A64_152mm_Direct is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 6
-    SupplyCost                        = 170.76 
+    SupplyCost                        = 170.76
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -53599,10 +53599,10 @@ Ammo_Howz_Canon_2A65_SP_152mm_Direct is TAmmunitionDescriptor //now Ammo_Howz_Ca
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 98 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 98 * 0.1209058738
     SuppressDamages                   = 152.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -53661,10 +53661,10 @@ Ammo_Howz_Canon_2A65_152mm_Direct is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 98 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 98 * 0.1209058738
     SuppressDamages                   = 137.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -53722,10 +53722,10 @@ Ammo_Howz_Canon_2A65_towed_152mm is TAmmunitionDescriptor
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.7
-    RadiusSplashPhysicalDamagesGRU    = 198 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 198 * 0.1209058738
     PhysicalDamages                   = 3.04
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 380 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 380 * 0.1209058738
     SuppressDamages                   = 209.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -53858,7 +53858,7 @@ Ammo_Howz_Canon_2B16_NONA_K_120mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = ((36) )
     PhysicalDamages                   = 4.15
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -53991,7 +53991,7 @@ Ammo_Howz_Canon_A19_Howitzer_122mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -54054,10 +54054,10 @@ Ammo_Howz_Canon_A19_Howitzer_122mm_Direct is TAmmunitionDescriptor //unused
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 98 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 98 * 0.1209058738
     SuppressDamages                   = 122.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -55552,10 +55552,10 @@ Ammo_Howz_Canon_D20_towed_152mm is TAmmunitionDescriptor //needs work
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.7
-    RadiusSplashPhysicalDamagesGRU    = 194 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 194 * 0.1209058738
     PhysicalDamages                   = 3.1
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 388 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 388 * 0.1209058738
     SuppressDamages                   = 194.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -55618,10 +55618,10 @@ Ammo_Howz_Canon_D20_towed_152mm_Direct is TAmmunitionDescriptor //needs work
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 106 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 106 * 0.1209058738
     SuppressDamages                   = 152.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -55945,10 +55945,10 @@ Ammo_Howz_Canon_D22_Howitzer_152mm_late_guided is TAmmunitionDescriptor
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.25
-    RadiusSplashPhysicalDamagesGRU    = 228 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 228 * 0.1209058738
     PhysicalDamages                   = 3.04
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 350 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 350 * 0.1209058738
     SuppressDamages                   = 209.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -56146,7 +56146,7 @@ Ammo_Howz_Canon_D30_Howitzer_122mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -58050,10 +58050,10 @@ Ammo_Howz_Canon_M114_39_Howitzer_155mm is TAmmunitionDescriptor//needs work
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.7
-    RadiusSplashPhysicalDamagesGRU    = 194 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 194 * 0.1209058738
     PhysicalDamages                   = 3.1
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 388 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 388 * 0.1209058738
     SuppressDamages                   = 194.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -58119,7 +58119,7 @@ Ammo_Howz_Canon_M114_39_Howitzer_155mm_Direct_HEAT is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 11
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 182 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 182 * 0.1209058738
     SuppressDamages                   = 137.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -58175,10 +58175,10 @@ Ammo_Howz_Canon_M114_39_Howitzer_155mm_Direct_HE is TAmmunitionDescriptor//needs
     AngleDispersion                   = 0.0
     DispersionAtMaxRangeGRU           = 3
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738
     SuppressDamages                   = 152.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -58303,10 +58303,10 @@ Ammo_Howz_Canon_M114_Howitzer_155mm is TAmmunitionDescriptor//needs work
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.7
-    RadiusSplashPhysicalDamagesGRU    = 194 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 194 * 0.1209058738
     PhysicalDamages                   = 3.1
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 388 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 388 * 0.1209058738
     SuppressDamages                   = 194.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -58372,7 +58372,7 @@ Ammo_Howz_Canon_M114_Howitzer_155mm_Direct_HEAT is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 11
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 182 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 182 * 0.1209058738
     SuppressDamages                   = 137.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -58427,13 +58427,13 @@ Ammo_Howz_Canon_M114_Howitzer_155mm_Direct_HE is TAmmunitionDescriptor//needs wo
     MinimumRangeGRU                   = 6
     AngleDispersion                   = 0.0
     DispersionAtMaxRangeGRU           = 3
-																  
+
     SalvoShotsSorted          		  = false
-										   
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738
     SuppressDamages                   = 152.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -58553,17 +58553,17 @@ Ammo_Howz_Canon_M115_towed_203mm is TAmmunitionDescriptor//needs work
     TimeBetweenTwoFx                  = 6.0
     MaximumRangeGRU                   = 8905
     MinimumRangeGRU                   = 765
-														
-														
+
+
     AngleDispersion                   = 0.0
     DispersionAtMaxRangeGRU           = ((500) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.7
-    RadiusSplashPhysicalDamagesGRU    = 254 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 254 * 0.1209058738
     PhysicalDamages                   = 4.466
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 508 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 508 * 0.1209058738
     SuppressDamages                   = 264.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -58624,13 +58624,13 @@ Ammo_Howz_Canon_M115_towed_203mm_Direct_HE is TAmmunitionDescriptor//needs work
     MinimumRangeGRU                   = 6
     AngleDispersion                   = 0.0
     DispersionAtMaxRangeGRU           = 3
-																  
+
     SalvoShotsSorted          		  = false
-										   
-    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738 
+
+    RadiusSplashPhysicalDamagesGRU    = 12 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 107 * 0.1209058738
     SuppressDamages                   = 152.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -59646,7 +59646,7 @@ Ammo_Howz_Canon_M201A1_Howitzer_203mm is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 2
-    SupplyCost                        = 200 
+    SupplyCost                        = 200
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -59712,7 +59712,7 @@ Ammo_Howz_Canon_M201A1_Howitzer_203mm_SMOKE is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 2
-    SupplyCost                        = 200 
+    SupplyCost                        = 200
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -59746,10 +59746,10 @@ Ammo_Howz_Canon_M198_Howitzer_155mm_guided is TAmmunitionDescriptor
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.25
-    RadiusSplashPhysicalDamagesGRU    = 232 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 232 * 0.1209058738
     PhysicalDamages                   = 3.1
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 356 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 356 * 0.1209058738
     SuppressDamages                   = 213.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -59977,7 +59977,7 @@ Ammo_Howz_Canon_M201A1_Howitzer_203mm_late_SMOKE is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 3
-    SupplyCost                        = 200 
+    SupplyCost                        = 200
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -60013,7 +60013,7 @@ Ammo_Howz_Canon_M240_SP_240mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 48.36
     PhysicalDamages                   = 5.004
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 480 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 480 * 0.1209058738
     SuppressDamages                   = 350.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -60145,7 +60145,7 @@ Ammo_Howz_Canon_M30_Howitzer_122mm is TAmmunitionDescriptor//needs work
     RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -60211,7 +60211,7 @@ Ammo_Howz_Canon_M30_Howitzer_122mm_Direct is TAmmunitionDescriptor//needs work
     RadiusSplashPhysicalDamagesGRU    = ((33) )
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -60484,7 +60484,7 @@ Ammo_Howz_Canon_M46_Howitzer_130mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = ((36) )
     PhysicalDamages                   = 4.15
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -60526,7 +60526,7 @@ Ammo_Howz_Canon_M46_Howitzer_130mm is TAmmunitionDescriptor
     FireTriggeringProbability         = 1.0
     IsHarmlessForAllies               = false
     PiercingWeapon                    = false
-    TandemCharge                      = false 
+    TandemCharge                      = false
     PitchForParabolic                 = 0.7853981633974483
     DamageTypeEvolutionOverRangeDescriptor  = nil
 )
@@ -60592,7 +60592,7 @@ Ammo_Howz_Canon_M46_Howitzer_130mm_SMOKE is TAmmunitionDescriptor
     FireTriggeringProbability         = 0.05
     IsHarmlessForAllies               = false
     PiercingWeapon                    = false
-    TandemCharge                      = false 
+    TandemCharge                      = false
     PitchForParabolic                 = 0.7853981633974483
     DamageTypeEvolutionOverRangeDescriptor  = nil
 )
@@ -62963,10 +62963,10 @@ Ammo_Lance_grenade_M129_40mm is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = ((400) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((50) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 42 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 42 * 0.1209058738
     PhysicalDamages                   = 0.7
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 80 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 80 * 0.1209058738
     SuppressDamages                   = ACSuppressCorr * 40.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -63518,10 +63518,10 @@ Ammo_M185_155mm_NUKE is TAmmunitionDescriptor //unused
     DispersionAtMinRangeGRU           = ((500) * 0.1209058738 )
     SalvoShotsSorted          		  = false
     CorrectedShotDispersionMultiplier = 0.7
-    RadiusSplashPhysicalDamagesGRU    = 800 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 800 * 0.1209058738
     PhysicalDamages                   = 102.4
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 1600 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 1600 * 0.1209058738
     SuppressDamages                   = 800.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -63891,7 +63891,7 @@ Ammo_MMG_AANF1_7_62mm is TAmmunitionDescriptor
     PiercingWeapon                    = false
 	TandemCharge                      = false
     DamageTypeEvolutionOverRangeDescriptor  = nil //~/DamageTypeEvolutionOverRangeDescriptor_MG
-)														  
+)
 Ammo_MMG_AANF1_7_62mm_remote is TAmmunitionDescriptor
 (
     DescriptorId                      = GUID:{93b7de13-41bd-4b16-9ad7-5642569febb5}
@@ -64018,7 +64018,7 @@ Ammo_MMG_AANF1_7_62mm_x2 is TAmmunitionDescriptor
     IsHarmlessForAllies               = true
     PiercingWeapon                    = false
     TandemCharge                      = false
-    DamageTypeEvolutionOverRangeDescriptor  = nil //~/DamageTypeEvolutionOverRangeDescriptor_MG		
+    DamageTypeEvolutionOverRangeDescriptor  = nil //~/DamageTypeEvolutionOverRangeDescriptor_MG
 )
 Ammo_MMG_DTM_7_62mm is TAmmunitionDescriptor
 (
@@ -64209,7 +64209,7 @@ Ammo_MMG_FN_MAG_7_62mm is TAmmunitionDescriptor
     IsHarmlessForAllies               = false
 	PiercingWeapon                    = false
     TandemCharge                      = false
-    DamageTypeEvolutionOverRangeDescriptor  = nil //~/DamageTypeEvolutionOverRangeDescriptor_MG										 
+    DamageTypeEvolutionOverRangeDescriptor  = nil //~/DamageTypeEvolutionOverRangeDescriptor_MG
 )
 Ammo_MMG_FN_MAG_7_62mm_Helo is TAmmunitionDescriptor
 (
@@ -68471,10 +68471,10 @@ export Ammo_Mort_Helico_Leger is TAmmunitionDescriptor
     MaximumRangeGRU                   = 55
     AngleDispersion                   = 0.0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 100 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 100 * 0.1209058738
     PhysicalDamages                   = 2.0
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 100 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 100 * 0.1209058738
     SuppressDamages                   = 250.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -68527,10 +68527,10 @@ export Ammo_Mort_Helico_Moyen is TAmmunitionDescriptor
     MaximumRangeGRU                   = 55
     AngleDispersion                   = 0.0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 200 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 200 * 0.1209058738
     PhysicalDamages                   = 4.0
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 200 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 200 * 0.1209058738
     SuppressDamages                   = 500.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -68583,10 +68583,10 @@ export Ammo_Mort_Helico_Ultra_Leger is TAmmunitionDescriptor
     MaximumRangeGRU                   = 55
     AngleDispersion                   = 0.0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 50 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = 125.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -68856,10 +68856,10 @@ export Ammo_Mort_Unite_ravitaillement is TAmmunitionDescriptor //may roll this b
     MaximumRangeGRU                   = 55
     AngleDispersion                   = 0.0
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 2 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 2 * 0.1209058738
     PhysicalDamages                   = 0.01
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 3 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 3 * 0.1209058738
     SuppressDamages                   = 2.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -70880,7 +70880,7 @@ Ammo_Mortier_M240_240mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 48.36
     PhysicalDamages                   = 5.004
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 480 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 480 * 0.1209058738
     SuppressDamages                   = 350.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -71075,10 +71075,10 @@ Ammo_Mortier_M240_240mm_EXT_Cluster is TAmmunitionDescriptor //unused as doesn't
     DispersionAtMaxRangeGRU           = ((1150) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((200) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 360 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 360 * 0.1209058738
     PhysicalDamages                   = 5.004
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 432 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 432 * 0.1209058738
     SuppressDamages                   = 350.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -71208,10 +71208,10 @@ Ammo_Mortier_M240_240mm_SMOKE is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 140
     DispersionAtMinRangeGRU           = 50
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 17 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 17 * 0.1209058738
     PhysicalDamages                   = 0.2085
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 20 * 0.1209058738
     SuppressDamages                   = 15.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -71797,7 +71797,7 @@ Ammo_Mortier_M43_160mm is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 140
     DispersionAtMinRangeGRU           = 35
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 244 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 244 * 0.1209058738
     PhysicalDamages                   = 1.342
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = (ArtySuppressRadCorr*75 )
@@ -73791,7 +73791,7 @@ Ammo_PM_AKSU_74 is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = BulletSuppressRadCorr * 1
-    SuppressDamages                   = BulletSuppressCorr * 18.0 
+    SuppressDamages                   = BulletSuppressCorr * 18.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -74047,7 +74047,7 @@ Ammo_PM_C1 is TAmmunitionDescriptor //needs work unused
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 0.0425
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 12 * 0.1209058738
     SuppressDamages                   = 10.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -75286,7 +75286,7 @@ Ammo_PM_PPSh is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 1
     PhysicalDamages                   = 0.04
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 10 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 10 * 0.1209058738
     SuppressDamages                   = 5.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -75669,7 +75669,7 @@ Ammo_PM_Z70B is TAmmunitionDescriptor //unused
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 0.0425
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 12 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 12 * 0.1209058738
     SuppressDamages                   = 10.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -75734,7 +75734,7 @@ Ammo_PM_uzi is TAmmunitionDescriptor
     PhysicalDamages                   = 0.2
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = ((13) * 0.1209058738 )
-    SuppressDamages                   = BulletSuppressCorr * 23.0 
+    SuppressDamages                   = BulletSuppressCorr * 23.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
     TirIndirect                       = false
@@ -75863,7 +75863,7 @@ Ammo_Pave_Claw_30mm is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 98 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 98 * 0.1209058738
     SuppressDamages                   = 17.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -75952,7 +75952,7 @@ Ammo_Pave_Claw_AP_30mm is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 120
-    SupplyCost                        = 2  
+    SupplyCost                        = 2
     CanShootOnPosition                = false
     CanShootWhileMoving               = true
     HasDeploymentTime                 = false
@@ -76736,7 +76736,7 @@ Ammo_Pod_UPK_23_250_AP_23mm_x2_avion is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 168
-    SupplyCost                        = 2.0  
+    SupplyCost                        = 2.0
     NbSalvosShootOnPosition           = 3
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -77003,7 +77003,7 @@ Ammo_Pod_UPK_23_250_HE_23mm_x2_avion is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 168
-    SupplyCost                        = 2.0  
+    SupplyCost                        = 2.0
     NbSalvosShootOnPosition           = 3
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -78593,10 +78593,10 @@ Ammo_RocketAir_Grom_57mm_x32 is TAmmunitionDescriptor //unused
     DispersionAtMaxRangeGRU           = 65 //a guess but we'll work on this with XP levels
     DispersionAtMinRangeGRU           = 8
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 28 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 28 * 0.1209058738
     PhysicalDamages                   = 1.6
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 57 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 57 * 0.1209058738
     SuppressDamages                   = 38.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -79986,7 +79986,7 @@ Ammo_RocketAir_S24_240mm_x2_helo is TAmmunitionDescriptor //needs work
     TimeBetweenTwoSalvos_Min          = 0.75
     TimeBetweenTwoSalvos_Max          = 1.5
     ShotsCountPerSalvo                    = 2
-    SupplyCost                        = 200 
+    SupplyCost                        = 200
     NbSalvosShootOnPosition           = 2
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -80051,7 +80051,7 @@ Ammo_RocketAir_S24_240mm_x2 is TAmmunitionDescriptor //needs work
     TimeBetweenTwoSalvos_Min          = 0.75
     TimeBetweenTwoSalvos_Max          = 1.5
     ShotsCountPerSalvo                    = 2
-    SupplyCost                        = 75 
+    SupplyCost                        = 75
     NbSalvosShootOnPosition           = 2
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -80528,7 +80528,7 @@ Ammo_RocketAir_S24_240mm_x4 is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = 0.75
     TimeBetweenTwoSalvos_Max          = 1.5
     ShotsCountPerSalvo                    = 4
-    SupplyCost                        = 170 
+    SupplyCost                        = 170
     NbSalvosShootOnPosition           = 2
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -80696,7 +80696,7 @@ Ammo_RocketAir_S5_57mm_x16 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = ((15) )
     PhysicalDamages                   = 1.6
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 57 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 57 * 0.1209058738
     SuppressDamages                   = 38.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -81012,10 +81012,10 @@ Ammo_RocketAir_S5_57mm_x32_BTR is TAmmunitionDescriptor //unused
     DispersionAtMaxRangeGRU           = 35
     DispersionAtMinRangeGRU           = 5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 16 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 16 * 0.1209058738
     PhysicalDamages                   = 0.57
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 31 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 31 * 0.1209058738
     SuppressDamages                   = 57.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -81591,10 +81591,10 @@ Ammo_RocketAir_TBrandt_100mm_x16 is TAmmunitionDescriptor //needs work, unused
     DispersionAtMaxRangeGRU           = 65 //a guess but we'll work on this with XP levels
     DispersionAtMinRangeGRU           = 8
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 23 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 23 * 0.1209058738
     PhysicalDamages                   = 0.8
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 44 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 44 * 0.1209058738
     SuppressDamages                   = 80.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -81654,10 +81654,10 @@ Ammo_RocketAir_TBrandt_100mm_x8 is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = 65 //a guess but we'll work on this with XP levels
     DispersionAtMinRangeGRU           = 8
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 23 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 23 * 0.1209058738
     PhysicalDamages                   = 0.8
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 44 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 44 * 0.1209058738
     SuppressDamages                   = 80.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = false
@@ -82121,7 +82121,7 @@ Ammo_RocketArt_9F53F_122mm_airburst_x50 is TAmmunitionDescriptor //wider AoE, no
     RadiusSplashPhysicalDamagesGRU    = 68 //airburst gives wider AoE
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *80 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *80
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -82134,7 +82134,7 @@ Ammo_RocketArt_9F53F_122mm_airburst_x50 is TAmmunitionDescriptor //wider AoE, no
     NoiseDissimulationMalus           = 0.0
     ShotsBeforeMaxNoise               = 1
 	TargetOnlyOneUnitInDistrict       = false
-	
+
     HitRollRuleDescriptor = TDiceHitRollRuleDescriptor
     (
         BaseCriticModifier = 25
@@ -82797,7 +82797,7 @@ Ammo_RocketArt_M13_130mm_x32 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 32 //122 rockets supposedly don't fragment quite as well
     PhysicalDamages                   = 4.25
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *57 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *57
     SuppressDamages                   = ArtySuppressCorr * 135.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -83081,7 +83081,7 @@ Ammo_RocketArt_M21OF_122mm is TAmmunitionDescriptor //BM21 reference
     RadiusSplashPhysicalDamagesGRU    = 30 //122 rockets supposedly don't fragment quite as well
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -83282,7 +83282,7 @@ Ammo_RocketArt_M21OF_122mm_x12 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 30 //122 rockets supposedly don't fragment quite as well
     PhysicalDamages                   = 4.05
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54 
+    RadiusSplashSuppressDamagesGRU    = ArtySuppressRadCorr *54
     SuppressDamages                   = ArtySuppressCorr * 127.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -83678,7 +83678,7 @@ Ammo_RocketArt_M26_227mm is TAmmunitionDescriptor
     PitchForParabolic                 = 0.2617993877991494
     DamageTypeEvolutionOverRangeDescriptor  = nil
 )
-Ammo_RocketArt_M26_227mm_Cluster is TAmmunitionDescriptor 
+Ammo_RocketArt_M26_227mm_Cluster is TAmmunitionDescriptor
 (
     DescriptorId                      = GUID:{839ac948-e3f5-4055-8863-e38713569fdb}
     WeaponCursorType                  = Weapon_Cursor_CorrectedArtillery
@@ -84032,10 +84032,10 @@ Ammo_RocketArt_Shmel_136mm_x2 is TAmmunitionDescriptor//needs work
     DispersionAtMaxRangeGRU           = ((1000) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((1000) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 454 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 454 * 0.1209058738
     PhysicalDamages                   = 3.405
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 681 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 681 * 0.1209058738
     SuppressDamages                   = 454.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -84379,7 +84379,7 @@ Ammo_RocketArt_thermobaric_220mm is TAmmunitionDescriptor
 	RadiusSplashPhysicalDamagesGRU    = ((65))
     PhysicalDamages                   = 18.28 // not sure what the warhead yield really should be, this is pretty much a pure guess (more HE than a 220mm rocket over a smaller area)
     ShowDamageInUI                    = true //needs work
-    RadiusSplashSuppressDamagesGRU    = 220 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 220 * 0.1209058738
     SuppressDamages                   = 290.0
     AllowSuppressDamageWhenNoImpact   = true
     DisplaySalveAccuracy              = true
@@ -84476,7 +84476,7 @@ Ammo_RocketArt_thermobaric_220mm_x30 is TAmmunitionDescriptor
     TimeBetweenTwoSalvos_Min          = -1.0
     TimeBetweenTwoSalvos_Max          = -1.0
     ShotsCountPerSalvo                    = 30
-    SupplyCost                        = 3000 
+    SupplyCost                        = 3000
     NbSalvosShootOnPosition           = 1
     CanShootOnPosition                = true
     CanShootWhileMoving               = false
@@ -84880,7 +84880,7 @@ Ammo_RocketInf_B11_RCL_107mm_HE_TOWED is TAmmunitionDescriptor //unused
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 58 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 58 * 0.1209058738
     PhysicalDamages                   = 1.05
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = 101
@@ -84943,10 +84943,10 @@ Ammo_RocketInf_B11_RCL_107mm_TOWED is TAmmunitionDescriptor //unused
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 13 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 13 * 0.1209058738
     PhysicalDamages                   = 1.35
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 109 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 109 * 0.1209058738
     SuppressDamages                   = 95.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -85861,10 +85861,10 @@ Ammo_RocketInf_LRAC_73 is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = ((130) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((50) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 7 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 7 * 0.1209058738
     PhysicalDamages                   = 1.35
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 102 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 102 * 0.1209058738
     SuppressDamages                   = 281.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -87677,10 +87677,10 @@ Ammo_RocketInf_RPG29_RCL_105mm is TAmmunitionDescriptor //needs work
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 14 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 14 * 0.1209058738
     PhysicalDamages                   = 1.55
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 116 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 116 * 0.1209058738
     SuppressDamages                   = 210.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -87737,7 +87737,7 @@ Ammo_RocketInf_RPG29_RCL_105mm_HE is TAmmunitionDescriptor //needs work unused
     DispersionAtMaxRangeGRU           = 3
     DispersionAtMinRangeGRU           = 0.5
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 58 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 58 * 0.1209058738
     PhysicalDamages                   = 1.05
     ShowDamageInUI                    = true
     RadiusSplashSuppressDamagesGRU    = 101
@@ -88777,10 +88777,10 @@ Ammo_RocketInf_WASP_58mm is TAmmunitionDescriptor
     DispersionAtMaxRangeGRU           = ((130) * 0.1209058738 )
     DispersionAtMinRangeGRU           = ((50) * 0.1209058738 )
     SalvoShotsSorted          		  = false
-    RadiusSplashPhysicalDamagesGRU    = 7 * 0.1209058738 
+    RadiusSplashPhysicalDamagesGRU    = 7 * 0.1209058738
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = false
-    RadiusSplashSuppressDamagesGRU    = 92 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 92 * 0.1209058738
     SuppressDamages                   = 254.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = true
@@ -90602,7 +90602,7 @@ Ammo_SAW_RPKS_74_5_56mm is TAmmunitionDescriptor //BMD-3 bow MG
     TimeBetweenTwoSalvos_Min          = 1.2
     TimeBetweenTwoSalvos_Max          = 1.2
     ShotsCountPerSalvo                    = 10
-    SupplyCost                        = 0.1  
+    SupplyCost                        = 0.1
     NbSalvosShootOnPosition           = 4
     CanShootOnPosition                = true
     CanShootWhileMoving               = true
@@ -90836,7 +90836,7 @@ Ammo_Sniper_C3A1 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -90897,7 +90897,7 @@ Ammo_Sniper_CETME_C is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -90957,7 +90957,7 @@ Ammo_Sniper_FAL is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91076,7 +91076,7 @@ Ammo_Sniper_FN_Model_3011 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91136,7 +91136,7 @@ Ammo_Sniper_FRF1 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91195,7 +91195,7 @@ Ammo_Sniper_FRF2 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.092
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = 50.0
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91233,7 +91233,7 @@ Ammo_Sniper_FRF2 is TAmmunitionDescriptor
     PiercingWeapon                    = false
     TandemCharge                      = false
     DamageTypeEvolutionOverRangeDescriptor  = nil
-)													
+)
 Ammo_Sniper_G3A3ZF is TAmmunitionDescriptor
 (
     DescriptorId                      = GUID:{b4d0606e-88dc-4cb8-8340-2a57443fbf33}
@@ -91255,7 +91255,7 @@ Ammo_Sniper_G3A3ZF is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.0
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91511,7 +91511,7 @@ Ammo_Sniper_L1A1_SLR is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91572,7 +91572,7 @@ Ammo_Sniper_L96A1 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91633,7 +91633,7 @@ Ammo_Sniper_M14 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91761,7 +91761,7 @@ Ammo_Sniper_M24 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -91946,7 +91946,7 @@ Ammo_Sniper_M43 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -92271,7 +92271,7 @@ Ammo_Sniper_PSG1 is TAmmunitionDescriptor
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.001
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -92708,7 +92708,7 @@ Ammo_SniperHvy_Barret_M82 is TAmmunitionDescriptor//needs work unused
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.5
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
@@ -92767,7 +92767,7 @@ Ammo_SniperHvy_McMillan_TAC50 is TAmmunitionDescriptor//needs work unused
     RadiusSplashPhysicalDamagesGRU    = 0
     PhysicalDamages                   = 1.5
     ShowDamageInUI                    = true
-    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738 
+    RadiusSplashSuppressDamagesGRU    = 50 * 0.1209058738
     SuppressDamages                   = SniperSuppress
     AllowSuppressDamageWhenNoImpact   = false
     DisplaySalveAccuracy              = false
