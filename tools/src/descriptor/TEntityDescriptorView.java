@@ -7,6 +7,7 @@ public final class TEntityDescriptorView extends DescriptorViewBase<TEntityDescr
     private final String unitName;
     private final Optional<TScannerConfigurationDescriptorView> tScannerConfigurationDescriptorView;
     private final Optional<TVisibilityModuleDescriptorView> tVisibilityModuleDescriptorView;
+    private final Optional<TAirplaneModuleDescriptorView> tAirplaneModuleDescriptorView;
 
     public TEntityDescriptorView(List<String> source, int lineStart, int lineEnd, String unitName) {
         super(source, lineStart, lineEnd);
@@ -14,8 +15,10 @@ public final class TEntityDescriptorView extends DescriptorViewBase<TEntityDescr
 
         Optional<TScannerConfigurationDescriptorView> scanner = Optional.empty();
         Optional<TVisibilityModuleDescriptorView> visibility = Optional.empty();
+        Optional<TAirplaneModuleDescriptorView> airplane = Optional.empty();
         Optional<Integer> scannerLineStart = Optional.empty();
         Optional<Integer> visibilityLineStart = Optional.empty();
+        Optional<Integer> airplaneLineStart = Optional.empty();
         for (int i = lineStart - 1; i < lineEnd - 1 + 1; ++i) {
             var lineNumber = i + 1;
             var line = source.get(i);
@@ -27,16 +30,22 @@ public final class TEntityDescriptorView extends DescriptorViewBase<TEntityDescr
                 } else if (visibilityLineStart.isPresent()) {
                     visibility = Optional.of(new TVisibilityModuleDescriptorView(source, visibilityLineStart.get(), lineNumber));
                     visibilityLineStart = Optional.empty();
+                } else if (airplaneLineStart.isPresent()) {
+                    airplane = Optional.of(new TAirplaneModuleDescriptorView(source, airplaneLineStart.get(), lineNumber));
+                    airplaneLineStart = Optional.empty();
                 }
             } else if (line.startsWith("        TScannerConfigurationDescriptor")) {
                 scannerLineStart = Optional.of(lineNumber);
             } else if (line.startsWith("        TVisibilityModuleDescriptor")) {
                 visibilityLineStart = Optional.of(lineNumber);
+            } else if (line.startsWith("        TAirplaneModuleDescriptor")) {
+                airplaneLineStart = Optional.of(lineNumber);
             }
         }
 
         tScannerConfigurationDescriptorView = scanner;
         tVisibilityModuleDescriptorView = visibility;
+        tAirplaneModuleDescriptorView = airplane;
     }
 
     @Override
@@ -53,6 +62,8 @@ public final class TEntityDescriptorView extends DescriptorViewBase<TEntityDescr
             return (Optional<E>) tScannerConfigurationDescriptorView;
         } else if (type == TVisibilityModuleDescriptorView.class) {
             return (Optional<E>) tVisibilityModuleDescriptorView;
+        } else if (type == TAirplaneModuleDescriptorView.class) {
+            return (Optional<E>) tAirplaneModuleDescriptorView;
         } else {
             return Optional.empty();
         }

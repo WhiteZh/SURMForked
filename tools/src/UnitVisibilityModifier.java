@@ -1,3 +1,4 @@
+import descriptor.TAirplaneModuleDescriptorView;
 import descriptor.TEntityDescriptorView;
 import descriptor.TScannerConfigurationDescriptorView;
 import descriptor.TVisibilityModuleDescriptorView;
@@ -197,6 +198,18 @@ public class UnitVisibilityModifier {
                         warnoUnit.getSubDescriptor(TVisibilityModuleDescriptorView.class).get(),
                         batchedReplacementManager
                 );
+            }
+            if (surmUnit.getSubDescriptor(TAirplaneModuleDescriptorView.class).isPresent()) {
+                try {
+                    surmUnit.getSubDescriptor(TAirplaneModuleDescriptorView.class).get().replaceWith(
+                            warnoUnit.getSubDescriptor(TAirplaneModuleDescriptorView.class).get()
+                    );
+                } catch (UnsupportedOperationException e) {
+                    surmUnit.getSubDescriptor(TAirplaneModuleDescriptorView.class).get().registerBatchReplacementWith(
+                            warnoUnit.getSubDescriptor(TAirplaneModuleDescriptorView.class).get(),
+                            batchedReplacementManager
+                    );
+                }
             }
         }
     }
