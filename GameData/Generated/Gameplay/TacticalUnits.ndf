@@ -692618,8 +692618,8 @@ export Descriptor_Unit_A10_Thunderbolt_II_ATGM_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -692877,8 +692877,8 @@ export Descriptor_Unit_A10_Thunderbolt_II_Rkt_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -693136,8 +693136,8 @@ export Descriptor_Unit_A10_Thunderbolt_II_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -693385,8 +693385,8 @@ export Descriptor_Unit_A37B_Dragonfly_HE_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -693634,8 +693634,8 @@ export Descriptor_Unit_A37B_Dragonfly_NPLM_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -693878,8 +693878,8 @@ export Descriptor_Unit_A37B_Dragonfly_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -694137,8 +694137,8 @@ export Descriptor_Unit_A6E_Intruder_SEAD_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -694642,8 +694642,8 @@ export Descriptor_Unit_A6E_Intruder_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -694894,8 +694894,8 @@ export Descriptor_Unit_A7D_Corsair_II_AT_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -695147,8 +695147,8 @@ export Descriptor_Unit_A7D_Corsair_II_CLU_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -695395,8 +695395,8 @@ export Descriptor_Unit_A7D_Corsair_II_RKT_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -695647,8 +695647,8 @@ export Descriptor_Unit_A7D_Corsair_II_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -695900,8 +695900,8 @@ export Descriptor_Unit_Alpha_Jet_A_KWS_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -696396,8 +696396,8 @@ export Descriptor_Unit_Alpha_Jet_A_clu_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -696888,8 +696888,8 @@ export Descriptor_Unit_Alpha_Jet_A_he_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -697137,8 +697137,8 @@ export Descriptor_Unit_Alpha_Jet_A_nplm_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -697621,8 +697621,8 @@ export Descriptor_Unit_Alpha_Jet_A_rkt_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -697870,8 +697870,8 @@ export Descriptor_Unit_Alpha_Jet_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -698118,8 +698118,8 @@ export Descriptor_Unit_Alpha_Jet_E_CLU_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -698371,8 +698371,8 @@ export Descriptor_Unit_Alpha_Jet_E_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -698620,8 +698620,8 @@ export Descriptor_Unit_Alpha_Jet_E_NPLM_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -698870,8 +698870,8 @@ export Descriptor_Unit_Alpha_Jet_HE2_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -699355,8 +699355,8 @@ export Descriptor_Unit_Buccaneer_S2B_ATGM_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -699599,8 +699599,8 @@ export Descriptor_Unit_Buccaneer_S2B_GBU_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -699844,8 +699844,8 @@ export Descriptor_Unit_Buccaneer_S2B_HE_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -700093,8 +700093,8 @@ export Descriptor_Unit_Buccaneer_S2B_SEAD_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -700329,8 +700329,8 @@ export Descriptor_Unit_CL_289_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 8
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -700568,8 +700568,8 @@ export Descriptor_Unit_CL_89_CAN is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 8
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -700807,8 +700807,8 @@ export Descriptor_Unit_CL_89_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 8
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -701055,8 +701055,8 @@ export Descriptor_Unit_CM170_Magister_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -701302,8 +701302,8 @@ export Descriptor_Unit_CM170_Magister_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -701550,8 +701550,8 @@ export Descriptor_Unit_CM170_Magister_SS11_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -701794,8 +701794,8 @@ export Descriptor_Unit_Canberra_B2_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -702048,8 +702048,8 @@ export Descriptor_Unit_Canberra_T17A_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -702548,8 +702548,8 @@ export Descriptor_Unit_EA6B_Prowler_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -702802,8 +702802,8 @@ export Descriptor_Unit_EF111_Raven_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -703052,8 +703052,8 @@ export Descriptor_Unit_EF_101B_Electric_Voodoo_CAN is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -703293,8 +703293,8 @@ export Descriptor_Unit_Epervier_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -703545,8 +703545,8 @@ export Descriptor_Unit_F104G_Starfighter_AT_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -703795,8 +703795,8 @@ export Descriptor_Unit_F104G_Starfighter_HE_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -704284,8 +704284,8 @@ export Descriptor_Unit_F104G_Starfighter_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -704538,8 +704538,8 @@ export Descriptor_Unit_F111E_Aardvark_CBU_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -704793,8 +704793,8 @@ export Descriptor_Unit_F111E_Aardvark_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -705046,8 +705046,8 @@ export Descriptor_Unit_F111E_Aardvark_napalm_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -705301,8 +705301,8 @@ export Descriptor_Unit_F111F_Aardvark_CBU_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -705555,8 +705555,8 @@ export Descriptor_Unit_F111F_Aardvark_LGB2_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -705809,8 +705809,8 @@ export Descriptor_Unit_F111F_Aardvark_LGB_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -706063,8 +706063,8 @@ export Descriptor_Unit_F111F_Aardvark_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -706316,8 +706316,8 @@ export Descriptor_Unit_F111F_Aardvark_napalm_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -706561,8 +706561,8 @@ export Descriptor_Unit_F117_Nighthawk_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -707300,8 +707300,8 @@ export Descriptor_Unit_F15C_Eagle_AA2_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -707800,8 +707800,8 @@ export Descriptor_Unit_F15C_Eagle_AA_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -708058,8 +708058,8 @@ export Descriptor_Unit_F15E_StrikeEagle_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -708797,8 +708797,8 @@ export Descriptor_Unit_F16A_AA2_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -709297,8 +709297,8 @@ export Descriptor_Unit_F16A_AA_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -709555,8 +709555,8 @@ export Descriptor_Unit_F16A_AA_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -710054,8 +710054,8 @@ export Descriptor_Unit_F16A_CBU_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -710555,8 +710555,8 @@ export Descriptor_Unit_F16A_CLU_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -711299,8 +711299,8 @@ export Descriptor_Unit_F16A_HE_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -711558,8 +711558,8 @@ export Descriptor_Unit_F16C_LGB_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -711816,8 +711816,8 @@ export Descriptor_Unit_F16E_AA2_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -712074,8 +712074,8 @@ export Descriptor_Unit_F16E_AA_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -712333,8 +712333,8 @@ export Descriptor_Unit_F16E_AGM_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -712592,8 +712592,8 @@ export Descriptor_Unit_F16E_CBU_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -712852,8 +712852,8 @@ export Descriptor_Unit_F16E_HE_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -713112,8 +713112,8 @@ export Descriptor_Unit_F16E_SEAD_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -713372,8 +713372,8 @@ export Descriptor_Unit_F16E_TER_CLU_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -713636,8 +713636,8 @@ export Descriptor_Unit_F16E_TER_HE_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -713895,8 +713895,8 @@ export Descriptor_Unit_F16E_napalm_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -717952,8 +717952,8 @@ export Descriptor_Unit_F4E_Phantom_II_AA_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -718210,8 +718210,8 @@ export Descriptor_Unit_F4E_Phantom_II_AT_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -718469,8 +718469,8 @@ export Descriptor_Unit_F4E_Phantom_II_CBU_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -718729,8 +718729,8 @@ export Descriptor_Unit_F4E_Phantom_II_HE_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -718988,8 +718988,8 @@ export Descriptor_Unit_F4E_Phantom_II_napalm_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -719500,8 +719500,8 @@ export Descriptor_Unit_F4F_Phantom_II_AA_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -719999,8 +719999,8 @@ export Descriptor_Unit_F4F_Phantom_II_AT_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -720258,8 +720258,8 @@ export Descriptor_Unit_F4F_Phantom_II_HE1_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -720518,8 +720518,8 @@ export Descriptor_Unit_F4F_Phantom_II_HE2_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -721272,8 +721272,8 @@ export Descriptor_Unit_F4F_Phantom_II_RKT2_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -721530,8 +721530,8 @@ export Descriptor_Unit_F4_Phantom_AA_F3_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -722041,8 +722041,8 @@ export Descriptor_Unit_F4_Phantom_GR2_HE_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -722567,8 +722567,8 @@ export Descriptor_Unit_F4_Phantom_GR2_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -722831,8 +722831,8 @@ export Descriptor_Unit_F4_Wild_Weasel_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -723079,8 +723079,8 @@ export Descriptor_Unit_F5A_FreedomFighter_AA_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 3
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -723332,8 +723332,8 @@ export Descriptor_Unit_F5A_FreedomFighter_CAN is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -723585,8 +723585,8 @@ export Descriptor_Unit_F5A_FreedomFighter_CLU_CAN is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -723839,8 +723839,8 @@ export Descriptor_Unit_F5A_FreedomFighter_CLU_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -724093,8 +724093,8 @@ export Descriptor_Unit_F5A_FreedomFighter_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -724346,8 +724346,8 @@ export Descriptor_Unit_F5A_FreedomFighter_NPLM_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -724594,8 +724594,8 @@ export Descriptor_Unit_F5A_FreedomFighter_RKT_NL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -724847,8 +724847,8 @@ export Descriptor_Unit_F8P_Crusader_AA2_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -725096,8 +725096,8 @@ export Descriptor_Unit_F8P_Crusader_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -725354,7 +725354,7 @@ export Descriptor_Unit_FA16_CAS_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
+            EvacuationTime = 12
             TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
@@ -725607,8 +725607,8 @@ export Descriptor_Unit_G91_R3_Gina_HE_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -725855,8 +725855,8 @@ export Descriptor_Unit_G91_R3_Gina_NPL_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -726098,8 +726098,8 @@ export Descriptor_Unit_G91_R3_Gina_RKT_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -726348,8 +726348,8 @@ export Descriptor_Unit_HFB_320_ECM_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -727564,8 +727564,8 @@ export Descriptor_Unit_Harrier_CLU_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -727814,8 +727814,8 @@ export Descriptor_Unit_Harrier_GR5_CLU_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -728067,8 +728067,8 @@ export Descriptor_Unit_Harrier_GR5_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -728317,8 +728317,8 @@ export Descriptor_Unit_Harrier_HE1_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -728567,8 +728567,8 @@ export Descriptor_Unit_Harrier_HE2_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -728816,8 +728816,8 @@ export Descriptor_Unit_Harrier_RKT1_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -729060,8 +729060,8 @@ export Descriptor_Unit_Harrier_RKT2_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -729309,8 +729309,8 @@ export Descriptor_Unit_Harrier_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 3
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -729806,8 +729806,8 @@ export Descriptor_Unit_Hawk_T1_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -730058,8 +730058,8 @@ export Descriptor_Unit_Jaguar_ATGM_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -730308,8 +730308,8 @@ export Descriptor_Unit_Jaguar_CLU_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -730558,8 +730558,8 @@ export Descriptor_Unit_Jaguar_HE1_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -730808,8 +730808,8 @@ export Descriptor_Unit_Jaguar_HE2_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -731058,8 +731058,8 @@ export Descriptor_Unit_Jaguar_HE_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -731802,8 +731802,8 @@ export Descriptor_Unit_Jaguar_RKT_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -732051,8 +732051,8 @@ export Descriptor_Unit_Jaguar_RKT_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -732300,8 +732300,8 @@ export Descriptor_Unit_Jaguar_SEAD2_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -732550,8 +732550,8 @@ export Descriptor_Unit_Jaguar_SEAD_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -732799,8 +732799,8 @@ export Descriptor_Unit_Jaguar_clu_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -733048,8 +733048,8 @@ export Descriptor_Unit_Jaguar_nplm_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -733298,7 +733298,7 @@ export Descriptor_Unit_Jaguar_overwing_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
+            EvacuationTime = 12
             TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
@@ -733551,8 +733551,8 @@ export Descriptor_Unit_L39ZA_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -733805,8 +733805,8 @@ export Descriptor_Unit_L39ZO_CLU_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -734048,8 +734048,8 @@ export Descriptor_Unit_L39ZO_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 15
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -734297,8 +734297,8 @@ export Descriptor_Unit_L39ZO_HE1_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -734547,8 +734547,8 @@ export Descriptor_Unit_L39ZO_HE1_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -734801,8 +734801,8 @@ export Descriptor_Unit_L39ZO_HE_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -735054,8 +735054,8 @@ export Descriptor_Unit_L39ZO_NPLM_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -735297,8 +735297,8 @@ export Descriptor_Unit_L39ZO_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -735549,8 +735549,8 @@ export Descriptor_Unit_L39ZO_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -735789,8 +735789,8 @@ export Descriptor_Unit_MQM_105_Aquila_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -736036,7 +736036,7 @@ export Descriptor_Unit_MiG_17PF_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
+            EvacuationTime = 12
             TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
@@ -736537,8 +736537,8 @@ export Descriptor_Unit_MiG_21PFM_AA_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -736780,8 +736780,8 @@ export Descriptor_Unit_MiG_21PFM_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -737257,8 +737257,8 @@ export Descriptor_Unit_MiG_21bis_AA2_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -737759,8 +737759,8 @@ export Descriptor_Unit_MiG_21bis_AA3_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -738008,8 +738008,8 @@ export Descriptor_Unit_MiG_21bis_AA_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -738765,8 +738765,8 @@ export Descriptor_Unit_MiG_21bis_CLU_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -739787,8 +739787,8 @@ export Descriptor_Unit_MiG_21bis_HE_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -740037,7 +740037,7 @@ export Descriptor_Unit_MiG_21bis_HE_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
+            EvacuationTime = 12
             TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
@@ -740803,8 +740803,8 @@ export Descriptor_Unit_MiG_21bis_NPLM_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -741311,8 +741311,8 @@ export Descriptor_Unit_MiG_21bis_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -741555,8 +741555,8 @@ export Descriptor_Unit_MiG_21bis_RKT2_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -741800,7 +741800,7 @@ export Descriptor_Unit_MiG_21bis_RKT2_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
+            EvacuationTime = 12
             TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
@@ -742305,8 +742305,8 @@ export Descriptor_Unit_MiG_23BN_AT2_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -742554,8 +742554,8 @@ export Descriptor_Unit_MiG_23BN_AT_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -742799,8 +742799,8 @@ export Descriptor_Unit_MiG_23BN_CLU_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -743298,8 +743298,8 @@ export Descriptor_Unit_MiG_23BN_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -743796,7 +743796,7 @@ export Descriptor_Unit_MiG_23BN_KMGU_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
+            EvacuationTime = 12
             TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
@@ -744045,8 +744045,8 @@ export Descriptor_Unit_MiG_23BN_RKT_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -744799,8 +744799,8 @@ export Descriptor_Unit_MiG_23BN_nplm_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -745301,8 +745301,8 @@ export Descriptor_Unit_MiG_23MF_AA2_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -745554,8 +745554,8 @@ export Descriptor_Unit_MiG_23MF_AA_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -745802,8 +745802,8 @@ export Descriptor_Unit_MiG_23MF_AA_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -746055,8 +746055,8 @@ export Descriptor_Unit_MiG_23MF_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -746808,8 +746808,8 @@ export Descriptor_Unit_MiG_23MLD_AA1_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -747301,8 +747301,8 @@ export Descriptor_Unit_MiG_23MLD_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -747550,8 +747550,8 @@ export Descriptor_Unit_MiG_23ML_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -747799,8 +747799,8 @@ export Descriptor_Unit_MiG_23ML_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -748047,8 +748047,8 @@ export Descriptor_Unit_MiG_23P_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -748297,8 +748297,8 @@ export Descriptor_Unit_MiG_25BM_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -748771,8 +748771,8 @@ export Descriptor_Unit_MiG_25RBF_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -749029,8 +749029,8 @@ export Descriptor_Unit_MiG_27K_AT1_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -749287,8 +749287,8 @@ export Descriptor_Unit_MiG_27K_AT2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -749546,8 +749546,8 @@ export Descriptor_Unit_MiG_27K_LGB_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -749806,8 +749806,8 @@ export Descriptor_Unit_MiG_27K_SEAD_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -750060,8 +750060,8 @@ export Descriptor_Unit_MiG_27M_CLU_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -750318,8 +750318,8 @@ export Descriptor_Unit_MiG_27M_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -750578,8 +750578,8 @@ export Descriptor_Unit_MiG_27M_bombe_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -750836,8 +750836,8 @@ export Descriptor_Unit_MiG_27M_napalm_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -751090,8 +751090,8 @@ export Descriptor_Unit_MiG_27M_rkt_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -751350,8 +751350,8 @@ export Descriptor_Unit_MiG_27M_sead_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -752333,8 +752333,8 @@ export Descriptor_Unit_MiG_29_AA2_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -752596,8 +752596,8 @@ export Descriptor_Unit_MiG_29_AA2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -752854,8 +752854,8 @@ export Descriptor_Unit_MiG_29_AA3_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -753103,8 +753103,8 @@ export Descriptor_Unit_MiG_29_AA_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -753351,8 +753351,8 @@ export Descriptor_Unit_MiG_29_AA_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -753613,8 +753613,8 @@ export Descriptor_Unit_MiG_29_AA_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -754115,8 +754115,8 @@ export Descriptor_Unit_MiG_31M_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 45
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -754363,8 +754363,8 @@ export Descriptor_Unit_MiG_31_AA1_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -754611,8 +754611,8 @@ export Descriptor_Unit_MiG_31_AA2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -755112,8 +755112,8 @@ export Descriptor_Unit_Mirage_2000_C_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -755896,8 +755896,8 @@ export Descriptor_Unit_Mirage_5_BA_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -756156,8 +756156,8 @@ export Descriptor_Unit_Mirage_5_BA_CLU_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -756415,8 +756415,8 @@ export Descriptor_Unit_Mirage_5_BA_MIRSIP_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -756673,8 +756673,8 @@ export Descriptor_Unit_Mirage_5_BA_NPLM_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -756927,8 +756927,8 @@ export Descriptor_Unit_Mirage_5_BA_RKT_BEL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -757186,8 +757186,8 @@ export Descriptor_Unit_Mirage_5_F_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -757446,8 +757446,8 @@ export Descriptor_Unit_Mirage_5_F_clu_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -757705,8 +757705,8 @@ export Descriptor_Unit_Mirage_5_F_nplm_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -757953,8 +757953,8 @@ export Descriptor_Unit_Mirage_F1_CT_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -758697,8 +758697,8 @@ export Descriptor_Unit_Mirage_F1_C_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -760704,8 +760704,8 @@ export Descriptor_Unit_Mirage_III_E_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -761459,8 +761459,8 @@ export Descriptor_Unit_Mirage_IV_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -761714,8 +761714,8 @@ export Descriptor_Unit_Mirage_IV_SEAD_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -761957,8 +761957,8 @@ export Descriptor_Unit_OA10A_US is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -762447,8 +762447,8 @@ export Descriptor_Unit_Pchela_1T_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -764369,8 +764369,8 @@ export Descriptor_Unit_SilverStar_Mk3AT_RKT_CAN is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -764621,8 +764621,8 @@ export Descriptor_Unit_Su_15TM_AA2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -764874,8 +764874,8 @@ export Descriptor_Unit_Su_15TM_AA_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -765377,8 +765377,8 @@ export Descriptor_Unit_Su_17M4_CLU_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -765640,8 +765640,8 @@ export Descriptor_Unit_Su_17M4_HE1_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -765903,8 +765903,8 @@ export Descriptor_Unit_Su_17M4_HE2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -766161,8 +766161,8 @@ export Descriptor_Unit_Su_17M4_RKT2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -766665,8 +766665,8 @@ export Descriptor_Unit_Su_17M4_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -766923,8 +766923,8 @@ export Descriptor_Unit_Su_17M4_thermo_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -767172,8 +767172,8 @@ export Descriptor_Unit_Su_17_cluster_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -767430,8 +767430,8 @@ export Descriptor_Unit_Su_22_AT2_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -767689,8 +767689,8 @@ export Descriptor_Unit_Su_22_AT_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -767947,8 +767947,8 @@ export Descriptor_Unit_Su_22_AT_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -768210,8 +768210,8 @@ export Descriptor_Unit_Su_22_AT_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -768474,8 +768474,8 @@ export Descriptor_Unit_Su_22_AT_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -768737,8 +768737,8 @@ export Descriptor_Unit_Su_22_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -768997,8 +768997,8 @@ export Descriptor_Unit_Su_22_HE2_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -769262,8 +769262,8 @@ export Descriptor_Unit_Su_22_HE2_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -769531,8 +769531,8 @@ export Descriptor_Unit_Su_22_HE_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -770048,8 +770048,8 @@ export Descriptor_Unit_Su_22_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -770306,8 +770306,8 @@ export Descriptor_Unit_Su_22_RKT2_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -770574,8 +770574,8 @@ export Descriptor_Unit_Su_22_RKT2_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -771071,8 +771071,8 @@ export Descriptor_Unit_Su_22_RKT_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -771329,8 +771329,8 @@ export Descriptor_Unit_Su_22_RKT_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -771592,8 +771592,8 @@ export Descriptor_Unit_Su_22_RKT_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -771860,8 +771860,8 @@ export Descriptor_Unit_Su_22_SEAD2_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -772124,8 +772124,8 @@ export Descriptor_Unit_Su_22_SEAD_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -772384,8 +772384,8 @@ export Descriptor_Unit_Su_22_SEAD_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -772653,8 +772653,8 @@ export Descriptor_Unit_Su_22_SEAD_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -772911,8 +772911,8 @@ export Descriptor_Unit_Su_22_UPK_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -773170,8 +773170,8 @@ export Descriptor_Unit_Su_22_clu_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -773430,8 +773430,8 @@ export Descriptor_Unit_Su_22_clu_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -773698,8 +773698,8 @@ export Descriptor_Unit_Su_22_clu_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -774219,8 +774219,8 @@ export Descriptor_Unit_Su_22_nplm_DDR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -774478,8 +774478,8 @@ export Descriptor_Unit_Su_22_nplm_POL is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -774746,8 +774746,8 @@ export Descriptor_Unit_Su_22_nplm_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -775001,8 +775001,8 @@ export Descriptor_Unit_Su_24MP_EW_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -775260,8 +775260,8 @@ export Descriptor_Unit_Su_24MP_SEAD2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 10
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -775520,8 +775520,8 @@ export Descriptor_Unit_Su_24MP_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -775778,8 +775778,8 @@ export Descriptor_Unit_Su_24M_AT1_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 10
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -776036,8 +776036,8 @@ export Descriptor_Unit_Su_24M_AT2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 10
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -776295,8 +776295,8 @@ export Descriptor_Unit_Su_24M_LGB2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 10
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -776551,8 +776551,8 @@ export Descriptor_Unit_Su_24M_LGB_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -776806,8 +776806,8 @@ export Descriptor_Unit_Su_24M_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -777058,8 +777058,8 @@ export Descriptor_Unit_Su_24M_clu2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -777313,8 +777313,8 @@ export Descriptor_Unit_Su_24M_clu_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -777567,8 +777567,8 @@ export Descriptor_Unit_Su_24M_nplm_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -777822,8 +777822,8 @@ export Descriptor_Unit_Su_24M_thermo_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 11
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -779284,8 +779284,8 @@ export Descriptor_Unit_Su_25T_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -781292,8 +781292,8 @@ export Descriptor_Unit_Su_25_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -781800,8 +781800,8 @@ export Descriptor_Unit_Su_25_clu_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -782050,8 +782050,8 @@ export Descriptor_Unit_Su_25_he_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -782299,8 +782299,8 @@ export Descriptor_Unit_Su_25_nplm_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -782543,8 +782543,8 @@ export Descriptor_Unit_Su_25_rkt2_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -782791,8 +782791,8 @@ export Descriptor_Unit_Su_25_rkt_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 12
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -783049,8 +783049,8 @@ export Descriptor_Unit_Su_27K_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -783312,8 +783312,8 @@ export Descriptor_Unit_Su_27S_SOV is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -785276,8 +785276,8 @@ export Descriptor_Unit_Super_Etendard_AT_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -785525,8 +785525,8 @@ export Descriptor_Unit_Super_Etendard_CLU_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -785769,8 +785769,8 @@ export Descriptor_Unit_Super_Etendard_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -786017,8 +786017,8 @@ export Descriptor_Unit_Super_Etendard_HE_FR is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -786277,8 +786277,8 @@ export Descriptor_Unit_Tornado_ADV_HE_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -786537,8 +786537,8 @@ export Descriptor_Unit_Tornado_ADV_SEAD_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -786795,8 +786795,8 @@ export Descriptor_Unit_Tornado_ADV_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 20
+            EvacuationTime = 12
+            TravelDuration = 2
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -787054,8 +787054,8 @@ export Descriptor_Unit_Tornado_ADV_clu_UK is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -787313,8 +787313,8 @@ export Descriptor_Unit_Tornado_IDS_AT1_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -787573,8 +787573,8 @@ export Descriptor_Unit_Tornado_IDS_CLUS_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -787832,8 +787832,8 @@ export Descriptor_Unit_Tornado_IDS_HE1_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -788090,8 +788090,8 @@ export Descriptor_Unit_Tornado_IDS_MW1_RFA is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 35
+            EvacuationTime = 12
+            TravelDuration = 10
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
@@ -789584,8 +789584,8 @@ export Descriptor_Unit_Tu_143_TCH is TEntityDescriptor
         ),
         TAirplaneModuleDescriptor
         (
-            EvacuationTime = 30
-            TravelDuration = 40
+            EvacuationTime = 8
+            TravelDuration = 12
         ),
         ~/TargetDataModuleDescriptor,
         TStrategicDataModuleDescriptor
