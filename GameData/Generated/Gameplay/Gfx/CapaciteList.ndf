@@ -2958,7 +2958,7 @@ export Capacite_Instructor_INF is TCapaciteDescriptor
     Name = "Instructor_INF"
     StackPolicy             = ~/CapacityStackPolicy_never
     Trigger           = ~/CapacityTriggerType_automatic
-    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
     InfluenceMapAlliance    = ~/AllianceRelation/vide
     RangeGRU                = 450
     CastTime                = 0.00
@@ -2986,21 +2986,21 @@ export Capacite_Instructor_INF is TCapaciteDescriptor
 export Capacite_Instructor_TNK is TCapaciteDescriptor
 (
     DescriptorId            = GUID:{2d12901e-ed56-4519-8fda-6632f2444e9c}
-    Name = "Instructor_TNK"
+    Name                    = "Instructor_TNK"
     StackPolicy             = ~/CapacityStackPolicy_never
-    Trigger           = ~/CapacityTriggerType_automatic
-    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
     InfluenceMapAlliance    = ~/AllianceRelation/vide
     RangeGRU                = 450
     CastTime                = 0.00
-    CheckVisibility         = true
-    CanBeCastFromTransport  = false
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
     TargetEffect            = ~/UnitEffect_Instructor
-    CapacityDuration          = -1.00
-    TargetInBuilding        = true
-    TargetInTransport       = false
-    TargetInSelf            = false
-    TargetMySelf            = false
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = False
+    TargetInSelf            = False
+    TargetMySelf            = False
     FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_allied
     DisplayRangeColor       = RGBA[248,248,248,200]
     DisplayRangeThickness   = 0.80
@@ -3157,28 +3157,28 @@ export Capacite_Menace_Ennemi_Proche_tank is TCapaciteDescriptor
 export Capacite_MilitaryPolice is TCapaciteDescriptor
 (
     DescriptorId            = GUID:{ff813fc2-fb20-4376-9d76-842fbc3f71df}
-    Name = "MilitaryPolice"
+    Name                    = "MilitaryPolice"
     StackPolicy             = ~/CapacityStackPolicy_never
-    Trigger           = ~/CapacityTriggerType_automatic
-    TargetTeamFilter        = ~/CapaciteTargetFilter_joueur
+    Trigger                 = ~/CapacityTriggerType_automatic
+    TargetTeamFilter        = ~/CapaciteTargetFilter_allie
     InfluenceMapAlliance    = ~/AllianceRelation/vide
     RangeGRU                = 500
     CastTime                = 0.00
-    CheckVisibility         = true
-    CanBeCastFromTransport  = false
+    CheckVisibility         = True
+    CanBeCastFromTransport  = False
     TargetEffect            = ~/UnitEffect_military_police
-    CapacityDuration          = -1.00
-    TargetInBuilding        = true
-    TargetInTransport       = true
-    TargetInSelf            = false
-    TargetMySelf            = false
+    CapacityDuration        = -1.00
+    TargetInBuilding        = True
+    TargetInTransport       = True
+    TargetInSelf            = False
+    TargetMySelf            = False
     FeedbackActivationMask  = ~/CapaciteFeedbackActivationMask_soloselected | ~/CapaciteFeedbackActivationMask_anyalliance
     DisplayRangeColor       = RGBA[255,255,255,255]
     DisplayRangeThickness   = 0.40
     AllowedTargetTags       = [
         "GroundUnits",
     ]
-    ForbiddenTargetTags       = [
+    ForbiddenTargetTags     = [
     ]
 
 )

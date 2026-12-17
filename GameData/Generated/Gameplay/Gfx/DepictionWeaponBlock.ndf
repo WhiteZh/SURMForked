@@ -1057,6 +1057,14 @@ Weapon_ATGM_9M113_KonkursM is TCompositeHappening
         $/GFX/Sound/SoundHappening_FULDA_KONKURS_Firing,
     ]
 )
+Weapon_ATGM_9M14_MalyutkaM1 is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_ATGM_9M14_MalyutkaM1,
+        $/GFX/Sound/SoundHappening_FULDA_Malyutka_Firing,
+    ]
+)
 Weapon_ATGM_MILAN_2 is TCompositeHappening
 (
     SubHappenings = 
@@ -1158,6 +1166,22 @@ Weapon_RocketInf_Vz59_82mm_HE_TOWED is TCompositeHappening
     SubHappenings = 
     [
         FXWeapon_RocketInf_Vz59_82mm_HE_TOWED,
+        $/GFX/Sound/SoundHappening_FULDA_Recoiless_Gun_Firing,
+    ]
+)
+Weapon_RocketInf_RPG29_RCL_105mm_TOWED is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_RocketInf_RPG29_RCL_105mm_TOWED,
+        $/GFX/Sound/SoundHappening_FULDA_Recoiless_Gun_Firing,
+    ]
+)
+Weapon_RocketInf_RPG29_RCL_105mm_HE_TOWED is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_RocketInf_RPG29_RCL_105mm_HE_TOWED,
         $/GFX/Sound/SoundHappening_FULDA_Recoiless_Gun_Firing,
     ]
 )
@@ -1326,6 +1350,22 @@ Weapon_RocketArt_M14OF_140mm_x16_SMOKE is TCompositeHappening
     SubHappenings = 
     [
         FXWeapon_RocketArt_M14OF_140mm_x16_SMOKE,
+        $/GFX/Sound/SoundHappening_FULDA_Tir_roquette_M270_MLRS,
+    ]
+)
+Weapon_RocketArt_M14OF_140mm_x17 is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_RocketArt_M14OF_140mm_x17,
+        $/GFX/Sound/SoundHappening_FULDA_Tir_roquette_M270_MLRS,
+    ]
+)
+Weapon_RocketArt_M14OF_140mm_x17_SMOKE is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_RocketArt_M14OF_140mm_x17_SMOKE,
         $/GFX/Sound/SoundHappening_FULDA_Tir_roquette_M270_MLRS,
     ]
 )
@@ -2262,7 +2302,7 @@ Weapon_DCA_1_canon_TCM_20mm_TOWED is TCompositeHappening
     SubHappenings = 
     [
         FXWeapon_DCA_1_canon_TCM_20mm_TOWED,
-        $/GFX/Sound/SoundHappening_FULDA_Fk20_chain_gun_Continuous,
+        $/GFX/Sound/SoundHappening_FULDA_Fk20_Dual_chain_gun_Continuous,
     ]
 )
 Weapon_SAM_MIM72G is TCompositeHappening
@@ -2887,6 +2927,14 @@ Weapon_MMG_team_7_62mm_UK_Vz59 is TCompositeHappening
     [
         FXWeapon_MMG_team_7_62mm_UK_Vz59,
         $/GFX/Sound/SoundHappening_FULDA_L37A2_Firing,
+    ]
+)
+Weapon_HMG_team_14_5_mm_ZGU1 is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_HMG_team_14_5_mm_ZGU1,
+        $/GFX/Sound/SoundHappening_FULDA_Cal50,
     ]
 )
 Weapon_Mortier_Tampella_120mm is TCompositeHappening
@@ -3561,6 +3609,14 @@ Weapon_Howz_Canon_ML20S_towed_152mm_SMOKE is TCompositeHappening
         $/GFX/Sound/SoundHappening_FULDA_D20_152mm,
     ]
 )
+Weapon_DCA_1_canon_ZGU1_14_5mm is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_DCA_1_canon_ZGU1_14_5mm,
+        $/GFX/Sound/SoundHappening_FULDA_Maxton_quad_gun,
+    ]
+)
 Weapon_ATGM_HOT1 is TCompositeHappening
 (
     SubHappenings = 
@@ -4193,6 +4249,14 @@ Weapon_Canon_AP_105mm_M68_M1_MOD is TCompositeHappening
         $/GFX/Sound/SoundHappening_FULDA_105mm_M1_Abrams,
     ]
 )
+Weapon_DCA_2_canon_Bofors_40mm_York is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_DCA_2_canon_Bofors_40mm_York,
+        $/GFX/Sound/SoundHappening_FULDA_Bofor_autocanon,
+    ]
+)
 Weapon_RocketArt_M26_227mm_Cluster is TCompositeHappening
 (
     SubHappenings = 
@@ -4705,19 +4769,19 @@ Weapon_RocketArt_BKP_B812_90mm_SMOKE_x8 is TCompositeHappening
         $/GFX/Sound/SoundHappening_FULDA_S_Rockets_Firing,
     ]
 )
-Weapon_ATGM_9M114M_Ataka is TCompositeHappening
+Weapon_ATGM_9M114M_Ataka_x12_autoload is TCompositeHappening
 (
     SubHappenings = 
     [
-        FXWeapon_ATGM_9M114M_Ataka,
+        FXWeapon_ATGM_9M114M_Ataka_x12_autoload,
         $/GFX/Sound/SoundHappening_FULDA_SHTURM_Firing,
     ]
 )
-Weapon_ATGM_9M114M_KokonM is TCompositeHappening
+Weapon_ATGM_9M114M_KokonM_x12_autoload is TCompositeHappening
 (
     SubHappenings = 
     [
-        FXWeapon_ATGM_9M114M_KokonM,
+        FXWeapon_ATGM_9M114M_KokonM_x12_autoload,
         $/GFX/Sound/SoundHappening_FULDA_SHTURM_Firing,
     ]
 )
@@ -5198,7 +5262,7 @@ Weapon_DCA_1_canon_TCM_20mm is TCompositeHappening
     SubHappenings = 
     [
         FXWeapon_DCA_1_canon_TCM_20mm,
-        $/GFX/Sound/SoundHappening_FULDA_Fk20_chain_gun_Continuous,
+        $/GFX/Sound/SoundHappening_FULDA_Fk20_Dual_chain_gun_Continuous,
     ]
 )
 Weapon_RocketArt_M13_130mm_x32 is TCompositeHappening
@@ -6625,6 +6689,14 @@ Weapon_Pod_GUV_AGS17_2x is TCompositeHappening
         $/GFX/Sound/SoundHappening_FULDA_AGS_17_Grenade_Launcher,
     ]
 )
+Weapon_Lance_grenade_XM8_40mm is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_Lance_grenade_XM8_40mm,
+        $/GFX/Sound/SoundHappening_FULDA_AGS_17_Grenade_Launcher,
+    ]
+)
 Weapon_RocketAir_FFAR_70mm_x24 is TCompositeHappening
 (
     SubHappenings = 
@@ -7169,6 +7241,22 @@ Weapon_Bomb_Mk83_450kg_x2 is TCompositeHappening
         $/GFX/Sound/SoundHappening_FULDA_Drop_Bomb,
     ]
 )
+Weapon_AA_AIM4F_Falcon is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_AA_AIM4F_Falcon,
+        $/GFX/Sound/SoundHappening_FULDA_SIDEWINDER_Firing,
+    ]
+)
+Weapon_AA_AIM4G_Falcon is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_AA_AIM4G_Falcon,
+        $/GFX/Sound/SoundHappening_FULDA_SIDEWINDER_Firing,
+    ]
+)
 Weapon_Bomb_CBU_Mk20_Rockeye_II_250kg_x8 is TCompositeHappening
 (
     SubHappenings = 
@@ -7318,6 +7406,14 @@ Weapon_Bomb_CBU_Mk20_Rockeye_II_250kg_x6 is TCompositeHappening
     SubHappenings = 
     [
         FXWeapon_Bomb_CBU_Mk20_Rockeye_II_250kg_x6,
+        $/GFX/Sound/SoundHappening_FULDA_Drop_Bomb,
+    ]
+)
+Weapon_Bomb_Walleye is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_Bomb_Walleye,
         $/GFX/Sound/SoundHappening_FULDA_Drop_Bomb,
     ]
 )
@@ -7511,6 +7607,14 @@ Weapon_Pave_Claw_AP_30mm is TCompositeHappening
     [
         FXWeapon_Pave_Claw_AP_30mm,
         $/GFX/Sound/SoundHappening_Fulda_GAU8,
+    ]
+)
+Weapon_Bomb_M118_1400kg_x4 is TCompositeHappening
+(
+    SubHappenings = 
+    [
+        FXWeapon_Bomb_M118_1400kg_x4,
+        $/GFX/Sound/SoundHappening_FULDA_Drop_Bomb,
     ]
 )
 Weapon_GatlingAir_DEFA_30mm_x2 is TCompositeHappening

@@ -1,6 +1,6 @@
 
-Wreck				  is 0x00120000
-Crater				  is 0x00140000
+Wreck				  is 0x00300000
+Crater				  is 0x00400000
 
 //A maintenir synchro avec WarGame\Code\Eugen\CPP\InterfaceSpecific\UISpecificUnitLabelFeedbackType.h
 InGameUnitLabelUpdateFeedbackType is TBaseClass

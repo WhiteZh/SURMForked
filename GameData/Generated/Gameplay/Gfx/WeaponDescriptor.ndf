@@ -1265,6 +1265,125 @@ export WeaponDescriptor_BCo_203_Sov is TWeaponManagerModuleDescriptor //
         )
     ]
 )
+export WeaponDescriptor_BCo_NGF_Naval_SOV is TWeaponManagerModuleDescriptor //Soviet naval infantry spotters calling AK-130 130mm naval gunfire
+(
+    Salves           = [ 4, 42, ] //20 salvos = 4 fire missions of 5 salvos
+    AlwaysOrientArmorTowardsThreat = true
+    TurretDescriptorList = [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase               = 0.0
+            AngleRotationBasePitch          = 0.6981317007977319
+            AngleRotationMax                = 0.5235987755982988
+            AngleRotationMaxPitch           = 2.5//1.53588974175501
+            AngleRotationMinPitch           = -1.5//0.08726646259971647
+            MountedWeaponDescriptorList     = [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Arty_Off_Map_AK130_130mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "PELGTHCREA"
+                    DispersionRadiusOffColor = RGBA[255,0,0,0]
+                    DispersionRadiusOffThickness = 0.0
+                    DispersionRadiusOnColor = RGBA[90,180,180,255]
+                    DispersionRadiusOnThickness = 0.8
+                    EffectTag = "FireEffect_FM_G3KA4"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_AK130"
+                    Name = "AKSTOTRID"
+                    NbWeapons = 1
+                    ShowDispersion = true
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "NGFBARR"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_5"
+                    WeaponDescriptionToken = "RDHZLCYGPG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_5"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_5",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration      = 3.5
+            Tag                             = 'tourelle1'
+            TurretIdleBehaviourDescriptor   = ~/TurretIdle_ArtilleryAutoMoteur
+            VitesseRotation                 = 1.0471975511965976
+            YulBoneOrdinal                  = 1
+        ),
+		TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_FM_AKS_74
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "XUTVWWNOTF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_FM_AKS_74"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_AKs74"
+                    Name = "MLDGUPKPKD"
+                    NbWeapons = 2
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "CAC",
+                    ]
+                    TypeCategoryName = "MPRVLPMVZK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "YEKMWFEREZ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_FM_AKS_74_fullauto
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "XUTVWWNOTF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_FM_AKS_74"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_AK74"
+                    Name = "MLDGUPKPKD"
+                    NbWeapons = 2
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "CAC",
+                    ]
+                    TypeCategoryName = "FULLAUTO"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "YEKMWFEREZ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal              = 2
+        )
+    ]
+)
 export WeaponDescriptor_BCo_BM30_Sov is TWeaponManagerModuleDescriptor
 (
     Salves           = [ 3, 42, ]
@@ -27705,6 +27824,405 @@ export WeaponDescriptor_ATteam_Konkurs_TTsko_SOV is TWeaponManagerModuleDescript
         )
     ]
 )
+export WeaponDescriptor_ATteam_Malyutka_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 1.5707963267948966
+            AngleRotationMaxPitch = 0.6981317007977318
+            AngleRotationMinPitch = -0.6981317007977318
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M14_MalyutkaM1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "GPFACVPVNW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_ATGM_9M14_MalyutkaM1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Malyutka"
+                    Name = "MIRASBMGEY"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "manual",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "JTOYRAARTS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_ATteam_Malyutka_DDR is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 1.5707963267948966
+            AngleRotationMaxPitch = 0.6981317007977318
+            AngleRotationMinPitch = -0.6981317007977318
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M14_MalyutkaM1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "GPFACVPVNW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_ATGM_9M14_MalyutkaM1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Malyutka"
+                    Name = "MIRASBMGEY"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "manual",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "JTOYRAARTS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_ATteam_Malyutka_POL is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 1.5707963267948966
+            AngleRotationMaxPitch = 0.6981317007977318
+            AngleRotationMinPitch = -0.6981317007977318
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M14_MalyutkaM1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "GPFACVPVNW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_ATGM_9M14_MalyutkaM1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Malyutka"
+                    Name = "MIRASBMGEY"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "manual",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "JTOYRAARTS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_ATteam_Malyutka_Para_POL is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 1.5707963267948966
+            AngleRotationMaxPitch = 0.6981317007977318
+            AngleRotationMinPitch = -0.6981317007977318
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M14_MalyutkaM1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "GPFACVPVNW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_ATGM_9M14_MalyutkaM1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Malyutka"
+                    Name = "MIRASBMGEY"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "manual",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "JTOYRAARTS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_ATteam_Malyutka_Reserve_SOV is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 1.5707963267948966
+            AngleRotationMaxPitch = 0.6981317007977318
+            AngleRotationMinPitch = -0.6981317007977318
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M14_MalyutkaM1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "GPFACVPVNW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_ATGM_9M14_MalyutkaM1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Malyutka"
+                    Name = "MIRASBMGEY"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "manual",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "JTOYRAARTS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_ATteam_Malyutka_SOV is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 1.5707963267948966
+            AngleRotationMaxPitch = 0.6981317007977318
+            AngleRotationMinPitch = -0.6981317007977318
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M14_MalyutkaM1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "GPFACVPVNW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_ATGM_9M14_MalyutkaM1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Malyutka"
+                    Name = "MIRASBMGEY"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "manual",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "JTOYRAARTS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_ATteam_Malyutka_TCH is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 1.5707963267948966
+            AngleRotationMaxPitch = 0.6981317007977318
+            AngleRotationMinPitch = -0.6981317007977318
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M14_MalyutkaM1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "GPFACVPVNW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_ATGM_9M14_MalyutkaM1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Malyutka"
+                    Name = "MIRASBMGEY"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "manual",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "JTOYRAARTS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
 export WeaponDescriptor_ATteam_Milan_1_BEL is TWeaponManagerModuleDescriptor
 (
     Salves           = [ 4, ]
@@ -30179,6 +30697,94 @@ export WeaponDescriptor_ATteam_RCL_vz59_82mm_TCH is TWeaponManagerModuleDescript
                     HandheldEquipmentKey = "WeaponAlternative_2"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_T21_RCL"
                     Name = "EJGCYAHXTU"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "KINETIC",
+                    ]
+                    TypeCategoryName = "FIQMEQMUTK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "YDWRGQLHYI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_ATteam_RPG29_MININT_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        20,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 0.4363323129985824
+            AngleRotationMinPitch = -0.17453292519943295
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_RocketInf_RPG29_RCL_105mm_TOWED
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "105mmHEAT"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketInf_RPG29_RCL_105mm_TOWED"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_RPG29"
+                    Name = "OBRDQMWWLF"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "TANDEM",
+                    ]
+                    TypeCategoryName = "NZWXQNJFDX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "YKOXTNOAFR"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_RocketInf_RPG29_RCL_105mm_HE_TOWED
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "BMQJOXODMC"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketInf_RPG29_RCL_105mm_HE_TOWED"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_RPG29"
+                    Name = "YMJBHANIYR"
                     NbWeapons = 1
                     ShowDispersion = false
                     TraitsToken = 
@@ -39065,6 +39671,95 @@ export WeaponDescriptor_BM14M_SOV is TWeaponManagerModuleDescriptor
                     HandheldEquipmentKey = "WeaponAlternative_2"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_atacms"
                     Name = "RYXQUBRXWZ"
+                    NbWeapons = 1
+                    ShowDispersion = true
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "LTMWHXRDRX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "RocketDes"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_ArtilleryAutoMoteur
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_BM14_17M_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        1,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0.17453292519943275
+            AngleRotationMax = 3.141592653589793
+            AngleRotationMaxPitch = 1.5707963267948966
+            AngleRotationMinPitch = -0.17453292519943295
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_RocketArt_M14OF_140mm_x17
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "CYWWNNMWWP"
+                    DispersionRadiusOffColor = RGBA[255,0,0,0]
+                    DispersionRadiusOffThickness = 0
+                    DispersionRadiusOnColor = RGBA[90,180,180,255]
+                    DispersionRadiusOnThickness = 0.8
+                    EffectTag = "FireEffect_RocketArt_M14OF_140mm_x17"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_atacms"
+                    Name = "WDCFYCOXWM"
+                    NbWeapons = 1
+                    ShowDispersion = true
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "LTMWHXRDRX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "RocketDes"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_RocketArt_M14OF_140mm_x17_SMOKE
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "CYWWNNMWWP"
+                    DispersionRadiusOffColor = RGBA[255,0,0,0]
+                    DispersionRadiusOffThickness = 0
+                    DispersionRadiusOnColor = RGBA[90,180,180,255]
+                    DispersionRadiusOnThickness = 0.8
+                    EffectTag = "FireEffect_RocketArt_M14OF_140mm_x17_SMOKE"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_atacms"
+                    Name = "KKQAIEYKVP"
                     NbWeapons = 1
                     ShowDispersion = true
                     TraitsToken = 
@@ -72424,6 +73119,119 @@ export WeaponDescriptor_DeltaForce_US is TWeaponManagerModuleDescriptor
         )
     ]
 )
+export WeaponDescriptor_Dnepr_MV650M_SideCar_AGS_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        40,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0.17453292519943275
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 0.7853981633974483
+            AngleRotationMinPitch = -0.17453292519943295
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Lance_grenade_AGS17
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "DYDXERZARY"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Lance_grenade_AGS17"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_AGS_17"
+                    Name = "HWAVYQVEYD"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "HE",
+                    ]
+                    TypeCategoryName = "DOXFRWXQZK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "DRUUTWCUTU"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_VehicleReco
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_Dnepr_MV650M_SideCar_CMD_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        100,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_MMG_team_7_62mm_PKM
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_MMG_team_7_62mm_PKM"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_PKM"
+                    Name = "DYJVEUAGFP"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "tripod",
+                    ]
+                    TypeCategoryName = "BBQBDWUTJX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
 export WeaponDescriptor_Dragoon_300_US is TWeaponManagerModuleDescriptor
 (
     Salves           = [ 100, ]
@@ -94749,7 +95557,7 @@ export WeaponDescriptor_GIGN_FR is TWeaponManagerModuleDescriptor
     Salves = 
     [
         160,
-        3,
+        5,
     ]
     TurretDescriptorList = 
     [
@@ -108423,6 +109231,62 @@ export WeaponDescriptor_HMGteam_UKvz59_TCH is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_HMGteam_ZGU1_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        80,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_HMG_team_14_5_mm_ZGU1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "PBJYEGALCO"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_HMG_team_14_5_mm_ZGU1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_DCA_1_canon_ZGU1_14_5mm"
+                    Name = "JLSQJFXHLI"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "tripod",
+                    ]
+                    TypeCategoryName = "GUQUYPXNMN"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "OPSKECSVCI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
 export WeaponDescriptor_HS30_Panzermorser_120mm_RFA is TWeaponManagerModuleDescriptor
 (
     Salves           = [ 14, 45, 6, ]
@@ -113309,6 +114173,125 @@ export WeaponDescriptor_Howz_M198_155mm_USMC_US is TWeaponManagerModuleDescripto
         ),
     ]
 )
+export WeaponDescriptor_Howz_M30_122mm_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+        5,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0.17453292519943275
+            AngleRotationMax = 0.2617993877991494
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.17453292519943295
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_M30_Howitzer_122mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "BZLFXSXAFE"
+                    DispersionRadiusOffColor = RGBA[255,0,0,0]
+                    DispersionRadiusOffThickness = 0
+                    DispersionRadiusOnColor = RGBA[90,180,180,255]
+                    DispersionRadiusOnThickness = 0.8
+                    EffectTag = "FireEffect_Howz_Canon_M30_Howitzer_122mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_fh_70"
+                    Name = "XCNXKKMUIS"
+                    NbWeapons = 1
+                    ShowDispersion = true
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "KKZDHFFCTH"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "RDHZLCYGPG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_M30_Howitzer_122mm_SMOKE
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "BZLFXSXAFE"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Howz_Canon_M30_Howitzer_122mm_SMOKE"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_fh_70"
+                    Name = "GQHGRPMFRT"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "KKZDHFFCTH"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "RDHZLCYGPG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_M30_Howitzer_122mm_Direct
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "NFWPEQRTDW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Howz_Canon_M30_Howitzer_122mm_Direct"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_2A18_AP"
+                    Name = "OPKCUGENUI"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "FIQMEQMUTK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "YDWRGQLHYI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
 export WeaponDescriptor_Howz_M30_122mm_DDR is TWeaponManagerModuleDescriptor
 (
     Salves           = [ 6, 5, ]
@@ -113868,6 +114851,244 @@ export WeaponDescriptor_Howz_M30_122mm_TCH is TWeaponManagerModuleDescriptor
                     HandheldEquipmentKey = "WeaponAlternative_3"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_2A18_AP"
                     Name = "OPKCUGENUI"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "FIQMEQMUTK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "YDWRGQLHYI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_Howz_M31_122mm_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        6,
+        5,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0.17453292519943275
+            AngleRotationMax = 0.2617993877991494
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.17453292519943295
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_A19_Howitzer_122mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "BZLFXSXAFE"
+                    DispersionRadiusOffColor = RGBA[255,0,0,0]
+                    DispersionRadiusOffThickness = 0
+                    DispersionRadiusOnColor = RGBA[90,180,180,255]
+                    DispersionRadiusOnThickness = 0.8
+                    EffectTag = "FireEffect_Howz_Canon_A19_Howitzer_122mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Howz_Canon_A19_Howitzer_122mm"
+                    Name = "ZJUCBYQPXO"
+                    NbWeapons = 1
+                    ShowDispersion = true
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "KKZDHFFCTH"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "RDHZLCYGPG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_A19_Howitzer_122mm_SMOKE
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "BZLFXSXAFE"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Howz_Canon_A19_Howitzer_122mm_SMOKE"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Howz_Canon_A19_Howitzer_122mm"
+                    Name = "QWKHTNHKVL"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "KKZDHFFCTH"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "RDHZLCYGPG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_A19_Howitzer_122mm_Direct
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "NFWPEQRTDW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Howz_Canon_A19_Howitzer_122mm_Direct"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Howz_Canon_A19_Howitzer_122mm_Direct"
+                    Name = "OBAZOESJOR"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "FIQMEQMUTK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "YDWRGQLHYI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_Howz_M43_152mm_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        9,
+        4,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0.17453292519943275
+            AngleRotationMax = 0.2617993877991494
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.17453292519943295
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_D1_towed_152mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "AFPUXFVNKD"
+                    DispersionRadiusOffColor = RGBA[255,0,0,0]
+                    DispersionRadiusOffThickness = 0
+                    DispersionRadiusOnColor = RGBA[90,180,180,255]
+                    DispersionRadiusOnThickness = 0.8
+                    EffectTag = "FireEffect_Howz_Canon_D1_towed_152mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_D1_towed_152mm"
+                    Name = "LPCSNURGQE"
+                    NbWeapons = 1
+                    ShowDispersion = true
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "KKZDHFFCTH"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "RDHZLCYGPG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_D1_towed_152mm_SMOKE
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "AFPUXFVNKD"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Howz_Canon_D1_towed_152mm_SMOKE"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_D1_towed_152mm"
+                    Name = "LPCSNURGQE"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "IND",
+                    ]
+                    TypeCategoryName = "KKZDHFFCTH"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "RDHZLCYGPG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_D1_towed_152mm_Direct
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "AFPUXFVNKD"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Howz_Canon_D1_towed_152mm_Direct"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_D1_towed_152mm"
+                    Name = "STZMBXXVND"
                     NbWeapons = 1
                     ShowDispersion = false
                     TraitsToken = 
@@ -117080,6 +118301,168 @@ export WeaponDescriptor_HvyScout_ESP is TWeaponManagerModuleDescriptor
                 ),
             ]
             YulBoneOrdinal = 3
+        ),
+    ]
+)
+export WeaponDescriptor_HvyScout_Militia_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        120,
+        104,
+        184,
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_PM_PM63_RAK
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "NIUOEKYAAW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_PM_PM63_RAK"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_PM63_Rak"
+                    Name = "FISKEJVBBF"
+                    NbWeapons = 6
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "CAC",
+                    ]
+                    TypeCategoryName = "QMHVFVAVLI"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "TWMUJDXNDF"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 1
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_FM_AKM
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_FM_AKM"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_FM_kbk_AKM"
+                    Name = "ZOFVOELGYZ"
+                    NbWeapons = 4
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "CAC",
+                    ]
+                    TypeCategoryName = "MPRVLPMVZK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "YEKMWFEREZ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 2
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_SAW_FALO
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_SAW_FALO"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Saw_FALO"
+                    Name = "WTMWVCYVNT"
+                    NbWeapons = 2
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "YSLEYULPVD"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 3
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 3
+                    Ammunition = $/GFX/Weapon/Ammo_RocketInf_RPG7
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "70mmHEAT"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketInf_RPG7"
+                    HandheldEquipmentKey = "WeaponAlternative_4"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_RPG7"
+                    Name = "QWTHRXQKMN"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "NZWXQNJFDX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_4"
+                    WeaponDescriptionToken = "YKOXTNOAFR"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_4"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_4",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 4
         ),
     ]
 )
@@ -140642,7 +142025,7 @@ export WeaponDescriptor_M109A2_Copperhead_US is TWeaponManagerModuleDescriptor
                     DispersionRadiusOnThickness = 0.8
                     EffectTag = "FireEffect_Howz_Canon_M185_L39_Howitzer_155mm_guided"
                     HandheldEquipmentKey = "WeaponAlternative_1"
-                    InterfaceWeaponTexture = "Texture_Interface_Weapon_fh_70"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_m185"
                     Name = "VUFKHFXYYL"
                     NbWeapons = 1
                     ShowDispersion = true
@@ -140673,7 +142056,7 @@ export WeaponDescriptor_M109A2_Copperhead_US is TWeaponManagerModuleDescriptor
                     DispersionRadiusOnThickness = 0.8
                     EffectTag = "FireEffect_Howz_Canon_M185_L39_Howitzer_155mm_guided_SMOKE"
                     HandheldEquipmentKey = "WeaponAlternative_2"
-                    InterfaceWeaponTexture = "Texture_Interface_Weapon_fh_70"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_m185"
                     Name = "VUFKHFXYYL"
                     NbWeapons = 1
                     ShowDispersion = true
@@ -144662,6 +146045,62 @@ export WeaponDescriptor_M113A1_reco_DK is TWeaponManagerModuleDescriptor
             ]
             Tag = "tourelle5"
             YulBoneOrdinal = 5
+        ),
+    ]
+)
+export WeaponDescriptor_M113A1_reco_NG_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        100,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Gatling_m134_7_62mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Gatling_m134_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_m134"
+                    Name = "RHRBIPUIMD"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "ZJQCIJREVP"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "BRUJGAAJMP"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_DCAAutoMoteur
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 1
         ),
     ]
 )
@@ -158381,6 +159820,233 @@ export WeaponDescriptor_M48A2GA2_nonHeimat_RFA is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_M48A5E1_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        54,
+        295,
+        100,
+        100,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 0.4363323129985824
+            AngleRotationMinPitch = -0.17453292519943295
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Canon_AP_105mm_M68_M48A5
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "BMQJOXODMC"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Canon_AP_105mm_M68_M48A5"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Canon_AP_105mm_M68"
+                    Name = "OHBCXMWFRF"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "HE",
+                        "KINETIC",
+                    ]
+                    TypeCategoryName = "FIQMEQMUTK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "YDWRGQLHYI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Canon_HE_105mm_M68_M48A5
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "BMQJOXODMC"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Canon_HE_105mm_M68_M48A5"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Canon_AP_105mm_M68"
+                    Name = "OHBCXMWFRF"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "HE",
+                    ]
+                    TypeCategoryName = "FIQMEQMUTK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "YDWRGQLHYI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_WatchForwardNormal
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_MMG_M60D_7_62mm
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_MMG_M60D_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M60"
+                    Name = "SCYWXGGKSO"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "BBQBDWUTJX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle2"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_WatchForwardMG
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 2
+        ),
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 3
+                    Ammunition = $/GFX/Weapon/Ammo_MMG_M60D_7_62mm
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_MMG_M60D_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_5"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M60"
+                    Name = "SCYWXGGKSO"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "BBQBDWUTJX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_5"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_5"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_5",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle3"
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 3
+        ),
+        TTurretTwoAxisDescriptor
+        (
+            AimingPriority = 3
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 0.017453292519943295
+            AngleRotationMaxPitch = 0.13962634015954636
+            AngleRotationMinPitch = -0.13962634015954636
+            MasterTurretYulBoneOrdinal = 1
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_MMG_M240_7_62mm
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_MMG_M240_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_4"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M240_Vehicule"
+                    Name = "FBTTAUJYIK"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "coax",
+                    ]
+                    TypeCategoryName = "BBQBDWUTJX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_4"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_4"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_4",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle4"
+            VitesseRotation = 1.5707963267948966
+            YulBoneOrdinal = 4
+        ),
+    ]
+)
 export WeaponDescriptor_M48A5E_CMD_ESP is TWeaponManagerModuleDescriptor
 (
     Salves           = [ 21, 30, 295, 2, ]
@@ -158812,7 +160478,7 @@ export WeaponDescriptor_M48A5_reco_NG_US is TWeaponManagerModuleDescriptor
                     ShowDispersion = false
                     TraitsToken = 
                     [
-                        "STAT",
+                        "MOTION",
                         "HE",
                         "HEAT",
                     ]
@@ -163510,6 +165176,155 @@ export WeaponDescriptor_M901_TOW_US is TWeaponManagerModuleDescriptor
             ]
             Tag = "tourelle5"
             YulBoneOrdinal = 5
+        ),
+    ]
+)
+export WeaponDescriptor_M925_guntruck_NG_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        100,
+        100,
+        50,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = -0.8726646259971647
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 3.141592653589793
+            AngleRotationMaxPitch = 0.17453292519943295
+            AngleRotationMinPitch = -1.3089969389957472
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Gatling_m134_7_62mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Gatling_m134_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_m134"
+                    Name = "RHRBIPUIMD"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "ZJQCIJREVP"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "BRUJGAAJMP"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_WatchForwardMG
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 1
+        ),
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0.8726646259971647
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 3.141592653589793
+            AngleRotationMaxPitch = 0.17453292519943295
+            AngleRotationMinPitch = -1.3089969389957472
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_Gatling_m134_7_62mm
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Gatling_m134_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_m134"
+                    Name = "RHRBIPUIMD"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "ZJQCIJREVP"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "BRUJGAAJMP"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle2"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_WatchForwardMG
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 2
+        ),
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 3.141592653589793
+            AngleRotationBasePitch = 0.17453292519943275
+            AngleRotationMax = 3.141592653589793
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_HMG_12_7_mm_M2HB
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "12_7mm"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_HMG_12_7_mm_M2HB"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_12_7_mm_M2HB"
+                    Name = "SUJFTVYPPZ"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "tripod",
+                    ]
+                    TypeCategoryName = "GUQUYPXNMN"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "OPSKECSVCI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle3"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_WatchForwardMG
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 3
         ),
     ]
 )
@@ -168935,6 +170750,129 @@ export WeaponDescriptor_MFRW_RM70_cluster_DDR is TWeaponManagerModuleDescriptor
         )
     ]
 )
+export WeaponDescriptor_MININT_BEN_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        120,
+        92,
+        5,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_PM_Wz_43_52
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_PM_Wz_43_52"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_PM_Wz_43_52"
+                    Name = "VOUOWFYMKG"
+                    NbWeapons = 6
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "CAC",
+                    ]
+                    TypeCategoryName = "QMHVFVAVLI"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "TWMUJDXNDF"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 1
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_SAW_RPK_7_62mm
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_SAW_RPK_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_RPK"
+                    Name = "GSHEDDHURZ"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "YSLEYULPVD"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 2
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_Grenade_Flashbang
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "BMZYNMLHBI"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Grenade_Flashbang"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Smoke_Grenade"
+                    Name = "OWDYVBEUDH"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "flashbang",
+                    ]
+                    TypeCategoryName = "ZNIKSDFSMJ"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "MKHDJREQAC"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 3
+        ),
+    ]
+)
 export WeaponDescriptor_MLRS_WP_8z_POL is TWeaponManagerModuleDescriptor
 (
     Salves           = [ 1, ]
@@ -171042,7 +172980,7 @@ export WeaponDescriptor_MTLB_Shturm_Ataka_SOV is TWeaponManagerModuleDescriptor
     AlwaysOrientArmorTowardsThreat = true
     Salves = 
     [
-        12,
+        1,
     ]
     TurretDescriptorList = 
     [
@@ -171058,14 +172996,14 @@ export WeaponDescriptor_MTLB_Shturm_Ataka_SOV is TWeaponManagerModuleDescriptor
                 TMountedWeaponDescriptor
                 (
                     AmmoBoxIndex = 0
-                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M114M_Ataka
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M114M_Ataka_x12_autoload
                     AnimateOnlyOneSoldier = false
                     Caliber = "PELGTHCREA"
                     DispersionRadiusOffColor = RGBA[0,0,0,0]
                     DispersionRadiusOffThickness = -0.1
                     DispersionRadiusOnColor = RGBA[0,0,0,0]
                     DispersionRadiusOnThickness = -0.1
-                    EffectTag = "FireEffect_ATGM_9M114M_Ataka"
+                    EffectTag = "FireEffect_ATGM_9M114M_Ataka_x12_autoload"
                     HandheldEquipmentKey = "WeaponAlternative_1"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_kokon"
                     Name = "AWBIYRISUB"
@@ -171077,9 +173015,9 @@ export WeaponDescriptor_MTLB_Shturm_Ataka_SOV is TWeaponManagerModuleDescriptor
                         "semiAuto",
                         "TANDEM",
                     ]
-                    TypeCategoryName = "JTOYRAARTS"
+                    TypeCategoryName = "MGPNCEFLKY"
                     WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
-                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponDescriptionToken = "UGJNRHNMIN"
                     WeaponIgnoredPropertyName = "WeaponIgnored_1"
                     WeaponShootDataPropertyName = 
                     [
@@ -171111,14 +173049,14 @@ export WeaponDescriptor_MTLB_Shturm_DDR is TWeaponManagerModuleDescriptor
                 TMountedWeaponDescriptor
                 (
                     AmmoBoxIndex = 0
-                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M114M_KokonM
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M114M_KokonM_x12_autoload
                     AnimateOnlyOneSoldier = false
                     Caliber = "PELGTHCREA"
                     DispersionRadiusOffColor = RGBA[0,0,0,0]
                     DispersionRadiusOffThickness = -0.1
                     DispersionRadiusOnColor = RGBA[0,0,0,0]
                     DispersionRadiusOnThickness = -0.1
-                    EffectTag = "FireEffect_ATGM_9M114M_KokonM"
+                    EffectTag = "FireEffect_ATGM_9M114M_KokonM_x12_autoload"
                     HandheldEquipmentKey = "WeaponAlternative_1"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_kokon"
                     Name = "KOKONM"
@@ -171130,9 +173068,9 @@ export WeaponDescriptor_MTLB_Shturm_DDR is TWeaponManagerModuleDescriptor
                         "semiAuto",
                         "HEAT",
                     ]
-                    TypeCategoryName = "JTOYRAARTS"
+                    TypeCategoryName = "DRXANFNENJ"
                     WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
-                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponDescriptionToken = "MVPFMDCOBH"
                     WeaponIgnoredPropertyName = "WeaponIgnored_1"
                     WeaponShootDataPropertyName = 
                     [
@@ -171164,14 +173102,14 @@ export WeaponDescriptor_MTLB_Shturm_SOV is TWeaponManagerModuleDescriptor
                 TMountedWeaponDescriptor
                 (
                     AmmoBoxIndex = 0
-                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M114M_KokonM
+                    Ammunition = $/GFX/Weapon/Ammo_ATGM_9M114M_KokonM_x12_autoload
                     AnimateOnlyOneSoldier = false
                     Caliber = "PELGTHCREA"
                     DispersionRadiusOffColor = RGBA[0,0,0,0]
                     DispersionRadiusOffThickness = -0.1
                     DispersionRadiusOnColor = RGBA[0,0,0,0]
                     DispersionRadiusOnThickness = -0.1
-                    EffectTag = "FireEffect_ATGM_9M114M_KokonM"
+                    EffectTag = "FireEffect_ATGM_9M114M_KokonM_x12_autoload"
                     HandheldEquipmentKey = "WeaponAlternative_1"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_kokon"
                     Name = "KOKONM"
@@ -171183,9 +173121,9 @@ export WeaponDescriptor_MTLB_Shturm_SOV is TWeaponManagerModuleDescriptor
                         "semiAuto",
                         "HEAT",
                     ]
-                    TypeCategoryName = "JTOYRAARTS"
+                    TypeCategoryName = "DRXANFNENJ"
                     WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
-                    WeaponDescriptionToken = "CRYXRQVTBJ"
+                    WeaponDescriptionToken = "MVPFMDCOBH"
                     WeaponIgnoredPropertyName = "WeaponIgnored_1"
                     WeaponShootDataPropertyName = 
                     [
@@ -188842,6 +190780,130 @@ export WeaponDescriptor_NatGuard_M67_US is TWeaponManagerModuleDescriptor
         )
     ]
 )
+export WeaponDescriptor_NatGuard_old_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        234,
+        184,
+        4,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_FM_M16A1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "EPFWMECZIP"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_FM_M16A1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M16A1"
+                    Name = "ISHBTUPRWS"
+                    NbWeapons = 9
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "CAC",
+                    ]
+                    TypeCategoryName = "MPRVLPMVZK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "YEKMWFEREZ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 1
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_MMG_M60_7_62mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_MMG_M60_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M60"
+                    Name = "AFJCOTRQIO"
+                    NbWeapons = 2
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                    ]
+                    TypeCategoryName = "BBQBDWUTJX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 2
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_RocketInf_M72_LAW_66mm
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "YAUFHEXQWO"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketInf_M72_LAW_66mm"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M72_law"
+                    Name = "AFUXVYLQGF"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "NZWXQNJFDX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "YKOXTNOAFR"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 3
+        ),
+    ]
+)
 export WeaponDescriptor_Naval_Engineers_CMD_POL is TWeaponManagerModuleDescriptor
 (
     Salves           = [ 42, 4, 3, ]
@@ -189010,7 +191072,7 @@ export WeaponDescriptor_Naval_Engineers_Flam_POL is TWeaponManagerModuleDescript
                     HandheldEquipmentKey = "WeaponAlternative_1"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_AK74"
                     Name = "RIJJGBGTZM"
-                    NbWeapons = 6
+                    NbWeapons = 8
                     ShowDispersion = false
                     TraitsToken = 
                     [
@@ -189040,7 +191102,7 @@ export WeaponDescriptor_Naval_Engineers_Flam_POL is TWeaponManagerModuleDescript
                     HandheldEquipmentKey = "WeaponAlternative_1"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_AK74"
                     Name = "RIJJGBGTZM"
-                    NbWeapons = 6
+                    NbWeapons = 8
                     ShowDispersion = false
                     TraitsToken = 
                     [
@@ -189066,7 +191128,7 @@ export WeaponDescriptor_Naval_Engineers_Flam_POL is TWeaponManagerModuleDescript
                 (
                     AmmoBoxIndex = 1
                     Ammunition = $/GFX/Weapon/Ammo_flamethrower_LPO
-                    AnimateOnlyOneSoldier = false
+                    AnimateOnlyOneSoldier = true
                     Caliber = ""
                     DispersionRadiusOffColor = RGBA[0,0,0,0]
                     DispersionRadiusOffThickness = -0.1
@@ -189076,7 +191138,7 @@ export WeaponDescriptor_Naval_Engineers_Flam_POL is TWeaponManagerModuleDescript
                     HandheldEquipmentKey = "WeaponAlternative_2"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_lpo"
                     Name = "ZBYMXDHVBB"
-                    NbWeapons = 3
+                    NbWeapons = 1
                     ShowDispersion = false
                     TraitsToken = 
                     [
@@ -214236,6 +216298,167 @@ export WeaponDescriptor_Rifles_HMG_US is TWeaponManagerModuleDescriptor
         )
     ]
 )
+export WeaponDescriptor_Rifles_Instructor_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        78,
+        184,
+        100,
+        6,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_FM_AKM
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_FM_AKM"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_FM_kbk_AKM"
+                    Name = "ZOFVOELGYZ"
+                    NbWeapons = 3
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "CAC",
+                    ]
+                    TypeCategoryName = "MPRVLPMVZK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "YEKMWFEREZ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 1
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_SAW_RPK_7_62mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_SAW_RPK_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_RPK"
+                    Name = "GSHEDDHURZ"
+                    NbWeapons = 2
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "YSLEYULPVD"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 2
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_Sniper_SVD_Dragunov
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Sniper_SVD_Dragunov"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_SVD_Dragunov"
+                    Name = "RQNXYIATHG"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                    ]
+                    TypeCategoryName = "GGSLNBFHEX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "QQSDUKCNVD"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 3
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 3
+                    Ammunition = $/GFX/Weapon/Ammo_RocketInf_RPG7
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "70mmHEAT"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketInf_RPG7"
+                    HandheldEquipmentKey = "WeaponAlternative_4"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_RPG7"
+                    Name = "QWTHRXQKMN"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "NZWXQNJFDX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_4"
+                    WeaponDescriptionToken = "YKOXTNOAFR"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_4"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_4",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 4
+        ),
+    ]
+)
 export WeaponDescriptor_Rifles_LAW_DK is TWeaponManagerModuleDescriptor
 (
     AlwaysOrientArmorTowardsThreat = false
@@ -237353,6 +239576,130 @@ export WeaponDescriptor_Security_Mobile_NL is TWeaponManagerModuleDescriptor
             ]
             YulBoneOrdinal              = 4
         )
+    ]
+)
+export WeaponDescriptor_Security_NG_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = false
+    Salves = 
+    [
+        300,
+        184,
+        4,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_FM_M16A1
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "EPFWMECZIP"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_FM_M16A1"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M16A1"
+                    Name = "ISHBTUPRWS"
+                    NbWeapons = 3
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "CAC",
+                    ]
+                    TypeCategoryName = "MPRVLPMVZK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "YEKMWFEREZ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 1
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_MMG_M60_7_62mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_MMG_M60_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M60"
+                    Name = "AFJCOTRQIO"
+                    NbWeapons = 2
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                    ]
+                    TypeCategoryName = "BBQBDWUTJX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "FUQCRZJUJQ"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 2
+        ),
+        TTurretInfanterieDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_RocketInf_M72_LAW_66mm
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "YAUFHEXQWO"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketInf_M72_LAW_66mm"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M72_law"
+                    Name = "AFUXVYLQGF"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "NZWXQNJFDX"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "YKOXTNOAFR"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            YulBoneOrdinal = 3
+        ),
     ]
 )
 export WeaponDescriptor_Security_NL is TWeaponManagerModuleDescriptor
@@ -306363,6 +308710,109 @@ export WeaponDescriptor_OH58_CS_US is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_OH6A_XM8_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        38,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretUnitDescriptor
+        (
+            AngleRotationMax = 0.3490658503988659
+            AngleRotationMaxPitch = 0.3490658503988659
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Lance_grenade_XM8_40mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "SSSIABNVRC"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Lance_grenade_XM8_40mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Lance_grenade_M129_40mm"
+                    Name = "ZIXRXOVPNJ"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "HE",
+                    ]
+                    TypeCategoryName = "DOXFRWXQZK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "DRUUTWCUTU"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            Tag = "tourelle1"
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_OH6A_reco_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        30,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretUnitDescriptor
+        (
+            AngleRotationMax = 0.3490658503988659
+            AngleRotationMaxPitch = 0.3490658503988659
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Gatling_m134_7_62mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ARZDNMYCBF"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Gatling_m134_7_62mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_m134"
+                    Name = "RHRBIPUIMD"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "ZJQCIJREVP"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "BRUJGAAJMP"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            Tag = "tourelle1"
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
 export WeaponDescriptor_Puma_Pirate_FR is TWeaponManagerModuleDescriptor
 (
     Salves           = [300, 100, 1]
@@ -313405,6 +315855,150 @@ export WeaponDescriptor_F104G_Starfighter_RFA is TWeaponManagerModuleDescriptor
                 ),
             ]
             Tag = "tourelle9"
+            YulBoneOrdinal = 3
+        ),
+    ]
+)
+export WeaponDescriptor_F106_DeltaDart_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        16,
+        2,
+        2,
+    ]
+    SalvoIsMainSalvo = 
+    [
+        false,
+        true,
+        true,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 0.12217304763960307
+            AngleRotationMaxPitch = 0.12217304763960307
+            AngleRotationMinPitch = -0.12217304763960307
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_GatlingAir_M61_Vulcan_20mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "EILGBJABHL"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_GatlingAir_M61_Vulcan_20mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M61_vulcan"
+                    Name = "VYMAEFQAGZ"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "ZJQCIJREVP"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "BRUJGAAJMP"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            Tag = "tourelle1"
+            VitesseRotation = 1.5707963267948966
+            YulBoneOrdinal = 1
+        ),
+        TTurretUnitDescriptor
+        (
+            AngleRotationMax = 2.0943951023931953
+            AngleRotationMaxPitch = 1.0471975511965976
+            AngleRotationMinPitch = -1.0471975511965976
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_AA_AIM4F_Falcon
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "CCYZVFZIEZ"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_AA_AIM4F_Falcon"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_AA_AIM4F_Falcon"
+                    Name = "EZXKUNRPLE"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "semiAuto",
+                    ]
+                    TypeCategoryName = "UYJALNLOYI"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "UYIYEYCCSG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            Tag = "tourelle2"
+            YulBoneOrdinal = 2
+        ),
+        TTurretUnitDescriptor
+        (
+            AngleRotationMax = 1.3962634015954636
+            AngleRotationMaxPitch = 0.5235987755982988
+            AngleRotationMinPitch = -0.5235987755982988
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_AA_AIM4G_Falcon
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "AFUPSCGVHW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_AA_AIM4G_Falcon"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_AA_AIM4G_Falcon"
+                    Name = "BQEXIMHVET"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "F&F",
+                    ]
+                    TypeCategoryName = "UYJALNLOYI"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "UYIYEYCCSG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            Tag = "tourelle3"
             YulBoneOrdinal = 3
         ),
     ]
@@ -326174,6 +328768,60 @@ export WeaponDescriptor_FA16_CAS_US is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_FB111A_HE1_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    BombTrajectoryConfig = $/GFX/Weapon/DefaultBombTrajectory
+    Salves = 
+    [
+        1,
+    ]
+    SalvoIsMainSalvo = 
+    [
+        true,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretBombardierDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Bomb_M118_1400kg_x4
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "UKDWBAUCNB"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Bomb_M118_1400kg_x4"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Bomb_M118_1400kg_x4"
+                    Name = "VISOVPJKUB"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "HE",
+                    ]
+                    TypeCategoryName = "ODPPNIUOYS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "KCDGBXHFKO"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            Tag = "tourelle2"
+            YulBoneOrdinal = 2
+        ),
+    ]
+)
 export WeaponDescriptor_G91_R3_Gina_HE_RFA is TWeaponManagerModuleDescriptor
 (
     AlwaysOrientArmorTowardsThreat = true
@@ -330973,6 +333621,64 @@ export WeaponDescriptor_Jaguar_overwing_UK is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_Kfir_C1P_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        5,
+    ]
+    SalvoIsMainSalvo = 
+    [
+        true,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 0.12217304763960307
+            AngleRotationMaxPitch = 0.12217304763960307
+            AngleRotationMinPitch = -0.12217304763960307
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_GatlingAir_DEFA_30mm_x2
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "DYDXERZARY"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_GatlingAir_DEFA_30mm_x2"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_defa30mm"
+                    Name = "LVHDNFYIJK"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "ZJQCIJREVP"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "BRUJGAAJMP"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            Tag = "tourelle1"
+            VitesseRotation = 1.5707963267948966
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
 export WeaponDescriptor_L39ZA_TCH is TWeaponManagerModuleDescriptor
 (
     AlwaysOrientArmorTowardsThreat = true
@@ -332007,6 +334713,60 @@ export WeaponDescriptor_L39ZO_TCH is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_L39_CLU_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    BombTrajectoryConfig = $/GFX/Weapon/DefaultBombTrajectory
+    Salves = 
+    [
+        1,
+    ]
+    SalvoIsMainSalvo = 
+    [
+        true,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretBombardierDescriptor
+        (
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_Bomb_CLU_RBK_250kg_x2
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "AJWXIFAQSE"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Bomb_CLU_RBK_250kg_x2"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_FAB_250"
+                    Name = "QBBUFBNBAB"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "cluster",
+                    ]
+                    TypeCategoryName = "ODPPNIUOYS"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "KCDGBXHFKO"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            Tag = "tourelle2"
+            YulBoneOrdinal = 2
+        ),
+    ]
+)
 export WeaponDescriptor_MiG_17PF_POL is TWeaponManagerModuleDescriptor
 (
     AlwaysOrientArmorTowardsThreat = true
@@ -332672,8 +335432,8 @@ export WeaponDescriptor_MiG_21SMT_AA_SOV is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -338830,8 +341590,8 @@ export WeaponDescriptor_MiG_23MLD_CCE_SOV is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -341705,8 +344465,8 @@ export WeaponDescriptor_MiG_29S_SOV is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -341849,8 +344609,8 @@ export WeaponDescriptor_MiG_29_9_13_CCE_SOV is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -361863,8 +364623,8 @@ export WeaponDescriptor_Su_27S_jammers_SOV is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -365071,7 +367831,7 @@ export WeaponDescriptor_Tornado_Marine_SEAD_RFA is TWeaponManagerModuleDescripto
     SalvoIsMainSalvo = 
     [
         false,
-        false,
+        true,
         false,
     ]
     TurretDescriptorList = 
@@ -370730,6 +373490,151 @@ export WeaponDescriptor_A7E_Corsair_II_CLU_US is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_A7E_Corsair_II_LGB_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        25,
+        2,
+        2,
+    ]
+    SalvoIsMainSalvo = 
+    [
+        false,
+        false,
+        true,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 0.12217304763960307
+            AngleRotationMaxPitch = 0.12217304763960307
+            AngleRotationMinPitch = -0.12217304763960307
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_GatlingAir_M61_Vulcan_20mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "EILGBJABHL"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_GatlingAir_M61_Vulcan_20mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M61_vulcan"
+                    Name = "VYMAEFQAGZ"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "ZJQCIJREVP"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "BRUJGAAJMP"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            Tag = "tourelle1"
+            VitesseRotation = 1.5707963267948966
+            YulBoneOrdinal = 1
+        ),
+        TTurretUnitDescriptor
+        (
+            AngleRotationMax = 1.3962634015954636
+            AngleRotationMaxPitch = 0.5235987755982988
+            AngleRotationMinPitch = -0.5235987755982988
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_AA_AIM9L_Sidewinder
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "AFUPSCGVHW"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_AA_AIM9L_Sidewinder"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_aim9_sidewinder"
+                    Name = "BCFSIRPXKP"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "F&F",
+                    ]
+                    TypeCategoryName = "UYJALNLOYI"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "UYIYEYCCSG"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            Tag = "tourelle2"
+            YulBoneOrdinal = 2
+        ),
+        TTurretUnitDescriptor
+        (
+            AngleRotationMax = 1.3962634015954636
+            AngleRotationMaxPitch = 0.5235987755982988
+            AngleRotationMinPitch = -0.5235987755982988
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 2
+                    Ammunition = $/GFX/Weapon/Ammo_Bomb_Walleye
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "QQPLEPBINP"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_Bomb_Walleye"
+                    HandheldEquipmentKey = "WeaponAlternative_3"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_GBU_27"
+                    Name = "UYQDKLZJOO"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "semiAuto",
+                        "HE",
+                    ]
+                    TypeCategoryName = "EBKQBGCEHE"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+                    WeaponDescriptionToken = "VIFCZPOOHH"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_3"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_3",
+                    ]
+                ),
+            ]
+            Tag = "tourelle3"
+            YulBoneOrdinal = 3
+        ),
+    ]
+)
 export WeaponDescriptor_A7E_Corsair_II_RKT_US is TWeaponManagerModuleDescriptor
 (
     AlwaysOrientArmorTowardsThreat = true
@@ -371545,9 +374450,9 @@ export WeaponDescriptor_AC_130H_Gunship_US is TWeaponManagerModuleDescriptor
     ]
     SalvoIsMainSalvo = 
     [
-        false,
-        false,
-        false,
+        true,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -374779,23 +377684,24 @@ export WeaponDescriptor_AT_BS3_100mm_CUB is TWeaponManagerModuleDescriptor
                 TMountedWeaponDescriptor
                 (
                     AmmoBoxIndex = 0
-                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_BS3_towed_100mm_Drect_HE
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_BS3_towed_100mm_Direct_AP
                     AnimateOnlyOneSoldier = false
                     Caliber = "EOFGRIGVYK"
                     DispersionRadiusOffColor = RGBA[0,0,0,0]
                     DispersionRadiusOffThickness = -0.1
                     DispersionRadiusOnColor = RGBA[0,0,0,0]
                     DispersionRadiusOnThickness = -0.1
-                    EffectTag = "FireEffect_Howz_Canon_BS3_towed_100mm_Drect_HE"
+                    EffectTag = "FireEffect_Howz_Canon_BS3_towed_100mm_Direct_AP"
                     HandheldEquipmentKey = "WeaponAlternative_1"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_BS3_towed_100mm"
-                    Name = "XJSCLUGPJJ"
+                    Name = "HNAZTOFAMS"
                     NbWeapons = 1
                     ShowDispersion = false
                     TraitsToken = 
                     [
                         "MOTION",
                         "HE",
+                        "KINETIC",
                     ]
                     TypeCategoryName = "FIQMEQMUTK"
                     WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
@@ -374809,24 +377715,23 @@ export WeaponDescriptor_AT_BS3_100mm_CUB is TWeaponManagerModuleDescriptor
                 TMountedWeaponDescriptor
                 (
                     AmmoBoxIndex = 0
-                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_BS3_towed_100mm_Direct_AP
+                    Ammunition = $/GFX/Weapon/Ammo_Howz_Canon_BS3_towed_100mm_Drect_HE
                     AnimateOnlyOneSoldier = false
                     Caliber = "EOFGRIGVYK"
                     DispersionRadiusOffColor = RGBA[0,0,0,0]
                     DispersionRadiusOffThickness = -0.1
                     DispersionRadiusOnColor = RGBA[0,0,0,0]
                     DispersionRadiusOnThickness = -0.1
-                    EffectTag = "FireEffect_Howz_Canon_BS3_towed_100mm_Direct_AP"
+                    EffectTag = "FireEffect_Howz_Canon_BS3_towed_100mm_Drect_HE"
                     HandheldEquipmentKey = "WeaponAlternative_2"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_BS3_towed_100mm"
-                    Name = "HNAZTOFAMS"
+                    Name = "XJSCLUGPJJ"
                     NbWeapons = 1
                     ShowDispersion = false
                     TraitsToken = 
                     [
                         "MOTION",
                         "HE",
-                        "KINETIC",
                     ]
                     TypeCategoryName = "FIQMEQMUTK"
                     WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
@@ -379515,7 +382420,7 @@ export WeaponDescriptor_DCA_61K_37mm_CUB is TWeaponManagerModuleDescriptor
                     DispersionRadiusOnThickness = -0.1
                     EffectTag = "FireEffect_DCA_1_canon_61K_37mm"
                     HandheldEquipmentKey = "WeaponAlternative_1"
-                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Bofors_L70"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_DCA_1_canon_61K_37mm"
                     Name = "CTWTDRZHFN"
                     NbWeapons = 1
                     ShowDispersion = false
@@ -380141,7 +383046,7 @@ export WeaponDescriptor_DCA_TCM20_VEN is TWeaponManagerModuleDescriptor
                     ShowDispersion = false
                     TraitsToken = 
                     [
-                        "MOTION",
+                        "STAT",
                     ]
                     TypeCategoryName = "YNDLJFDBIK"
                     WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
@@ -385930,14 +388835,14 @@ export WeaponDescriptor_GAZ_69_HMG_CUB is TWeaponManagerModuleDescriptor
                 TMountedWeaponDescriptor
                 (
                     AmmoBoxIndex = 0
-                    Ammunition = $/GFX/Weapon/Ammo_HMG_team_12_7_mm_DSh
+                    Ammunition = $/GFX/Weapon/Ammo_HMG_team_12_7_mm_DSh_AA
                     AnimateOnlyOneSoldier = false
                     Caliber = "12_7mm"
                     DispersionRadiusOffColor = RGBA[0,0,0,0]
                     DispersionRadiusOffThickness = -0.1
                     DispersionRadiusOnColor = RGBA[0,0,0,0]
                     DispersionRadiusOnThickness = -0.1
-                    EffectTag = "FireEffect_HMG_team_12_7_mm_DSh"
+                    EffectTag = "FireEffect_HMG_team_12_7_mm_DSh_AA"
                     HandheldEquipmentKey = "WeaponAlternative_1"
                     InterfaceWeaponTexture = "Texture_Interface_Weapon_DShKM"
                     Name = "JTIESMGNZL"
@@ -386328,7 +389233,7 @@ export WeaponDescriptor_Groupe_AT_Mountaineers_US is TWeaponManagerModuleDescrip
     Salves = 
     [
         260,
-        92,
+        100,
         6,
         6,
     ]
@@ -389857,6 +392762,151 @@ export WeaponDescriptor_Instructor_USMC_US is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_Isuzu_Pickup_B10_Militia_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        25,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 0.4363323129985824
+            AngleRotationMinPitch = -0.17453292519943295
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_RocketInf_B10_RCL_82mm_HEAT_TOWED
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "QURHIAMQQQ"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketInf_B10_RCL_82mm_HEAT_TOWED"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_RocketInf_B10_RCL_82mm_TOWED"
+                    Name = "XMVUENVYCM"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "HEAT",
+                    ]
+                    TypeCategoryName = "FIQMEQMUTK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "YDWRGQLHYI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_RocketInf_B10_RCL_82mm_HE_TOWED
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "QURHIAMQQQ"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketInf_B10_RCL_82mm_HE_TOWED"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_RocketInf_B10_RCL_82mm_TOWED"
+                    Name = "XMVUENVYCM"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "STAT",
+                        "HE",
+                        "KINETIC",
+                    ]
+                    TypeCategoryName = "FIQMEQMUTK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "YDWRGQLHYI"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_VehicleReco
+            VitesseRotation = 1.0471975511965976
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_Isuzu_Pickup_ZPU_Militia_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        30,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_DCA_1_canon_ZGU1_14_5mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "PBJYEGALCO"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_DCA_1_canon_ZGU1_14_5mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_DCA_1_canon_ZGU1_14_5mm"
+                    Name = "JLSQJFXHLI"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "YNDLJFDBIK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "BGKHTMZYRF"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_VehicleReco
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
 export WeaponDescriptor_Kfir_C2_COL is TWeaponManagerModuleDescriptor
 (
     AlwaysOrientArmorTowardsThreat = true
@@ -389951,6 +393001,63 @@ export WeaponDescriptor_Kfir_C2_COL is TWeaponManagerModuleDescriptor
                     WeaponShootDataPropertyName = 
                     [
                         "WeaponShootData_0_2",
+                    ]
+                ),
+            ]
+            Tag = "tourelle2"
+            YulBoneOrdinal = 2
+        ),
+    ]
+)
+export WeaponDescriptor_L39C_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        1,
+    ]
+    SalvoIsMainSalvo = 
+    [
+        true,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretUnitDescriptor
+        (
+            AngleRotationMax = 0.3490658503988659
+            AngleRotationMaxPitch = 0.3490658503988659
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_RocketAir_S5_57mm_x32
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "KNRDHFZVFA"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_RocketAir_S5_57mm_x32"
+                    HandheldEquipmentKey = "WeaponAlternative_2"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_s5m"
+                    Name = "XXDVCALEZS"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "HE",
+                    ]
+                    TypeCategoryName = "OVKYNTXWGA"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+                    WeaponDescriptionToken = "NNRDHIJUUT"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_2"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_2",
+                        "WeaponShootData_1_2",
                     ]
                 ),
             ]
@@ -393247,6 +396354,109 @@ export WeaponDescriptor_M20_CMD_COL is TWeaponManagerModuleDescriptor
         ),
     ]
 )
+export WeaponDescriptor_M247_SergeantYork_US is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        72,
+        1,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_DCA_2_canon_Bofors_40mm_York
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ZZHNMRYIAC"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_DCA_2_canon_Bofors_40mm_York"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_DCA_2_canon_Bofors_40mm_York"
+                    Name = "TKHACIVLUL"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "RADAR",
+                    ]
+                    TypeCategoryName = "NXGAEBQYCL"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "WOKGSWLDFC"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_DCAAutoMoteur
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 1
+        ),
+        TTurretUnitDescriptor
+        (
+            AngleRotationMax = 2.0943951023931953
+            AngleRotationMaxPitch = 1.5707963267948966
+            AngleRotationMinPitch = -1.5707963267948966
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 1
+                    Ammunition = $/GFX/Weapon/Ammo_SMOKE_Vehicle_Grenadex8
+                    AnimateOnlyOneSoldier = true
+                    Caliber = "smoke"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_SMOKE_Vehicle_Grenadex8"
+                    HandheldEquipmentKey = "WeaponAlternative_5"
+                    HideInInterface = true
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_Smoke_Grenade"
+                    Name = "EXJTQZXBNX"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                        "HE",
+                    ]
+                    TypeCategoryName = "DOXFRWXQZK"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_5"
+                    WeaponDescriptionToken = "DRUUTWCUTU"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_5"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_5",
+                        "WeaponShootData_1_5",
+                        "WeaponShootData_2_5",
+                        "WeaponShootData_3_5",
+                    ]
+                ),
+            ]
+            Tag = "tourelle5"
+            YulBoneOrdinal = 5
+        ),
+    ]
+)
 export WeaponDescriptor_M35_Fenix_VEN is TWeaponManagerModuleDescriptor
 (
     AlwaysOrientArmorTowardsThreat = true
@@ -394573,7 +397783,7 @@ export WeaponDescriptor_M48A5_CMD_US is TWeaponManagerModuleDescriptor
                     ShowDispersion = false
                     TraitsToken = 
                     [
-                        "STAT",
+                        "MOTION",
                         "HE",
                         "KINETIC",
                     ]
@@ -394604,7 +397814,7 @@ export WeaponDescriptor_M48A5_CMD_US is TWeaponManagerModuleDescriptor
                     ShowDispersion = false
                     TraitsToken = 
                     [
-                        "STAT",
+                        "MOTION",
                         "HE",
                     ]
                     TypeCategoryName = "FIQMEQMUTK"
@@ -394845,7 +398055,7 @@ export WeaponDescriptor_M48A5_US is TWeaponManagerModuleDescriptor
                     ShowDispersion = false
                     TraitsToken = 
                     [
-                        "STAT",
+                        "MOTION",
                         "HE",
                         "KINETIC",
                     ]
@@ -394876,7 +398086,7 @@ export WeaponDescriptor_M48A5_US is TWeaponManagerModuleDescriptor
                     ShowDispersion = false
                     TraitsToken = 
                     [
-                        "STAT",
+                        "MOTION",
                         "HE",
                     ]
                     TypeCategoryName = "FIQMEQMUTK"
@@ -398639,7 +401849,7 @@ export WeaponDescriptor_MiG_21F_CUB is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -398942,8 +402152,8 @@ export WeaponDescriptor_MiG_21bis_AA2_CUB is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -399087,8 +402297,8 @@ export WeaponDescriptor_MiG_21bis_AA_CUB is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -399567,7 +402777,7 @@ export WeaponDescriptor_MiG_21bis_RKT_CUB is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -399969,8 +403179,8 @@ export WeaponDescriptor_MiG_29_AA_CUB is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -400996,8 +404206,8 @@ export WeaponDescriptor_Mirage_50_EV_VEN is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
-        false,
+        true,
+        true,
     ]
     TurretDescriptorList = 
     [
@@ -401338,7 +404548,7 @@ export WeaponDescriptor_Mirage_III_E_BRZ is TWeaponManagerModuleDescriptor
     SalvoIsMainSalvo = 
     [
         false,
-        false,
+        true,
         true,
     ]
     TurretDescriptorList = 
@@ -401482,7 +404692,7 @@ export WeaponDescriptor_Mirage_III_E_upgrade_BRZ is TWeaponManagerModuleDescript
     SalvoIsMainSalvo = 
     [
         false,
-        false,
+        true,
         true,
     ]
     TurretDescriptorList = 
@@ -403500,17 +406710,17 @@ export WeaponDescriptor_Mountaineers_Scout_US is TWeaponManagerModuleDescriptor
                 TMountedWeaponDescriptor
                 (
                     AmmoBoxIndex = 0
-                    Ammunition = $/GFX/Weapon/Ammo_FM_M16A1
+                    Ammunition = $/GFX/Weapon/Ammo_FM_M16
                     AnimateOnlyOneSoldier = false
                     Caliber = "EPFWMECZIP"
                     DispersionRadiusOffColor = RGBA[0,0,0,0]
                     DispersionRadiusOffThickness = -0.1
                     DispersionRadiusOnColor = RGBA[0,0,0,0]
                     DispersionRadiusOnThickness = -0.1
-                    EffectTag = "FireEffect_FM_M16A1"
+                    EffectTag = "FireEffect_FM_M16"
                     HandheldEquipmentKey = "WeaponAlternative_1"
-                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M16A1"
-                    Name = "ISHBTUPRWS"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_M16"
+                    Name = "GXLCMHRNQH"
                     NbWeapons = 4
                     ShowDispersion = false
                     TraitsToken = 
@@ -405993,9 +409203,9 @@ export WeaponDescriptor_RBY_Mk1_AA_VEN is TWeaponManagerModuleDescriptor
                     [
                         "MOTION",
                     ]
-                    TypeCategoryName = "YNDLJFDBIK"
+                    TypeCategoryName = "SOYIURQRYF"
                     WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
-                    WeaponDescriptionToken = "BGKHTMZYRF"
+                    WeaponDescriptionToken = "FYZETRXSJI"
                     WeaponIgnoredPropertyName = "WeaponIgnored_1"
                     WeaponShootDataPropertyName = 
                     [
@@ -414031,6 +417241,62 @@ export WeaponDescriptor_ZIL_131_ZPU_Militia_CUB is TWeaponManagerModuleDescripto
                     TypeCategoryName = "YNDLJFDBIK"
                     WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
                     WeaponDescriptionToken = "BGKHTMZYRF"
+                    WeaponIgnoredPropertyName = "WeaponIgnored_1"
+                    WeaponShootDataPropertyName = 
+                    [
+                        "WeaponShootData_0_1",
+                    ]
+                ),
+            ]
+            OutOfRangeTrackingDuration = 3.5
+            Tag = "tourelle1"
+            TurretIdleBehaviourDescriptor = ~/TurretIdle_VehicleReco
+            VitesseRotation = 2.0943951023931953
+            YulBoneOrdinal = 1
+        ),
+    ]
+)
+export WeaponDescriptor_ZIL_131_ZU_CUB is TWeaponManagerModuleDescriptor
+(
+    AlwaysOrientArmorTowardsThreat = true
+    Salves = 
+    [
+        20,
+    ]
+    TurretDescriptorList = 
+    [
+        TTurretTwoAxisDescriptor
+        (
+            AngleRotationBase = 0
+            AngleRotationBasePitch = 0
+            AngleRotationMax = 6.283185307179586
+            AngleRotationMaxPitch = 1.3089969389957472
+            AngleRotationMinPitch = -0.2617993877991494
+            MountedWeaponDescriptorList = 
+            [
+                TMountedWeaponDescriptor
+                (
+                    AmmoBoxIndex = 0
+                    Ammunition = $/GFX/Weapon/Ammo_DCA_2_canon_ZU23_2_23mm
+                    AnimateOnlyOneSoldier = false
+                    Caliber = "ALKPBXLQQU"
+                    DispersionRadiusOffColor = RGBA[0,0,0,0]
+                    DispersionRadiusOffThickness = -0.1
+                    DispersionRadiusOnColor = RGBA[0,0,0,0]
+                    DispersionRadiusOnThickness = -0.1
+                    EffectTag = "FireEffect_DCA_2_canon_ZU23_2_23mm"
+                    HandheldEquipmentKey = "WeaponAlternative_1"
+                    InterfaceWeaponTexture = "Texture_Interface_Weapon_zu23"
+                    Name = "XXKQXNPTEO"
+                    NbWeapons = 1
+                    ShowDispersion = false
+                    TraitsToken = 
+                    [
+                        "MOTION",
+                    ]
+                    TypeCategoryName = "SOYIURQRYF"
+                    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+                    WeaponDescriptionToken = "FYZETRXSJI"
                     WeaponIgnoredPropertyName = "WeaponIgnored_1"
                     WeaponShootDataPropertyName = 
                     [

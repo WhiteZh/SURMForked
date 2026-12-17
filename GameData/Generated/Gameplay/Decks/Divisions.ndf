@@ -1524,6 +1524,30 @@ export Descriptor_Deck_Division_US_24th_Inf_multi is TDeckDivisionDescriptor
         $/GFX/Unit/Descriptor_Unit_F15E_StrikeEagle_US,
     ]
 )
+export Descriptor_Deck_Division_US_26th_Inf_multi is TDeckDivisionDescriptor
+(
+    DescriptorId = GUID:{d6f6769e-59bd-4ebc-ab1b-c04fbd9cfdc0}
+    CfgName = 'US_26th_Inf_multi'
+    DivisionName = 'IIZGHGUXDR'
+    InterfaceOrder = 11.0
+    DivisionCoalition = TWargameCoalition/NATO
+    DivisionTags = ['DEFAULT', 'US', 'NATO', 'MECHANIZ']
+    DescriptionHintTitleToken = 'SYOTYRJJAE'
+    MaxActivationPoints = 50
+    DivisionRule = Descriptor_Deck_Division_US_26th_Inf_multi_Rule
+    CostMatrix = MatrixCostName_US_26th_Inf_multi
+    EmblemTexture     = "Texture_Division_Emblem_US_26ID"
+    TypeToken        = "MECHANIZ"
+    SummaryTextToken = "SUMUS26ID"
+    HistoryTextToken = "HISUS26ID"
+    CountryId = "US"
+    StandoutUnits =
+    [
+        $/GFX/Unit/Descriptor_Unit_M247_SergeantYork_US,
+        $/GFX/Unit/Descriptor_Unit_Mountaineers_Dragon_US,
+        $/GFX/Unit/Descriptor_Unit_FB111A_HE1_US,
+    ]
+)
 export Descriptor_Deck_Division_US_2nd_Marine_multi is TDeckDivisionDescriptor
 (
     DescriptorId = GUID:{937656cb-b3c6-4ca6-ade5-3ce4897e0265}
@@ -6501,6 +6525,30 @@ export Descriptor_Deck_Division_CUB_1a_Division_Tankes_multi is TDeckDivisionDes
         $/GFX/Unit/Descriptor_Unit_T62_obr72_CUB,
         $/GFX/Unit/Descriptor_Unit_Avispas_Negras_reco_CUB,
         $/GFX/Unit/Descriptor_Unit_MiG_29_AA_CUB,
+    ]
+)
+export Descriptor_Deck_Division_CUB_MTT_multi is TDeckDivisionDescriptor
+(
+    DescriptorId = GUID:{ed6f8a27-4b85-44cb-881a-0d4b4b024c11}
+    CfgName = 'CUB_MTT_multi'
+    DivisionName = 'EEDNSASVMY'
+    InterfaceOrder = 36.0
+    DivisionCoalition = TWargameCoalition/PACT
+    DivisionTags = ['DEFAULT', 'CUB', 'PACT', 'INFANREG']
+    DescriptionHintTitleToken = 'MXAFMGPKYH'
+    MaxActivationPoints = 50
+    DivisionRule = Descriptor_Deck_Division_CUB_MTT_multi_Rule
+    CostMatrix = MatrixCostName_CUB_MTT_multi
+    EmblemTexture     = "Texture_Division_Emblem_CUB_MTT"
+    TypeToken        = "INFANREG"
+    SummaryTextToken = "SUMCUBMTT"
+    HistoryTextToken = "HISCUBMTT"
+    CountryId = "CUB"
+    StandoutUnits =
+    [
+        $/GFX/Unit/Descriptor_Unit_Frontera_MLRS_CUB,
+        $/GFX/Unit/Descriptor_Unit_HvyScout_Militia_CUB,
+        $/GFX/Unit/Descriptor_Unit_Mi_14PL_RKT_CUB,
     ]
 )
 export Descriptor_Deck_Division_US_4th_Marine_multi is TDeckDivisionDescriptor

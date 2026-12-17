@@ -1,3 +1,51 @@
+// Ne pas éditer, ce fichier est généré par DecksFileWriter
+
+
+export Descriptor_Deck_US_26th_Inf_multi is TDeckDescriptor
+(
+    DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_26th_Inf_multi
+    DeckName = "NZCIEBURIH"
+    DeckPackList = 
+    [
+        ~/Descriptor_Deck_Pack_M151_MUTT_CMD_US_1_1,
+        ~/Descriptor_Deck_Pack_M577_US_1_1,
+        ~/Descriptor_Deck_Pack_M520_Goer_supply_US_0_1,
+        ~/Descriptor_Deck_Pack_Mountaineers_CMD_US_UH1H_Huey_US_1_1,
+        ~/Descriptor_Deck_Pack_Mountaineers_LAW_US_UH1H_Huey_US_1_1,
+        ~/Descriptor_Deck_Pack_GreenBerets_US_M998_Humvee_US_2_1,
+        ~/Descriptor_Deck_Pack_Groupe_AT_Mountaineers_US_M116_Husky_US_1_1,
+        ~/Descriptor_Deck_Pack_Groupe_AT_Mountaineers_US_M116_Husky_US_1_1,
+        ~/Descriptor_Deck_Pack_Mountaineers_Dragon_US_M116_Husky_US_1_1,
+        ~/Descriptor_Deck_Pack_NatGuard_old_US_M35_trans_US_1_1,
+        ~/Descriptor_Deck_Pack_Security_NG_US_M925_guntruck_NG_US_0_1,
+        ~/Descriptor_Deck_Pack_NatGuard_Engineers_Flam_US_M35_trans_US_1_1,
+        ~/Descriptor_Deck_Pack_ATteam_ITOW_NG_US_M151_MUTT_trans_US_0_1,
+        ~/Descriptor_Deck_Pack_M48A5E1_US_1_1,
+        ~/Descriptor_Deck_Pack_M48A5_US_1_1,
+        ~/Descriptor_Deck_Pack_M48A5_US_1_1,
+        ~/Descriptor_Deck_Pack_M728_CEV_NG_US_0_1,
+        ~/Descriptor_Deck_Pack_M151A2_TOW_NG_US_0_1,
+        ~/Descriptor_Deck_Pack_OH6A_XM8_US_1_1,
+        ~/Descriptor_Deck_Pack_M60A3_Patton_reco_NG_US_0_1,
+        ~/Descriptor_Deck_Pack_M113A1_reco_NG_US_0_1,
+        ~/Descriptor_Deck_Pack_Mountaineers_Scout_US_M1025_Humvee_AGL_nonPara_US_0_1,
+        ~/Descriptor_Deck_Pack_M48_Chaparral_MIM72F_NG_US_0_1,
+        ~/Descriptor_Deck_Pack_M247_SergeantYork_US_0_1,
+        ~/Descriptor_Deck_Pack_MANPAD_Stinger_C_Mountaineers_US_M116_Husky_US_0_1,
+        ~/Descriptor_Deck_Pack_MH_60A_DAP_US_3_1,
+        ~/Descriptor_Deck_Pack_F16A_AA_US_1_1,
+        ~/Descriptor_Deck_Pack_F106_DeltaDart_US_1_1,
+        ~/Descriptor_Deck_Pack_Kfir_C1P_US_3_1,
+        ~/Descriptor_Deck_Pack_A7E_Corsair_II_LGB_US_1_1,
+        ~/Descriptor_Deck_Pack_FB111A_HE1_US_1_1,
+        //~/Descriptor_Deck_Pack_Scout_GSR_NG_US_M151_MUTT_trans_US_0_1,
+        // ~/Descriptor_Deck_Pack_M35_supply_US_0_1,
+        // ~/Descriptor_Deck_Pack_M116_Husky_supply_US_0_1,
+        // ~/Descriptor_Deck_Pack_AH1F_Cobra_NG_US_0_1,
+        // ~/Descriptor_Deck_Pack_M109A2_NG_US_0_1,
+        // ~/Descriptor_Deck_Pack_81mm_mortar_NG_US_M151_MUTT_trans_US_0_1,
+    ]
+)
 // Ne pas éditer, ce fichier est auto-généré !
 
 
@@ -48,7 +96,7 @@ export Descriptor_Deck_BEL_Division_Mobilisation_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_BEL_Division_Mobilisation_multi
     DeckName = "RDLOBTRYXO"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_CM170_Magister_BEL_1_1,
         ~/Descriptor_Deck_Pack_FV107_Scimitar_BEL_0_1,
@@ -90,7 +138,7 @@ export Descriptor_Deck_CAN_1st_Canadian_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_CAN_1st_Canadian_multi
     DeckName = "BKQFEPTBLZ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M35_supply_CAN_0_1,
         ~/Descriptor_Deck_Pack_M35_supply_CAN_0_1,
@@ -424,7 +472,7 @@ export Descriptor_Deck_ESP_Division_Guzman_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_ESP_Division_Guzman_multi
     DeckName = "SBLGBPYCPB"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Pegaso_3046_supply_ESP_0_1,
         ~/Descriptor_Deck_Pack_C3464_supply_ESP_0_1,
@@ -467,7 +515,7 @@ export Descriptor_Deck_ESP_Division_Brunete_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_ESP_Division_Brunete_multi
     DeckName = "YRPYIWVCNW"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_AMX_30_E_CMD_ESP_1_1,
         ~/Descriptor_Deck_Pack_AMX_30_EM2_CMD_ESP_1_1,
@@ -507,7 +555,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_FR_6e_Blindee_Legere_multi
     DeckName = "YIYIKRQBLN"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_VLTT_P4_PC_FR_2_1,
         ~/Descriptor_Deck_Pack_Berliet_GBU_15_supply_FR_0_1,
@@ -551,7 +599,7 @@ export Descriptor_Deck_FR_Division_du_Rhin_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_FR_Division_du_Rhin_multi
     DeckName = "RXULWQICMT"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_AMX_13_75mm_TCA_FR_1_1,
         ~/Descriptor_Deck_Pack_AMX_13_75mm_TCM_FR_1_1,
@@ -711,13 +759,13 @@ export Descriptor_Deck_FR_5e_Blindee_multi is TDeckDescriptor
         ~/Descriptor_Deck_Pack_AMX_30_EBG_FR_1,
         ~/Descriptor_Deck_Pack_AMX_30_B2_CMD_FR_1,
         ~/Descriptor_Deck_Pack_AMX_30_B2_Brennus_FR_0,
-		//~/Descriptor_Deck_Pack_Chasseurs_Appui_FR_VAB_T20_FR_0,
+		~/Descriptor_Deck_Pack_Chasseurs_Appui_FR_VAB_T20_FR_0,
         ~/Descriptor_Deck_Pack_AMX_30_B2_CMD_FR_1,
         ~/Descriptor_Deck_Pack_AMX_30_B2_FR_0,
-		//~/Descriptor_Deck_Pack_Chasseurs_Appui_FR_VAB_T20_FR_0,
+		~/Descriptor_Deck_Pack_Chasseurs_Appui_FR_VAB_T20_FR_0,
         ~/Descriptor_Deck_Pack_AMX_30_B2_CMD_FR_1,
         ~/Descriptor_Deck_Pack_AMX_30_B2_FR_0,
-		//~/Descriptor_Deck_Pack_Chasseurs_Appui_FR_VAB_T20_FR_0,
+		~/Descriptor_Deck_Pack_Chasseurs_Appui_FR_VAB_T20_FR_0,
         ~/Descriptor_Deck_Pack_Scout_FR_Alouette_III_FR_0,
         ~/Descriptor_Deck_Pack_VAB_RASIT_FR_0,
         ~/Descriptor_Deck_Pack_AMX_10_RC_FR_0,
@@ -782,11 +830,58 @@ export Descriptor_Deck_RDA_KdA_Bezirk_Erfurt_multi is TDeckDescriptor
         //~/Descriptor_Deck_Pack_AT_D44_85mm_DDR_MTLB_trans_DDR_1
     ]
 )
+export Descriptor_Deck_CUB_MTT_multi is TDeckDescriptor
+(
+    DeckDivision = $/GFX/Division/Descriptor_Deck_Division_CUB_MTT_multi
+    DeckName = "CQLNCENBWS"
+    DeckPackList = 
+    [
+        ~/Descriptor_Deck_Pack_Dnepr_MV650M_SideCar_CMD_CUB_1_1,
+        ~/Descriptor_Deck_Pack_BTR_50_CMD_CUB_1_1,
+        ~/Descriptor_Deck_Pack_KrAZ_255B_supply_CUB_0_1,
+        ~/Descriptor_Deck_Pack_GAZ_53_supply_CUB_0_1,
+        ~/Descriptor_Deck_Pack_Mi_8_supply_CUB_0_1,
+        ~/Descriptor_Deck_Pack_Militia_CMD_CUB_GAZ_53_trans_CUB_1_1,
+        ~/Descriptor_Deck_Pack_Naval_Rifle_CUB_BTR_60_Naval_CUB_2_1,
+        ~/Descriptor_Deck_Pack_Rifles_Instructor_CUB_GAZ_53_trans_CUB_1_1,
+        ~/Descriptor_Deck_Pack_Security_CUB_GAZ_53_trans_CUB_0_1,
+        ~/Descriptor_Deck_Pack_MININT_BEN_CUB_GAZ_69_MP_CUB_2_1,
+        ~/Descriptor_Deck_Pack_Militia_MAG_CUB_GAZ_53_trans_CUB_1_1,
+        ~/Descriptor_Deck_Pack_Rifles_HMG_CUB_GAZ_53_trans_CUB_1_1,
+        ~/Descriptor_Deck_Pack_HMGteam_ZGU1_CUB_Isuzu_Pickup_CUB_0_1,
+        ~/Descriptor_Deck_Pack_ATteam_RPG29_MININT_CUB_GAZ_69_MP_CUB_2_1,
+        ~/Descriptor_Deck_Pack_Frontera_MLRS_CUB_0_1,
+        ~/Descriptor_Deck_Pack_BM14_17M_CUB_0_1,
+        ~/Descriptor_Deck_Pack_Howz_M31_122mm_CUB_KrAZ_255B_CUB_1_1,
+        ~/Descriptor_Deck_Pack_T62_obr75_Instructor_SOV_1_1,
+        ~/Descriptor_Deck_Pack_T55A_obr75_CUB_1_1,
+        ~/Descriptor_Deck_Pack_T55A_CUB_1_1,
+        ~/Descriptor_Deck_Pack_SU_100_CUB_1_1,
+        ~/Descriptor_Deck_Pack_IS2M_CUB_1_1,
+        ~/Descriptor_Deck_Pack_BRDM_1_Shmel_CUB_0_1,
+        ~/Descriptor_Deck_Pack_Isuzu_Pickup_B10_Militia_CUB_0_1,
+        ~/Descriptor_Deck_Pack_Isuzu_Pickup_ZPU_Militia_CUB_0_1,
+        ~/Descriptor_Deck_Pack_Dnepr_MV650M_SideCar_AGS_CUB_0_1,
+        ~/Descriptor_Deck_Pack_HvyScout_Militia_CUB_GAZ_53_trans_CUB_0_1,
+        ~/Descriptor_Deck_Pack_DCA_S125_quad_Neva_CUB_KrAZ_255B_CUB_0_1,
+        ~/Descriptor_Deck_Pack_ZSU_57_2_CUB_1_1,
+        ~/Descriptor_Deck_Pack_DCA_ZU_23_2_Naval_CUB_GAZ_69_CUB_1_1,
+        ~/Descriptor_Deck_Pack_Mi_14PL_RKT_CUB_1_1,
+        ~/Descriptor_Deck_Pack_MiG_21bis_AA2_CUB_1_1,
+        ~/Descriptor_Deck_Pack_MiG_21bis_AA_CUB_1_1,
+        ~/Descriptor_Deck_Pack_MiG_21bis_CLU_CUB_1_1,
+        ~/Descriptor_Deck_Pack_L39_CLU_CUB_1_1,
+        ~/Descriptor_Deck_Pack_ATteam_Malyutka_CUB_GAZ_69_CUB_0_1,
+        ~/Descriptor_Deck_Pack_Mortier_BM37_82mm_Naval_CUB_GAZ_69_CUB_1_1,
+        ~/Descriptor_Deck_Pack_MANPAD_Strela_2M_Naval_CUB_GAZ_69_CUB_2_1,
+        ~/Descriptor_Deck_Pack_Scout_crew_CUB_Dnepr_MV650M_SideCar_CUB_0_1,
+    ]
+)
 export Descriptor_Deck_NL_CLKA_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_NL_CLKA_multi
     DeckName = "YTMZHIDDFK"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Commando_NL_DAF_YA_4400_NL_0_1,
         ~/Descriptor_Deck_Pack_Commando_CMD_NL_DAF_YA_4400_NL_1_1,
@@ -1023,7 +1118,7 @@ export Descriptor_Deck_RFA_1_Luftlande_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_1_Luftlande_multi
     DeckName = "UQNJNJDIKF"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Faun_Kraka_CMD_RFA_1_1,
         ~/Descriptor_Deck_Pack_DaimlerBenz_Typ1017_supply_RFA_0_1,
@@ -1203,7 +1298,7 @@ export Descriptor_Deck_SOV_1_Gds_Rifle_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_1_Gds_Rifle_multi
     DeckName = "LSBHESYHAT"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_GAZ_66_supply_SOV_0_1,
         ~/Descriptor_Deck_Pack_Ural_4320_SOV_0_1,
@@ -1337,7 +1432,7 @@ export Descriptor_Deck_SOV_17_Gds_Tank_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_17_Gds_Tank_multi
     DeckName = "ABVQQMXMNT"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_T10M_CMD_SOV_1_1,
         ~/Descriptor_Deck_Pack_T10M_SOV_0_1,
@@ -1486,7 +1581,7 @@ export Descriptor_Deck_SOV_2_Gds_Rifle_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_2_Gds_Rifle_multi
     DeckName = "PIQDJIXNDD"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_2_CMD_SOV_1_1,
         ~/Descriptor_Deck_Pack_Ural_4320_SOV_0_1,
@@ -1531,7 +1626,7 @@ export Descriptor_Deck_SOV_31_Tank_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_31_Tank_multi
     DeckName = "FCOHWPXWDE"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_MotRifles_CMD_SOV_BMP_1P_SOV_1_1,
         ~/Descriptor_Deck_Pack_MotRifles_SOV_BMP_1P_SOV_1_1,
@@ -1935,7 +2030,7 @@ export Descriptor_Deck_TCH_2_MSD_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_2_MSD_multi
     DeckName = "QBZYHSMIUM"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_T805_supply_TCH_0_1,
         ~/Descriptor_Deck_Pack_T815_TCH_0_1,
@@ -1978,7 +2073,7 @@ export Descriptor_Deck_TCH_1_Tank_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_1_Tank_multi
     DeckName = "PLLMVQMOND"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_TCH_1_1,
         ~/Descriptor_Deck_Pack_Praga_V3S_supply_TCH_0_1,
@@ -2018,7 +2113,7 @@ export Descriptor_Deck_TCH_19_MSD_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_19_MSD_multi
     DeckName = "QBZYHSMIUM"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_MotRifles_RPG7_TCH_BMP_2_TCH_1_1,
         ~/Descriptor_Deck_Pack_MotRifles_RPG7_TCH_BMP_2_TCH_1_1,
@@ -2056,7 +2151,7 @@ export Descriptor_Deck_TCH_303_Tank_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_303_Tank_multi
     DeckName = "EAHAVYVMDY"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_T54B_CMD_TCH_1_1,
         ~/Descriptor_Deck_Pack_T34_85M_TCH_0_1,
@@ -2280,7 +2375,7 @@ export Descriptor_Deck_UK_London_HDR_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_UK_London_HDR_multi
     DeckName = "TJFOATBNKZ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Guards_CMD_UK_Bedford_MJ_4t_trans_UK_1_1,
         ~/Descriptor_Deck_Pack_Guards_CMD_UK_Bedford_MJ_4t_trans_UK_1_1,
@@ -2411,7 +2506,7 @@ export Descriptor_Deck_US_1st_Cavalry_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_1st_Cavalry_multi
     DeckName = "DNKNVDUUFE"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M2_Bradley_Leader_US_1_1,
         ~/Descriptor_Deck_Pack_M35_supply_US_0_1,
@@ -3129,7 +3224,7 @@ export Descriptor_Deck_POL_15_Zmechanizowana_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_POL_15_Zmechanizowana_multi
     DeckName = "DBRYSLKAFC"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_UAZ_469_CMD_POL_1_1,
         ~/Descriptor_Deck_Pack_KrAZ_255B_supply_POL_0_1,
@@ -3173,7 +3268,7 @@ export Descriptor_Deck_RDA_20_MSD_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RDA_20_MSD_multi
     DeckName = "VJEYMXXXCX"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_UAZ_469_CMD_DDR_1_1,
         ~/Descriptor_Deck_Pack_KrAZ_255B_supply_DDR_0_1,
@@ -3218,7 +3313,7 @@ export Descriptor_Deck_US_2nd_Marine_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_2nd_Marine_multi
     DeckName = "TBIGFRMHUM"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_LAV_C_US_2_1,
         ~/Descriptor_Deck_Pack_LAV_L_US_1_1,
@@ -3262,7 +3357,7 @@ export Descriptor_Deck_SOV_336_Naval_Brigade_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_336_Naval_Brigade_multi
     DeckName = "GFGBAARGRY"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BTR_60_CHAIKA_CMD_Naval_SOV_2_1,
         ~/Descriptor_Deck_Pack_BAV_485_Naval_supply_SOV_1_1,
@@ -3307,7 +3402,7 @@ export Descriptor_Deck_RFA_6_PzGrenadier_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_6_PzGrenadier_multi
     DeckName = "SEGMXQFLEH"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M577_RFA_1_1,
         ~/Descriptor_Deck_Pack_MAN_630_L2AE_supply_RFA_0_1,
@@ -3352,7 +3447,7 @@ export Descriptor_Deck_SOV_71_Tank_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_71_Tank_multi
     DeckName = "FPTRMSBCZS"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_UAZ_469_CMD_SOV_1_1,
         ~/Descriptor_Deck_Pack_Ural_4320_SOV_0_1,
@@ -3396,7 +3491,7 @@ export Descriptor_Deck_SOV_94_Gds_Rifle_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_94_Gds_Rifle_multi
     DeckName = "KVFDWIOEXD"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BTR_60_CMD_SOV_1_1,
         ~/Descriptor_Deck_Pack_PTS_2_supply_SOV_0_1,
@@ -3440,7 +3535,7 @@ export Descriptor_Deck_SOV_DON_100_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_DON_100_multi
     DeckName = "FBVGBWGRQN"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BTR_60_CHAIKA_CMD_SOV_1_1,
         ~/Descriptor_Deck_Pack_GAZ_66_CMD_SOV_1_1,
@@ -3484,7 +3579,7 @@ export Descriptor_Deck_DK_Jyske_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_DK_Jyske_multi
     DeckName = "GURYHOMCRY"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M113A1_CMD_DK_1_1,
         ~/Descriptor_Deck_Pack_LandRover_CMD_DK_1_1,
@@ -3526,17 +3621,17 @@ export Descriptor_Deck_DK_Jyske_multi is TDeckDescriptor
 )
 export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "IJOVDIJCWA"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 2),
                     ]
@@ -3544,7 +3639,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 4),
                         (26, 8),
@@ -3554,7 +3649,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "HBLUTIMQXB"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (18, 6),
                         (19, 4),
@@ -3564,7 +3659,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OMMSABUJXJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (8, 4),
                         (29, 4),
@@ -3574,7 +3669,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "CFQRCPHMBZ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (31, 16),
                         (33, 3),
@@ -3585,12 +3680,12 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "cha_5"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (1, 3),
                         (2, 1),
@@ -3600,7 +3695,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 2),
                         (3, 2),
@@ -3609,7 +3704,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 2),
                         (3, 2),
@@ -3618,7 +3713,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "VDDRUBZNIG"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 1),
                         (5, 1),
@@ -3627,7 +3722,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OUNUJJLKND"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 1),
                         (5, 1),
@@ -3638,12 +3733,12 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "cha_6"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 2),
                         (28, 2),
@@ -3652,7 +3747,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 6),
                         (11, 1),
@@ -3662,7 +3757,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 6),
                         (11, 1),
@@ -3672,7 +3767,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 6),
                         (11, 1),
@@ -3684,12 +3779,12 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "cha_1"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_1"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (20, 4),
                         (17, 3),
@@ -3698,7 +3793,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_2"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (22, 2),
                         (24, 2),
@@ -3707,7 +3802,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_3"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (23, 2),
                         (25, 2),
@@ -3719,7 +3814,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_2v1_CAN is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_CAN_1st_Canadian_challenge
     DeckIdentifier = "OP_2v1_CAN"
     DeckName = "PIZYTUGIQX"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M577_CAN_1_999,
         ~/Descriptor_Deck_Pack_Rifles_Mot_CMD_CAN_AVGP_Grizzly_CAN_1_999,
@@ -3763,7 +3858,7 @@ export Descriptor_Deck_RFA_4PzGrD_challenge_OP_5_SOUTHAG_4PzGRD_IA is TDeckDescr
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_4PzGrD_challenge
     DeckIdentifier = "OP_5_SOUTHAG_4PzGRD_IA"
     DeckName = "MWBXWVKMUP"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_ATteam_Milan_2_RFA_Iltis_trans_RFA_1_4,
         ~/Descriptor_Deck_Pack_Panzergrenadier_PzF3_RFA_Marder_1A2_RFA_1_4,
@@ -3781,7 +3876,7 @@ export Descriptor_Deck_RFA_1_Luftlande_challenge_OP_5_SOUTHAG_LLD_IA is TDeckDes
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_1_Luftlande_challenge
     DeckIdentifier = "OP_5_SOUTHAG_LLD_IA"
     DeckName = "QYMNQJVVDI"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Iltis_para_CMD_RFA_0_4,
         ~/Descriptor_Deck_Pack_Luchs_A1_RFA_1_6,
@@ -3800,7 +3895,7 @@ export Descriptor_Deck_CAN_1st_Canadian_challenge_OP_5_Southag_CAN_IA is TDeckDe
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_CAN_1st_Canadian_challenge
     DeckIdentifier = "OP_5_Southag_CAN_IA"
     DeckName = "NLJTYRZEMB"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M577_CAN_1_4,
         ~/Descriptor_Deck_Pack_Rifles_Mech_Escorte_CAN_M35_trans_CAN_1_4,
@@ -3822,7 +3917,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_5_Southag_DBL_IA is TDe
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_FR_6e_Blindee_Legere_challenge
     DeckIdentifier = "OP_5_Southag_DBL_IA"
     DeckName = "RDNBULDSSX"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_VLTT_P4_MILAN_Legion_FR_1_6,
         ~/Descriptor_Deck_Pack_Scout_Legion_FR_VLTT_P4_MG_FR_1_4,
@@ -3842,7 +3937,7 @@ export Descriptor_Deck_FR_11e_para_challenge_OP_5_Southag_Para_IA is TDeckDescri
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_FR_11e_para_challenge
     DeckIdentifier = "OP_5_Southag_Para_IA"
     DeckName = "SAAGGANQTR"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Rifles_Aero_FR_Super_Puma_FR_1_4,
         ~/Descriptor_Deck_Pack_Rifles_Aero_CMD_FR_Super_Puma_FR_1_4,
@@ -3861,17 +3956,17 @@ export Descriptor_Deck_FR_11e_para_challenge_OP_5_Southag_Para_IA is TDeckDescri
 )
 export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "QBIKJAGCKX"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "LNVFSTALGX"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 2),
                         (2, 3),
@@ -3881,7 +3976,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "CXQVBUAQFG"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (27, 2),
                         (28, 8),
@@ -3890,7 +3985,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AIIMCNDONF"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 6),
                         (12, 8),
@@ -3900,7 +3995,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFXAGTUHDY"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 4),
                     ]
@@ -3908,7 +4003,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "DHSGCOOLUO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 6),
                         (15, 4),
@@ -3919,12 +4014,12 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
         TDeckCombatGroupDescriptor
         (
             Name = "SPOIWQUOTP"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 2),
                     ]
@@ -3932,7 +4027,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 3),
                     ]
@@ -3940,7 +4035,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 3),
                     ]
@@ -3948,7 +4043,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 3),
                     ]
@@ -3958,12 +4053,12 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
         TDeckCombatGroupDescriptor
         (
             Name = "ILZFUMMXJQ"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (5, 2),
                     ]
@@ -3971,7 +4066,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 1),
                         (8, 2),
@@ -3980,7 +4075,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (8, 3),
                     ]
@@ -3988,7 +4083,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (8, 3),
                     ]
@@ -3998,12 +4093,12 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
         TDeckCombatGroupDescriptor
         (
             Name = "FINFXNZXOA"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (19, 2),
                         (14, 3),
@@ -4012,7 +4107,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFXAGTUHDY"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (20, 3),
                     ]
@@ -4020,7 +4115,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 3),
                     ]
@@ -4028,7 +4123,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 3),
                     ]
@@ -4036,7 +4131,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 3),
                     ]
@@ -4046,32 +4141,32 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
         TDeckCombatGroupDescriptor
         (
             Name = "cha_1"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (23, 2),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (24, 2),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (25, 2),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (26, 2),
                     ]
@@ -4082,7 +4177,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_5_Southag_Player is TDeckDescript
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_1_Tank_challenge
     DeckIdentifier = "OP_5_Southag_Player"
     DeckName = "HNDTBGHYGH"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Praga_V3S_supply_TCH_0_999,
         ~/Descriptor_Deck_Pack_Praga_V3S_supply_TCH_0_999,
@@ -4121,7 +4216,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_BB_IA is TDeckDescripto
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_79_Gds_Tank_challenge
     DeckIdentifier = "OP_BASE_BB_IA"
     DeckName = "IBNYUGGVGI"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_MTLB_supply_SOV_0_999,
         ~/Descriptor_Deck_Pack_Ural_4320_SOV_0_999,
@@ -4156,17 +4251,17 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_BB_IA is TDeckDescripto
 )
 export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "ZRMILCMBPM"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (3, 1),
                         (12, 3),
@@ -4176,7 +4271,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFXAGTUHDY"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 3),
                         (10, 3),
@@ -4186,7 +4281,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "ZISMTAUYGO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (7, 2),
                         (8, 2),
@@ -4196,7 +4291,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JYZDSITBSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 4),
                     ]
@@ -4204,7 +4299,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SRHWTUYLYQ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 12),
                     ]
@@ -4214,12 +4309,12 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "YRYIJYWVRT"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (13, 1),
                     ]
@@ -4227,7 +4322,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 4),
                     ]
@@ -4235,7 +4330,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 4),
                     ]
@@ -4243,7 +4338,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 4),
                     ]
@@ -4253,12 +4348,12 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "LGWJRRZQVH"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 2),
                     ]
@@ -4266,7 +4361,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 4),
                         (18, 2),
@@ -4275,7 +4370,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 4),
                         (18, 2),
@@ -4286,12 +4381,12 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "cha_1"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "FCSWUWUIEP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (19, 2),
                     ]
@@ -4302,7 +4397,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_BB_Player is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_3rd_Arm_challenge
     DeckIdentifier = "OP_BASE_BB_Player"
     DeckName = "XIGLNUDIWS"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M35_supply_US_1_4,
         ~/Descriptor_Deck_Pack_M35_supply_US_1_4,
@@ -4331,7 +4426,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Ally is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_11ACR_challenge
     DeckIdentifier = "OP_BASE_BLS_Ally"
     DeckName = "QTYATWRDBA"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M35_supply_US_1_100,
         ~/Descriptor_Deck_Pack_M577_US_1_100,
@@ -4364,7 +4459,7 @@ export Descriptor_Deck_SOV_39_Gds_Rifle_challenge_OP_BASE_BLS_IA is TDeckDescrip
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_39_Gds_Rifle_challenge
     DeckIdentifier = "OP_BASE_BLS_IA"
     DeckName = "QPWYLUTPYN"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_MTLB_supply_SOV_2_999,
         ~/Descriptor_Deck_Pack_BMP_1_CMD_SOV_2_999,
@@ -4393,17 +4488,17 @@ export Descriptor_Deck_SOV_39_Gds_Rifle_challenge_OP_BASE_BLS_IA is TDeckDescrip
 )
 export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "BETUFEMGDL"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SLWSVLLPZP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 1),
                         (3, 4),
@@ -4413,7 +4508,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "DLZTKEQFFT"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 1),
                         (17, 2),
@@ -4423,7 +4518,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "UQOKRWWLYC"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 1),
                         (17, 2),
@@ -4433,7 +4528,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (8, 2),
                         (7, 2),
@@ -4443,7 +4538,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "FQMCKESHIX"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (5, 4),
                         (4, 2),
@@ -4454,12 +4549,12 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "HYKDXVFKPJ"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "QPXHKBIWGL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 1),
                         (12, 2),
@@ -4469,7 +4564,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OIQGCEKCDM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 1),
                         (10, 3),
@@ -4478,7 +4573,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "CRZWJJYXZT"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 1),
                         (10, 3),
@@ -4487,7 +4582,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OPDTEQBKBP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (13, 4),
                     ]
@@ -4495,7 +4590,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EHFLKHNINV"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 4),
                     ]
@@ -4505,12 +4600,12 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "cha_1"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "FCSWUWUIEP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (15, 2),
                     ]
@@ -4521,7 +4616,7 @@ export Descriptor_Deck_US_11ACR_challenge_OP_BASE_BLS_Player is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_11ACR_challenge
     DeckIdentifier = "OP_BASE_BLS_Player"
     DeckName = "VXJMVTRDUH"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M35_supply_US_1_100,
         ~/Descriptor_Deck_Pack_Unimog_S_404_RFA_1_100,
@@ -4550,7 +4645,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_GOT_IA1 is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_3rd_Arm_challenge
     DeckIdentifier = "OP_BASE_GOT_IA1"
     DeckName = "GCOZBJCCFF"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M577_US_0_999,
         ~/Descriptor_Deck_Pack_M151_MUTT_CMD_US_0_999,
@@ -4582,7 +4677,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_GOT_IA2 is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_3rd_Arm_challenge
     DeckIdentifier = "OP_BASE_GOT_IA2"
     DeckName = "IDICNZQQRP"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Rifles_US_M113A3_US_1_999,
         ~/Descriptor_Deck_Pack_Rifles_US_M113A3_US_1_999,
@@ -4618,7 +4713,7 @@ export Descriptor_Deck_RFA_12_Panzer_challenge_OP_BASE_GOT_IA3 is TDeckDescripto
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_12_Panzer_challenge
     DeckIdentifier = "OP_BASE_GOT_IA3"
     DeckName = "QPYAJTGPPN"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Luchs_A1_RFA_1_999,
         ~/Descriptor_Deck_Pack_M577_RFA_0_999,
@@ -4636,17 +4731,17 @@ export Descriptor_Deck_RFA_12_Panzer_challenge_OP_BASE_GOT_IA3 is TDeckDescripto
 )
 export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "LSKTJWMLCY"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "QPXHKBIWGL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 1),
                         (5, 2),
@@ -4656,7 +4751,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AAIWEZVTZN"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (25, 3),
                     ]
@@ -4664,7 +4759,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "FGPDEUABPI"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (29, 4),
                         (12, 4),
@@ -4673,7 +4768,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "FPKZLIBICB"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 2),
                         (15, 1),
@@ -4683,7 +4778,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OPDTEQBKBP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (18, 3),
                         (22, 1),
@@ -4694,12 +4789,12 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "IHCDFIICYD"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "QPXHKBIWGL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 1),
                         (5, 1),
@@ -4709,7 +4804,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OIQGCEKCDM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 3),
                         (7, 1),
@@ -4718,7 +4813,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "CRZWJJYXZT"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 3),
                         (7, 1),
@@ -4727,7 +4822,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "XSQBUZHFTL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 3),
                         (7, 1),
@@ -4738,12 +4833,12 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "VWPETUIMJA"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "QPXHKBIWGL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 1),
                         (5, 1),
@@ -4753,7 +4848,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OIQGCEKCDM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 3),
                         (7, 1),
@@ -4762,7 +4857,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "CRZWJJYXZT"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 3),
                         (7, 1),
@@ -4771,7 +4866,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "XSQBUZHFTL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 3),
                         (7, 1),
@@ -4782,12 +4877,12 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "VGGMGCGPJS"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "QPXHKBIWGL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 1),
                     ]
@@ -4795,7 +4890,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OIQGCEKCDM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 1),
                         (8, 4),
@@ -4804,7 +4899,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "CRZWJJYXZT"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 1),
                         (8, 4),
@@ -4815,12 +4910,12 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "cha_4"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "GHBXFHBFGX"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 2),
                     ]
@@ -4828,7 +4923,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "NXGFGNGFXN"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (28, 2),
                     ]
@@ -4836,7 +4931,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "NXFGHXNHN"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 1),
                     ]
@@ -4847,7 +4942,7 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RDA_11MSD_challenge
     DeckIdentifier = "OP_BASE_GOT_Player"
     DeckName = "EVTAGXNEPV"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Ural_4320_DDR_0_3,
         ~/Descriptor_Deck_Pack_Ural_4320_DDR_0_3,
@@ -4886,15 +4981,15 @@ export Descriptor_Deck_RDA_11MSD_challenge_OP_BASE_GOT_Player is TDeckDescriptor
 )
 export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Ally is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 1),
                     ]
@@ -4905,7 +5000,7 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Ally is TDeckDescri
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_UK_Blues_Royals_challenge
     DeckIdentifier = "OP_BASE_HUR_Ally"
     DeckName = "RVMZYXPTQA"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_FV432_CMD_UK_1_3,
     ]
@@ -4915,7 +5010,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_HUR_IA1 is TDeckDes
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_35_AirAslt_Brig_challenge
     DeckIdentifier = "OP_BASE_HUR_IA1"
     DeckName = "JEEBNQCDWC"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_UAZ_469_supply_VDV_SOV_1_999,
         ~/Descriptor_Deck_Pack_Mi_8TZ_SOV_1_999,
@@ -4954,17 +5049,17 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_HUR_IA1 is TDeckDes
 )
 export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "MOQJAJQKCU"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SLWSVLLPZP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (5, 3),
                         (6, 4),
@@ -4974,7 +5069,7 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDesc
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WBESWFYVOK"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 4),
                         (10, 4),
@@ -4984,7 +5079,7 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDesc
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TABDGYHUPF"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 4),
                     ]
@@ -4992,7 +5087,7 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDesc
                 TDeckSmartGroupDescriptor
                 (
                     Name = "ZISMTAUYGO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (18, 6),
                         (12, 4),
@@ -5004,12 +5099,12 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDesc
         TDeckCombatGroupDescriptor
         (
             Name = "RCWSMVEAWA"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SLWSVLLPZP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 1),
                     ]
@@ -5017,7 +5112,7 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDesc
                 TDeckSmartGroupDescriptor
                 (
                     Name = "GITRTZAZLS"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 3),
                     ]
@@ -5025,7 +5120,7 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDesc
                 TDeckSmartGroupDescriptor
                 (
                     Name = "MATKYCBLCT"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 3),
                     ]
@@ -5033,7 +5128,7 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDesc
                 TDeckSmartGroupDescriptor
                 (
                     Name = "NQZWSPPSTW"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 3),
                     ]
@@ -5044,7 +5139,7 @@ export Descriptor_Deck_UK_Blues_Royals_challenge_OP_BASE_HUR_Player is TDeckDesc
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_UK_Blues_Royals_challenge
     DeckIdentifier = "OP_BASE_HUR_Player"
     DeckName = "DGVHKXYWKN"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Challenger_1_Mk1_UK_1_3,
         ~/Descriptor_Deck_Pack_Challenger_1_Mk1_UK_1_3,
@@ -5072,7 +5167,7 @@ export Descriptor_Deck_RFA_TerrKdo_Sud_challenge_OP_BASE_KR_IA1 is TDeckDescript
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_TerrKdo_Sud_challenge
     DeckIdentifier = "OP_BASE_KR_IA1"
     DeckName = "VAFLSUNPTO"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Iltis_RFA_2_999,
         ~/Descriptor_Deck_Pack_M577_RFA_2_999,
@@ -5095,7 +5190,7 @@ export Descriptor_Deck_US_8th_Inf_challenge_OP_BASE_KR_IA2 is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_8th_Inf_challenge
     DeckIdentifier = "OP_BASE_KR_IA2"
     DeckName = "QIKVIPSJXZ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M577_US_2_999,
         ~/Descriptor_Deck_Pack_HMGteam_M60_US_M113A3_US_2_999,
@@ -5120,17 +5215,17 @@ export Descriptor_Deck_US_8th_Inf_challenge_OP_BASE_KR_IA2 is TDeckDescriptor
 )
 export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "AIFMQGIAGU"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 2),
                         (1, 4),
@@ -5139,7 +5234,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 4),
                     ]
@@ -5147,7 +5242,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JYZDSITBSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (3, 4),
                         (4, 6),
@@ -5156,7 +5251,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "HBLUTIMQXB"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 2),
                         (7, 2),
@@ -5165,7 +5260,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SRHWTUYLYQ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (8, 12),
                         (20, 6),
@@ -5176,12 +5271,12 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
         TDeckCombatGroupDescriptor
         (
             Name = "MWICGOJROV"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 1),
                         (10, 2),
@@ -5191,7 +5286,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 2),
                         (12, 4),
@@ -5200,7 +5295,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (1, 3),
                         (7, 1),
@@ -5210,7 +5305,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (1, 3),
                         (7, 1),
@@ -5220,7 +5315,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (1, 3),
                         (7, 1),
@@ -5232,12 +5327,12 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
         TDeckCombatGroupDescriptor
         (
             Name = "GHUYXATXPF"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (13, 1),
                         (18, 2),
@@ -5247,7 +5342,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (19, 3),
                         (22, 1),
@@ -5257,7 +5352,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                         (7, 1),
@@ -5267,7 +5362,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                         (7, 1),
@@ -5277,7 +5372,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                         (7, 1),
@@ -5289,12 +5384,12 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
         TDeckCombatGroupDescriptor
         (
             Name = "cha_2"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AIIMCNDONF"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (15, 2),
                     ]
@@ -5302,7 +5397,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "MMISGNOMQO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 2),
                     ]
@@ -5310,7 +5405,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "HBLUTIMQXB"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 2),
                     ]
@@ -5318,7 +5413,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OMMSABUJXJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (23, 2),
                     ]
@@ -5329,7 +5424,7 @@ export Descriptor_Deck_SOV_35_AirAslt_Brig_challenge_OP_BASE_KR_Player is TDeckD
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_35_AirAslt_Brig_challenge
     DeckIdentifier = "OP_BASE_KR_Player"
     DeckName = "HUSOTKTUJT"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMD_1_CMD_SOV_2_2,
         ~/Descriptor_Deck_Pack_VDV_Mech_SOV_BMD_1_SOV_2_14,
@@ -5362,7 +5457,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_RJ_IA is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_3rd_Arm_challenge
     DeckIdentifier = "OP_BASE_RJ_IA"
     DeckName = "XIGLNUDIWS"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M1A1_Abrams_US_2_999,
         ~/Descriptor_Deck_Pack_M1A1HA_Abrams_US_3_999,
@@ -5404,17 +5499,17 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_RJ_IA is TDeckDescriptor
 )
 export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "AIFMQGIAGU"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 1),
                         (1, 2),
@@ -5423,7 +5518,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 2),
                         (3, 2),
@@ -5432,7 +5527,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "HBLUTIMQXB"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (5, 2),
                         (6, 1),
@@ -5442,7 +5537,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "KPNJIRFMVK"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (7, 4),
                         (8, 2),
@@ -5453,12 +5548,12 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
         TDeckCombatGroupDescriptor
         (
             Name = "YHHKVXFYTB"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 1),
                         (12, 6),
@@ -5468,7 +5563,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 3),
                     ]
@@ -5476,7 +5571,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 3),
                     ]
@@ -5484,7 +5579,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 3),
                     ]
@@ -5492,7 +5587,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JFDLGUGPAH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 3),
                     ]
@@ -5502,12 +5597,12 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
         TDeckCombatGroupDescriptor
         (
             Name = "BIUSBBTLXM"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 1),
                         (12, 6),
@@ -5517,7 +5612,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 3),
                     ]
@@ -5525,7 +5620,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 3),
                     ]
@@ -5533,7 +5628,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 3),
                     ]
@@ -5541,7 +5636,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JFDLGUGPAH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 3),
                     ]
@@ -5551,12 +5646,12 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
         TDeckCombatGroupDescriptor
         (
             Name = "CDWDIWURMP"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 1),
                         (18, 3),
@@ -5565,7 +5660,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (18, 3),
                         (20, 1),
@@ -5575,7 +5670,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (18, 3),
                         (20, 1),
@@ -5587,12 +5682,12 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
         TDeckCombatGroupDescriptor
         (
             Name = "cha_2"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (21, 1),
                         (22, 1),
@@ -5601,7 +5696,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (24, 2),
                     ]
@@ -5609,7 +5704,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (23, 2),
                     ]
@@ -5617,7 +5712,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (25, 2),
                     ]
@@ -5628,7 +5723,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_RJ_Player is TDeckDescr
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_79_Gds_Tank_challenge
     DeckIdentifier = "OP_BASE_RJ_Player"
     DeckName = "SJOVWSADJC"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_SOV_1_2,
         ~/Descriptor_Deck_Pack_BRDM_2_SOV_1_2,
@@ -5663,7 +5758,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_SH_Ally_L is TDeckDescr
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_79_Gds_Tank_challenge
     DeckIdentifier = "OP_BASE_SH_Ally_L"
     DeckName = "EFFSOFCOVX"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_MTLB_CMD_SOV_1_3,
     ]
@@ -5673,7 +5768,7 @@ export Descriptor_Deck_SOV_27_Gds_Rifle_challenge_OP_BASE_SH_Ally_R is TDeckDesc
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_27_Gds_Rifle_challenge
     DeckIdentifier = "OP_BASE_SH_Ally_R"
     DeckName = "AYRQRMNAWN"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_SOV_1_3,
     ]
@@ -5683,7 +5778,7 @@ export Descriptor_Deck_US_3rd_Arm_challenge_OP_BASE_SH_IA1 is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_3rd_Arm_challenge
     DeckIdentifier = "OP_BASE_SH_IA1"
     DeckName = "XIGLNUDIWS"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M1A1_Abrams_CMD_US_2_999,
         ~/Descriptor_Deck_Pack_M1A1_Abrams_US_2_999,
@@ -5718,7 +5813,7 @@ export Descriptor_Deck_US_8th_Inf_challenge_OP_BASE_SH_IA2 is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_8th_Inf_challenge
     DeckIdentifier = "OP_BASE_SH_IA2"
     DeckName = "QIKVIPSJXZ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M1A1_Abrams_US_1_999,
         ~/Descriptor_Deck_Pack_Rifles_half_LAW_US_M2A1_Bradley_IFV_US_0_999,
@@ -5737,7 +5832,7 @@ export Descriptor_Deck_RFA_TerrKdo_Sud_challenge_OP_BASE_SH_IA3 is TDeckDescript
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_TerrKdo_Sud_challenge
     DeckIdentifier = "OP_BASE_SH_IA3"
     DeckName = "PJQELQWBBX"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_MAN_Kat_6x6_RFA_1_999,
         ~/Descriptor_Deck_Pack_MAN_Kat_6x6_RFA_1_999,
@@ -5777,17 +5872,17 @@ export Descriptor_Deck_RFA_TerrKdo_Sud_challenge_OP_BASE_SH_IA3 is TDeckDescript
 )
 export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "IMKHWKBLFM"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 1),
                         (1, 2),
@@ -5797,7 +5892,7 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
                 TDeckSmartGroupDescriptor
                 (
                     Name = "ZISMTAUYGO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (15, 1),
                     ]
@@ -5805,7 +5900,7 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SRHWTUYLYQ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 2),
                     ]
@@ -5815,12 +5910,12 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
         TDeckCombatGroupDescriptor
         (
             Name = "SCRDVVAAUD"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 1),
                     ]
@@ -5828,7 +5923,7 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (8, 1),
                     ]
@@ -5836,7 +5931,7 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (8, 1),
                     ]
@@ -5844,7 +5939,7 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 1),
                     ]
@@ -5854,12 +5949,12 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
         TDeckCombatGroupDescriptor
         (
             Name = "FHKFTFHPLX"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 1),
                     ]
@@ -5867,7 +5962,7 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 1),
                     ]
@@ -5878,7 +5973,7 @@ export Descriptor_Deck_SOV_57_GMRD_challenge_OP_BASE_SH_Player is TDeckDescripto
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_57_GMRD_challenge
     DeckIdentifier = "OP_BASE_SH_Player"
     DeckName = "LRELUYUNRY"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_SOV_1_4,
         ~/Descriptor_Deck_Pack_MotRifles_SOV_BMP_2_SOV_1_4,
@@ -5903,7 +5998,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Ally is TDeckDescript
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_FR_7e_Blindee_challenge
     DeckIdentifier = "OP_BASE_TDS_Ally"
     DeckName = "BAPEFRPLHH"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_VAB_CMD_FR_1_3,
     ]
@@ -5913,7 +6008,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_TDS_IA1 is TDeckDescrip
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_79_Gds_Tank_challenge
     DeckIdentifier = "OP_BASE_TDS_IA1"
     DeckName = "EDQLAONOLE"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_T80UD_SOV_1_999,
         ~/Descriptor_Deck_Pack_T80U_CMD_SOV_1_999,
@@ -5931,7 +6026,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_TDS_IA2 is TDeckDescrip
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_79_Gds_Tank_challenge
     DeckIdentifier = "OP_BASE_TDS_IA2"
     DeckName = "NEPZAQDRRN"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Engineers_SOV_GAZ_66_SOV_1_999,
         ~/Descriptor_Deck_Pack_BRDM_2_CMD_SOV_1_999,
@@ -5968,7 +6063,7 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_TDS_IA3 is TDeckDescrip
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_79_Gds_Tank_challenge
     DeckIdentifier = "OP_BASE_TDS_IA3"
     DeckName = "AMGJNIXTWY"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_SOV_1_999,
         ~/Descriptor_Deck_Pack_MTLB_CMD_SOV_1_999,
@@ -5992,17 +6087,17 @@ export Descriptor_Deck_SOV_79_Gds_Tank_challenge_OP_BASE_TDS_IA3 is TDeckDescrip
 )
 export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "IJOVDIJCWA"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 2),
                         (0, 15),
@@ -6011,7 +6106,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "HBLUTIMQXB"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 2),
                         (3, 2),
@@ -6021,7 +6116,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (7, 3),
                         (8, 3),
@@ -6030,7 +6125,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "KPNJIRFMVK"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 4),
                         (28, 4),
@@ -6041,12 +6136,12 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
         TDeckCombatGroupDescriptor
         (
             Name = "cha_5"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 2),
                         (12, 2),
@@ -6056,7 +6151,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                         (15, 2),
@@ -6065,7 +6160,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                         (15, 2),
@@ -6074,7 +6169,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                         (15, 2),
@@ -6085,12 +6180,12 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
         TDeckCombatGroupDescriptor
         (
             Name = "cha_7"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 1),
                     ]
@@ -6098,7 +6193,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 2),
                         (17, 2),
@@ -6107,7 +6202,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 2),
                         (17, 2),
@@ -6118,12 +6213,12 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
         TDeckCombatGroupDescriptor
         (
             Name = "cha_6"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SUJBJHQBBH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (18, 1),
                     ]
@@ -6131,7 +6226,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (19, 8),
                     ]
@@ -6139,7 +6234,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (21, 4),
                     ]
@@ -6147,7 +6242,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (21, 4),
                     ]
@@ -6155,7 +6250,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "MMISGNOMQO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (20, 2),
                     ]
@@ -6165,12 +6260,12 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
         TDeckCombatGroupDescriptor
         (
             Name = "cha_1"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_1"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (26, 4),
                         (27, 4),
@@ -6179,7 +6274,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_2"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (23, 2),
                     ]
@@ -6187,7 +6282,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_3"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (24, 2),
                     ]
@@ -6195,7 +6290,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_4"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (25, 2),
                     ]
@@ -6206,7 +6301,7 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_FR_7e_Blindee_challenge
     DeckIdentifier = "OP_BASE_TDS_Player"
     DeckName = "UZUPQEBUYZ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_TRM_2000_supply_FR_1_10,
         ~/Descriptor_Deck_Pack_TRM_2000_supply_FR_1_10,
@@ -6242,17 +6337,17 @@ export Descriptor_Deck_FR_7e_Blindee_challenge_OP_BASE_TDS_Player is TDeckDescri
 )
 export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "IJOVDIJCWA"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (1, 4),
                         (0, 12),
@@ -6262,7 +6357,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AIIMCNDONF"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (18, 4),
                         (20, 4),
@@ -6272,7 +6367,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "DHSGCOOLUO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (23, 8),
                         (21, 6),
@@ -6282,7 +6377,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFXAGTUHDY"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (7, 2),
                         (8, 2),
@@ -6293,12 +6388,12 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
         TDeckCombatGroupDescriptor
         (
             Name = "cha_6"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 2),
                         (9, 2),
@@ -6308,7 +6403,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 4),
                         (14, 2),
@@ -6318,7 +6413,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AMCJPXSMJQ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 4),
                         (14, 2),
@@ -6328,7 +6423,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 4),
                         (14, 2),
@@ -6340,12 +6435,12 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
         TDeckCombatGroupDescriptor
         (
             Name = "cha_5"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (26, 2),
                         (3, 4),
@@ -6355,7 +6450,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AEHXPSCGSH"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 4),
                         (25, 2),
@@ -6365,7 +6460,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TXLIVWUPSM"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 4),
                         (25, 2),
@@ -6375,7 +6470,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WAKIQBNMIP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 4),
                         (25, 2),
@@ -6387,12 +6482,12 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
         TDeckCombatGroupDescriptor
         (
             Name = "cha_1"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_1"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (24, 4),
                     ]
@@ -6400,7 +6495,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_2"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (28, 4),
                     ]
@@ -6408,7 +6503,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_3"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 4),
                     ]
@@ -6416,7 +6511,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
                 TDeckSmartGroupDescriptor
                 (
                     Name = "squad_4"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (33, 2),
                         (32, 2),
@@ -6428,7 +6523,7 @@ export Descriptor_Deck_FR_6e_Blindee_Legere_challenge_OP_Bank_PLAYER is TDeckDes
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_FR_6e_Blindee_Legere_challenge
     DeckIdentifier = "OP_Bank_PLAYER"
     DeckName = "RDNBULDSSX"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_TRM_2000_supply_FR_0_999,
         ~/Descriptor_Deck_Pack_VAB_CMD_FR_1_999,
@@ -6471,7 +6566,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_BEL is TDe
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_UK_5th_Airborne_Brigade_challenge
     DeckIdentifier = "OP_NORTH_MAR_BEL"
     DeckName = "JXINIYFNXC"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Paratroopers_CMD_UK_LandRover_UK_2_10,
         ~/Descriptor_Deck_Pack_Paratroopers_UK_Rover_101FC_UK_2_10,
@@ -6494,17 +6589,17 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_BEL is TDe
 )
 export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "ALAMEB"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "QAKJNXRRRG"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 2),
                         (1, 6),
@@ -6513,7 +6608,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JHCHYMTDKY"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 4),
                         (3, 4),
@@ -6523,7 +6618,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "QSZFKKOXBE"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 4),
                         (3, 4),
@@ -6533,7 +6628,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "ALAMLGT"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (5, 2),
                         (6, 2),
@@ -6543,7 +6638,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "ALAMSAS"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (33, 2),
                         (31, 2),
@@ -6554,12 +6649,12 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
         TDeckCombatGroupDescriptor
         (
             Name = "ALAMFJB"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "GUKJSXEWDZ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (22, 1),
                         (19, 2),
@@ -6569,7 +6664,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "UYGPVAOZNQ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (20, 2),
                         (21, 6),
@@ -6578,7 +6673,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "SXIIPLTZDL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 3),
                         (23, 1),
@@ -6588,7 +6683,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "VIASDOIFLW"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 3),
                         (23, 1),
@@ -6598,7 +6693,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "MUKJYFOFLY"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 2),
                         (29, 4),
@@ -6609,12 +6704,12 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
         TDeckCombatGroupDescriptor
         (
             Name = "ALAMUKA1"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (34, 1),
                         (39, 2),
@@ -6624,7 +6719,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JJBFRUUKQE"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (35, 2),
                         (38, 1),
@@ -6634,7 +6729,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "MWAHCSJGPL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (35, 2),
                         (38, 1),
@@ -6646,12 +6741,12 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
         TDeckCombatGroupDescriptor
         (
             Name = "ALAMAAC"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "WGBGQDABLA"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 1),
                         (15, 2),
@@ -6660,7 +6755,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "OBWKKGSZTP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 1),
                         (8, 2),
@@ -6669,7 +6764,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
                 TDeckSmartGroupDescriptor
                 (
                     Name = "ROFZTNSYMX"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (9, 1),
                         (8, 2),
@@ -6681,7 +6776,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_PLAYER is 
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_UK_5th_Airborne_Brigade_challenge
     DeckIdentifier = "OP_NORTH_MAR_PLAYER"
     DeckName = "XJMQBNGHTX"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_FV105_Sultan_para_BEL_1_10,
         ~/Descriptor_Deck_Pack_Unimog_supply_BEL_1_10,
@@ -6730,7 +6825,7 @@ export Descriptor_Deck_POL_30RMD_84MSR_challenge_OP_NORTH_MAR_POL is TDeckDescri
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_POL_30RMD_84MSR_challenge
     DeckIdentifier = "OP_NORTH_MAR_POL"
     DeckName = "IAOMEMEULP"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_HMGteam_PKM_POL_UAZ_469_trans_POL_1_20,
         ~/Descriptor_Deck_Pack_HMGteam_NSV_POL_UAZ_469_trans_POL_1_10,
@@ -6758,7 +6853,7 @@ export Descriptor_Deck_UK_5th_Airborne_Brigade_challenge_OP_NORTH_MAR_UK is TDec
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_UK_5th_Airborne_Brigade_challenge
     DeckIdentifier = "OP_NORTH_MAR_UK"
     DeckName = "YUHNIGINKZ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Paratroopers_CMD_UK_LandRover_UK_2_10,
         ~/Descriptor_Deck_Pack_Paratroopers_UK_Rover_101FC_UK_2_10,
@@ -6785,7 +6880,7 @@ export Descriptor_Deck_RFA_2_PzGrenadier_challenge_OP_NORTH_RTG_ALLY is TDeckDes
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_2_PzGrenadier_challenge
     DeckIdentifier = "OP_NORTH_RTG_ALLY"
     DeckName = "BPTJAYDPUX"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_TPZ_Fuchs_CMD_RFA_1_3,
     ]
@@ -6795,7 +6890,7 @@ export Descriptor_Deck_DDR_20MSD_challenge_OP_NORTH_RTG_IA1 is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_DDR_20MSD_challenge
     DeckIdentifier = "OP_NORTH_RTG_IA1"
     DeckName = "IVEXRHVFTA"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BTR_60_CMD_DDR_1_999,
     ]
@@ -6805,7 +6900,7 @@ export Descriptor_Deck_SOV_138_TkInde_challenge_OP_NORTH_RTG_IA2 is TDeckDescrip
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_138_TkInde_challenge
     DeckIdentifier = "OP_NORTH_RTG_IA2"
     DeckName = "UFWUXIBVOT"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_MotRifles_SOV_BMP_1P_SOV_1_50,
         ~/Descriptor_Deck_Pack_T64B_SOV_1_50,
@@ -6822,16 +6917,16 @@ export Descriptor_Deck_SOV_138_TkInde_challenge_OP_NORTH_RTG_IA2 is TDeckDescrip
 )
 export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "TLCGWRXMIB"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 2),
                         (16, 4),
@@ -6840,7 +6935,7 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (18, 2),
                         (5, 1),
@@ -6848,7 +6943,7 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (4, 4),
                         (28, 3),
@@ -6857,7 +6952,7 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (20, 3),
                         (19, 3),
@@ -6865,7 +6960,7 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (30, 10),
                     ]
@@ -6875,11 +6970,11 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
         TDeckCombatGroupDescriptor
         (
             Name = "MBXHNCRJJX"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 2),
                         (24, 1),
@@ -6887,21 +6982,21 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 3),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 3),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (25, 4),
                     ]
@@ -6911,11 +7006,11 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
         TDeckCombatGroupDescriptor
         (
             Name = "GTKWKUORNP"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (11, 2),
                         (24, 1),
@@ -6923,28 +7018,28 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 3),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (17, 3),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (26, 4),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (27, 4),
                     ]
@@ -6954,11 +7049,11 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
         TDeckCombatGroupDescriptor
         (
             Name = "UEVZJIOPLE"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (12, 1),
                         (34, 4),
@@ -6966,14 +7061,14 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (15, 1),
                     ]
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (8, 2),
                         (6, 2),
@@ -6981,7 +7076,7 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
                 ),
                 TDeckSmartGroupDescriptor
                 (
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 1),
                         (13, 2),
@@ -6993,7 +7088,7 @@ export Descriptor_Deck_NL_4e_Divisie_challenge_OP_NORTH_RTG_PLAYER is TDeckDescr
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_NL_4e_Divisie_challenge
     DeckIdentifier = "OP_NORTH_RTG_PLAYER"
     DeckName = "CKYVSBETXA"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_AIFV_B_CMD_NL_1_2,
         ~/Descriptor_Deck_Pack_AIFV_B_CMD_NL_1_2,
@@ -7037,7 +7132,7 @@ export Descriptor_Deck_BEL_1BEC_challenge_OP_NORTH_SURV_BEL is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_BEL_1BEC_challenge
     DeckIdentifier = "OP_NORTH_SURV_BEL"
     DeckName = "PJMMKCXWFW"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_ParaCmdo_CMD_BEL_2_8,
     ]
@@ -7047,24 +7142,24 @@ export Descriptor_Deck_DDR_23_MSB_challenge_OP_NORTH_SURV_DDR is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_DDR_23_MSB_challenge
     DeckIdentifier = "OP_NORTH_SURV_DDR"
     DeckName = "XIGMFIRPLP"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_2K11_KRUG_DDR_2_8,
     ]
 )
 export Descriptor_Deck_UK_4th_Armoured_challenge_OP_NORTH_SURV_PLAYER is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "ABCDEFGHIJ"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "AFSDTRHFDJ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (1, 1),
                         (2, 2),
@@ -7073,7 +7168,7 @@ export Descriptor_Deck_UK_4th_Armoured_challenge_OP_NORTH_SURV_PLAYER is TDeckDe
                 TDeckSmartGroupDescriptor
                 (
                     Name = "EBAXRQFWNO"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 1),
                         (4, 1),
@@ -7083,7 +7178,7 @@ export Descriptor_Deck_UK_4th_Armoured_challenge_OP_NORTH_SURV_PLAYER is TDeckDe
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JOBFTPNMXP"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (3, 3),
                     ]
@@ -7091,7 +7186,7 @@ export Descriptor_Deck_UK_4th_Armoured_challenge_OP_NORTH_SURV_PLAYER is TDeckDe
                 TDeckSmartGroupDescriptor
                 (
                     Name = "HBLUTIMQXB"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (7, 1),
                     ]
@@ -7099,7 +7194,7 @@ export Descriptor_Deck_UK_4th_Armoured_challenge_OP_NORTH_SURV_PLAYER is TDeckDe
                 TDeckSmartGroupDescriptor
                 (
                     Name = "PJPBNSPBOL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 1),
                     ]
@@ -7110,7 +7205,7 @@ export Descriptor_Deck_UK_4th_Armoured_challenge_OP_NORTH_SURV_PLAYER is TDeckDe
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_UK_4th_Armoured_challenge
     DeckIdentifier = "OP_NORTH_SURV_PLAYER"
     DeckName = "KGCHFNWUUS"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Alvis_Stalwart_UK_2_999,
         ~/Descriptor_Deck_Pack_Rifles_CMD_UK_FV432_UK_2_999,
@@ -7127,7 +7222,7 @@ export Descriptor_Deck_SOV_9_Gds_Tank_challenge_OP_NORTH_SURV_SOV is TDeckDescri
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_SOV_9_Gds_Tank_challenge
     DeckIdentifier = "OP_NORTH_SURV_SOV"
     DeckName = "OTFHKSWPLV"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_2K12_KUB_SOV_2_8,
     ]
@@ -7137,7 +7232,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_ALLY is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_POL_11TkD_challenge
     DeckIdentifier = "OP_NORTH_WH_ALLY"
     DeckName = "MSTBCUCXJI"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_POL_0_3,
     ]
@@ -7147,7 +7242,7 @@ export Descriptor_Deck_UK_2nd_Infantry_challenge_OP_NORTH_WH_IA is TDeckDescript
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_UK_2nd_Infantry_challenge
     DeckIdentifier = "OP_NORTH_WH_IA"
     DeckName = "CXNHGTNRHO"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_AEC_Militant_UK_0_10,
         ~/Descriptor_Deck_Pack_Bedford_MJ_4t_trans_UK_0_5,
@@ -7172,17 +7267,17 @@ export Descriptor_Deck_UK_2nd_Infantry_challenge_OP_NORTH_WH_IA is TDeckDescript
 )
 export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "ZZKKZZVRVE"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JOIVEMBJJI"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (10, 2),
                         (12, 1),
@@ -7192,7 +7287,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "MSMPVWPGGN"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (2, 2),
                         (3, 1),
@@ -7201,7 +7296,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "FNMAENNLZY"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 2),
                         (8, 6),
@@ -7210,7 +7305,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "YVKFIWSNRI"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (6, 3),
                         (4, 1),
@@ -7220,7 +7315,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "XIPHZFYZRG"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (16, 1),
                         (17, 1),
@@ -7232,12 +7327,12 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
         TDeckCombatGroupDescriptor
         (
             Name = "ZSZFIHDHFS"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JCNMAGMNGX"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (13, 1),
                         (3, 2),
@@ -7247,7 +7342,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "JRTLVRNIXR"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                     ]
@@ -7255,7 +7350,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "ZMBSTJIBRQ"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                     ]
@@ -7263,7 +7358,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
                 TDeckSmartGroupDescriptor
                 (
                     Name = "XESLIAGOBD"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (14, 3),
                     ]
@@ -7274,7 +7369,7 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_POL_11TkD_challenge
     DeckIdentifier = "OP_NORTH_WH_PLAYER"
     DeckName = "MSTBCUCXJI"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_POL_2_3,
         ~/Descriptor_Deck_Pack_HMGteam_PKM_POL_UAZ_469_trans_POL_1_9,
@@ -7300,17 +7395,17 @@ export Descriptor_Deck_POL_11TkD_challenge_OP_NORTH_WH_PLAYER is TDeckDescriptor
 )
 export Descriptor_Deck_RFA_1_Luftlande_challenge_OP_SOUTH_SIGURD_PLAYER is TDeckDescriptor
 (
-    DeckCombatGroupList =
+    DeckCombatGroupList = 
     [
         TDeckCombatGroupDescriptor
         (
             Name = "GTUJKPGTIC"
-            SmartGroupList =
+            SmartGroupList = 
             [
                 TDeckSmartGroupDescriptor
                 (
                     Name = "HCZNJMRALX"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (0, 2),
                         (1, 1),
@@ -7320,7 +7415,7 @@ export Descriptor_Deck_RFA_1_Luftlande_challenge_OP_SOUTH_SIGURD_PLAYER is TDeck
                 TDeckSmartGroupDescriptor
                 (
                     Name = "TMMYXIUQVF"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (3, 4),
                         (2, 4),
@@ -7329,7 +7424,7 @@ export Descriptor_Deck_RFA_1_Luftlande_challenge_OP_SOUTH_SIGURD_PLAYER is TDeck
                 TDeckSmartGroupDescriptor
                 (
                     Name = "HCLBGNNHOL"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (5, 6),
                         (6, 9),
@@ -7338,7 +7433,7 @@ export Descriptor_Deck_RFA_1_Luftlande_challenge_OP_SOUTH_SIGURD_PLAYER is TDeck
                 TDeckSmartGroupDescriptor
                 (
                     Name = "UQOOFMYADI"
-                    PackIndexUnitNumberList =
+                    PackIndexUnitNumberList = 
                     [
                         (7, 4),
                         (8, 4),
@@ -7350,7 +7445,7 @@ export Descriptor_Deck_RFA_1_Luftlande_challenge_OP_SOUTH_SIGURD_PLAYER is TDeck
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_1_Luftlande_challenge
     DeckIdentifier = "OP_SOUTH_SIGURD_PLAYER"
     DeckName = "CYWUOHDAHJ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Fallschirm_B1_RFA_3_2,
         ~/Descriptor_Deck_Pack_Sniper_Fern_RFA_3_1,
@@ -7368,7 +7463,7 @@ export Descriptor_Deck_TCH_19_MSD_challenge_OP_Souhtag_Sigurd_Pact is TDeckDescr
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_19_MSD_challenge
     DeckIdentifier = "OP_Souhtag_Sigurd_Pact"
     DeckName = "BGSZOTEXKH"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Praga_V3S_supply_TCH_0_10,
         ~/Descriptor_Deck_Pack_ATteam_Fagot_TCH_OT_64_SKOT_2_TCH_0_10,
@@ -7385,7 +7480,7 @@ export Descriptor_Deck_TCH_1_Tank_challenge_OP_Southag_2v1_IA1 is TDeckDescripto
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_1_Tank_challenge
     DeckIdentifier = "OP_Southag_2v1_IA1"
     DeckName = "HNDTBGHYGH"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_T72M_CMD_TCH_1_100,
         ~/Descriptor_Deck_Pack_T72M_TCH_1_100,
@@ -7408,7 +7503,7 @@ export Descriptor_Deck_TCH_19_MSD_challenge_OP_Southag_2v1_IA2 is TDeckDescripto
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_19_MSD_challenge
     DeckIdentifier = "OP_Southag_2v1_IA2"
     DeckName = "GVKTGGDEWI"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_TCH_1_999,
         ~/Descriptor_Deck_Pack_Praga_V3S_supply_TCH_1_999,
@@ -7438,7 +7533,7 @@ export Descriptor_Deck_TCH_19_MSD_challenge_OP_Southag_DR_IA is TDeckDescriptor
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_TCH_19_MSD_challenge
     DeckIdentifier = "OP_Southag_DR_IA"
     DeckName = "GVKTGGDEWI"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_BMP_1_CMD_TCH_1_999,
         ~/Descriptor_Deck_Pack_Praga_V3S_supply_TCH_1_999,
@@ -7468,7 +7563,7 @@ export Descriptor_Deck_RFA_1_Luftlande_challenge_OP_Southag_Sigurd_Allies is TDe
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_1_Luftlande_challenge
     DeckIdentifier = "OP_Southag_Sigurd_Allies"
     DeckName = "BQTTVTRPKI"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Panzergrenadier_APC_RFA_M113A1G_RFA_1_25,
         ~/Descriptor_Deck_Pack_Unimog_S_404_RFA_1_20,
@@ -7486,7 +7581,7 @@ export Descriptor_Deck_RFA_VTK_42_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_RFA_VTK_42_multi
     DeckName = "MIOMWDFDPQ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Unimog_S_404_RFA_0_1,
         ~/Descriptor_Deck_Pack_Unimog_S_404_RFA_0_1,
@@ -7529,7 +7624,7 @@ export Descriptor_Deck_FR_ZdD_Paris_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_FR_ZdD_Paris_multi
     DeckName = "ZIFIXOWEXI"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Berliet_GBC_8KT_supply_FR_0_1,
         ~/Descriptor_Deck_Pack_Berliet_GBC_8KT_supply_FR_0_1,
@@ -7574,7 +7669,7 @@ export Descriptor_Deck_DK_Ostre_Landkommando_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_DK_Ostre_Landkommando_multi
     DeckName = "BUMNBOTIBN"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_Militia_DK_Bedford_MJ_4t_trans_DK_0_1,
         ~/Descriptor_Deck_Pack_Reserve_DK_Bedford_MJ_4t_trans_DK_1_1,
@@ -7622,7 +7717,7 @@ export Descriptor_Deck_BRZ_3a_Divisao_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_BRZ_3a_Divisao_multi
     DeckName = "ICGTENOOLZ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M38A1_CMD_BRZ_1_1,
         ~/Descriptor_Deck_Pack_EE15_supply_BRZ_0_1,
@@ -7668,7 +7763,7 @@ export Descriptor_Deck_US_4th_Marine_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_4th_Marine_multi
     DeckName = "LRJJLVBTRD"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_LAV_L_USMCR_US_0_1,
         ~/Descriptor_Deck_Pack_LCAC_US_1_1,
@@ -7711,7 +7806,7 @@ export Descriptor_Deck_US_7th_Light_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_US_7th_Light_multi
     DeckName = "HYCZRCDXFT"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M462_CMD_COL_1_1,
         ~/Descriptor_Deck_Pack_UH1B_supply_COL_0_1,
@@ -7755,7 +7850,7 @@ export Descriptor_Deck_CUB_1a_Division_Tankes_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_CUB_1a_Division_Tankes_multi
     DeckName = "COOKFBGUZS"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_GAZ_53_supply_CUB_0_1,
         ~/Descriptor_Deck_Pack_ZiL_157_supply_CUB_0_1,
@@ -7799,7 +7894,7 @@ export Descriptor_Deck_VEN_1a_Division_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_VEN_1a_Division_multi
     DeckName = "BWEVPVBAGQ"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_M325_CMD_VEN_1_1,
         ~/Descriptor_Deck_Pack_Dragoon_300_CMD_VEN_1_1,
@@ -7845,7 +7940,7 @@ export Descriptor_Deck_VEN_4a_Division_multi is TDeckDescriptor
 (
     DeckDivision = $/GFX/Division/Descriptor_Deck_Division_VEN_4a_Division_multi
     DeckName = "PRQQYZKFGW"
-    DeckPackList =
+    DeckPackList = 
     [
         ~/Descriptor_Deck_Pack_AMX_13_mod56_supply_VEN_0_1,
         ~/Descriptor_Deck_Pack_Steyr_MAN_20_280_supply_VEN_0_1,

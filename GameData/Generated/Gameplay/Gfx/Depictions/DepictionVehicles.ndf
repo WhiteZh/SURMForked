@@ -7587,8 +7587,8 @@ unnamed TacticVehicleDepictionRegistration
     ]
 
     Actions = MAP[
-                ( "weapon_effet_tag1", Weapon_Howz_Canon_BS3_towed_100mm_Drect_HE ),
-                ( "weapon_effet_tag2", Weapon_Howz_Canon_BS3_towed_100mm_Direct_AP ),
+                ( "weapon_effet_tag1", Weapon_Howz_Canon_BS3_towed_100mm_Direct_AP ),
+                ( "weapon_effet_tag2", Weapon_Howz_Canon_BS3_towed_100mm_Drect_HE ),
             ]
             + DepictionAction_CriticalFX_Towed
 
@@ -9057,6 +9057,251 @@ unnamed TacticVehicleDepictionRegistration
 
     SubDepictions = [
     ] + HumanSubDepictions_ATteam_Konkurs_TTsko_SOV
+)
+// Dépiction de l'unité ATteam_Malyutka_CUB
+DepictionOperator_ATteam_Malyutka_CUB_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Connoisseur = MissileCarriage_ATteam_Malyutka_CUB
+    WeaponIndex = 1
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ATteam_Malyutka_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ATteam_Malyutka_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_ATteam_Malyutka_CUB_Weapon1,
+        DepictionOperator_Carriable_ATGM_Immediat,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_ATGM_9M14_MalyutkaM1 ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ATteam_Malyutka_CUB
+)
+// Dépiction de l'unité ATteam_Malyutka_DDR
+DepictionOperator_ATteam_Malyutka_DDR_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Connoisseur = MissileCarriage_ATteam_Malyutka_DDR
+    WeaponIndex = 1
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ATteam_Malyutka_DDR'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ATteam_Malyutka_DDR
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_ATteam_Malyutka_DDR_Weapon1,
+        DepictionOperator_Carriable_ATGM_Immediat,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_ATGM_9M14_MalyutkaM1 ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ATteam_Malyutka_DDR
+)
+// Dépiction de l'unité ATteam_Malyutka_POL
+DepictionOperator_ATteam_Malyutka_POL_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Connoisseur = MissileCarriage_ATteam_Malyutka_POL
+    WeaponIndex = 1
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ATteam_Malyutka_POL'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ATteam_Malyutka_POL
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_ATteam_Malyutka_POL_Weapon1,
+        DepictionOperator_Carriable_ATGM_Immediat,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_ATGM_9M14_MalyutkaM1 ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ATteam_Malyutka_POL
+)
+// Dépiction de l'unité ATteam_Malyutka_Para_POL
+DepictionOperator_ATteam_Malyutka_Para_POL_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Connoisseur = MissileCarriage_ATteam_Malyutka_Para_POL
+    WeaponIndex = 1
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ATteam_Malyutka_Para_POL'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ATteam_Malyutka_Para_POL
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_ATteam_Malyutka_Para_POL_Weapon1,
+        DepictionOperator_Carriable_ATGM_Immediat,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_ATGM_9M14_MalyutkaM1 ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ATteam_Malyutka_Para_POL
+)
+// Dépiction de l'unité ATteam_Malyutka_Reserve_SOV
+DepictionOperator_ATteam_Malyutka_Reserve_SOV_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Connoisseur = MissileCarriage_ATteam_Malyutka_Reserve_SOV
+    WeaponIndex = 1
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ATteam_Malyutka_Reserve_SOV'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ATteam_Malyutka_Reserve_SOV
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_ATteam_Malyutka_Reserve_SOV_Weapon1,
+        DepictionOperator_Carriable_ATGM_Immediat,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_ATGM_9M14_MalyutkaM1 ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ATteam_Malyutka_Reserve_SOV
+)
+// Dépiction de l'unité ATteam_Malyutka_SOV
+DepictionOperator_ATteam_Malyutka_SOV_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Connoisseur = MissileCarriage_ATteam_Malyutka_SOV
+    WeaponIndex = 1
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ATteam_Malyutka_SOV'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ATteam_Malyutka_SOV
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_ATteam_Malyutka_SOV_Weapon1,
+        DepictionOperator_Carriable_ATGM_Immediat,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_ATGM_9M14_MalyutkaM1 ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ATteam_Malyutka_SOV
+)
+// Dépiction de l'unité ATteam_Malyutka_TCH
+DepictionOperator_ATteam_Malyutka_TCH_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Connoisseur = MissileCarriage_ATteam_Malyutka_TCH
+    WeaponIndex = 1
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ATteam_Malyutka_TCH'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ATteam_Malyutka_TCH
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_ATteam_Malyutka_TCH_Weapon1,
+        DepictionOperator_Carriable_ATGM_Immediat,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_ATGM_9M14_MalyutkaM1 ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ATteam_Malyutka_TCH
 )
 // Dépiction de l'unité ATteam_Milan_1_BEL
 DepictionOperator_ATteam_Milan_1_BEL_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
@@ -10770,6 +11015,50 @@ unnamed TacticVehicleDepictionRegistration
 
     SubDepictions = [
     ] + HumanSubDepictions_ATteam_RCL_vz59_82mm_TCH
+)
+// Dépiction de l'unité ATteam_RPG29_MININT_CUB
+DepictionOperator_ATteam_RPG29_MININT_CUB_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+DepictionOperator_ATteam_RPG29_MININT_CUB_Weapon2 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag2"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_2']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ATteam_RPG29_MININT_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ATteam_RPG29_MININT_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_SPAIN,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_HydraulicRecoil,
+        DepictionOperator_ATteam_RPG29_MININT_CUB_Weapon1,
+        DepictionOperator_ATteam_RPG29_MININT_CUB_Weapon2,
+        DepictionOperator_Carriable_ATGM,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_RocketInf_RPG29_RCL_105mm_TOWED ),
+                ( "weapon_effet_tag2", Weapon_RocketInf_RPG29_RCL_105mm_HE_TOWED ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ATteam_RPG29_MININT_CUB
 )
 // Dépiction de l'unité ATteam_TOW2A_US
 DepictionOperator_ATteam_TOW2A_US_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
@@ -13119,6 +13408,54 @@ unnamed TacticVehicleDepictionRegistration
 
     SubDepictions = [
     ] + HumanSubDepictions_BM14M_SOV
+)
+// Dépiction de l'unité BM14_17M_CUB
+DepictionOperator_BM14_17M_CUB_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01", "fx_tourelle1_tir_02", "fx_tourelle1_tir_03", "fx_tourelle1_tir_04", "fx_tourelle1_tir_05", "fx_tourelle1_tir_06", "fx_tourelle1_tir_07", "fx_tourelle1_tir_08", "fx_tourelle1_tir_09", "fx_tourelle1_tir_10", "fx_tourelle1_tir_11", "fx_tourelle1_tir_12"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+DepictionOperator_BM14_17M_CUB_Weapon2 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag2"
+    Anchors = ["fx_tourelle1_tir_01", "fx_tourelle1_tir_02", "fx_tourelle1_tir_03", "fx_tourelle1_tir_04", "fx_tourelle1_tir_05", "fx_tourelle1_tir_06", "fx_tourelle1_tir_07", "fx_tourelle1_tir_08", "fx_tourelle1_tir_09", "fx_tourelle1_tir_10", "fx_tourelle1_tir_11", "fx_tourelle1_tir_12"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_2']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'BM14_17M_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_BM14_17M_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_ZIL_157,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_Vehicle,
+        DepictionOperator_Propulsion_Wheels_Generic,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        $/GFX/Sound/DepictionOperator_TurretSound_ST_LARS,
+        DepictionOperator_BM14_17M_CUB_Weapon1,
+        DepictionOperator_BM14_17M_CUB_Weapon2,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_RocketArt_M14OF_140mm_x17 ),
+                ( "weapon_effet_tag2", Weapon_RocketArt_M14OF_140mm_x17_SMOKE ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+    ] + HumanSubDepictions_BM14_17M_CUB
 )
 // Dépiction de l'unité BM21V_GradV_SOV
 DepictionOperator_BM21V_GradV_SOV_Weapon1 is DepictionOperator_WeaponInstantFire
@@ -20129,6 +20466,33 @@ unnamed TacticVehicleDepictionRegistration
 
     SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_BTR_40_SOV) ]
 )
+// Dépiction de l'unité BTR_50_CMD_CUB
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'BTR_50_CMD_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_BTR_50_CMD_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_PT76,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_Vehicle,
+        DepictionOperator_Propulsion_ContinuousTrack,
+        DepictionOperator_Heat,
+        DepictionOperator_MovementFX_Amphibious,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Tracked
+            + DepictionAction_CriticalFX_Tank
+            + DepictionAction_FX_Amphibious_NoPropulsion
+)
 // Dépiction de l'unité BTR_50_CMD_DDR
 unnamed TacticVehicleDepictionRegistration
 (
@@ -20556,6 +20920,9 @@ unnamed TacticVehicleDepictionRegistration
             + DepictionAction_MovementFX_Wheeled
             + DepictionAction_CriticalFX_Tank
             + DepictionAction_FX_Amphibious_NoPropulsion
+
+    SubDepictions = [
+    ] + HumanSubDepictions_BTR_60_30_2_CUB
 )
 // Dépiction de l'unité BTR_60_CHAIKA_CMD_CUB
 unnamed TacticVehicleDepictionRegistration
@@ -28736,6 +29103,85 @@ unnamed TacticVehicleDepictionRegistration
 
     SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_DaimlerBenz_Typ1017_trans_RFA), TowedUnitSubDepictionGenerator(Mesh = $/GFX/DepictionResources/Modele_DaimlerBenz_Typ1017_trans_RFA) ]
 )
+// Dépiction de l'unité Dnepr_MV650M_SideCar_AGS_CUB
+DepictionOperator_Dnepr_MV650M_SideCar_AGS_CUB_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'Dnepr_MV650M_SideCar_AGS_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_Dnepr_MV650M_SideCar_AGS_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Dnepr_Moto,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank_AutoCanon,
+        DepictionOperator_Propulsion_Wheels_Generic,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_HydraulicRecoil_AutoCannon,
+        DepictionOperator_Dnepr_MV650M_SideCar_AGS_CUB_Weapon1,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_Lance_grenade_AGS17 ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+    ] + HumanSubDepictions_Dnepr_MV650M_SideCar_AGS_CUB
+)
+// Dépiction de l'unité Dnepr_MV650M_SideCar_CMD_CUB
+DepictionOperator_Dnepr_MV650M_SideCar_CMD_CUB_Weapon1 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+    NbFX = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'Dnepr_MV650M_SideCar_CMD_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_Dnepr_MV650M_SideCar_CMD_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Dnepr_Moto,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank_NoCanonRecoil,
+        DepictionOperator_Propulsion_Wheels_Generic,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_TurretRockingRecoil_LightMachineGun,
+        DepictionOperator_Dnepr_MV650M_SideCar_CMD_CUB_Weapon1,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_MMG_team_7_62mm_PKM ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+    ] + HumanSubDepictions_Dnepr_MV650M_SideCar_CMD_CUB
+)
 // Dépiction de l'unité Dnepr_MV650M_SideCar_CUB
 unnamed TacticVehicleDepictionRegistration
 (
@@ -34690,7 +35136,7 @@ unnamed TacticVehicleDepictionRegistration
     ]
 
     Actions = MAP[
-                ( "weapon_effet_tag1", Weapon_HMG_team_12_7_mm_DSh ),
+                ( "weapon_effet_tag1", Weapon_HMG_team_12_7_mm_DSh_AA ),
             ]
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Wheeled
@@ -34955,7 +35401,7 @@ unnamed TacticVehicleDepictionRegistration
         DepictionOperator_CriticalEffects,
         DepictionOperator_Chassis_Vehicle,
         DepictionOperator_Propulsion_Wheels_Generic,
-        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_MovementFX_Amphibious,
         DepictionOperator_EjectableProps_Vehicle,
     ]
 
@@ -34964,6 +35410,7 @@ unnamed TacticVehicleDepictionRegistration
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Wheeled
             + DepictionAction_CriticalFX_Tank
+            + DepictionAction_FX_Amphibious_NoPropulsion
 
     SubDepictions = [
     ] + HumanSubDepictions_Gama_Goat_supply_US
@@ -34983,7 +35430,7 @@ unnamed TacticVehicleDepictionRegistration
         DepictionOperator_CriticalEffects,
         DepictionOperator_Chassis_Vehicle,
         DepictionOperator_Propulsion_Wheels_Generic,
-        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_MovementFX_Amphibious,
         DepictionOperator_EjectableProps_Vehicle,
     ]
 
@@ -34992,6 +35439,7 @@ unnamed TacticVehicleDepictionRegistration
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Wheeled
             + DepictionAction_CriticalFX_Tank
+            + DepictionAction_FX_Amphibious_NoPropulsion
 
     SubDepictions = [
     ] + HumanSubDepictions_Gama_Goat_supply_USMCR_US
@@ -35011,7 +35459,7 @@ unnamed TacticVehicleDepictionRegistration
         DepictionOperator_CriticalEffects,
         DepictionOperator_Chassis_Vehicle,
         DepictionOperator_Propulsion_Wheels_Generic,
-        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_MovementFX_Amphibious,
         DepictionOperator_EjectableProps_Vehicle,
     ]
 
@@ -35020,6 +35468,7 @@ unnamed TacticVehicleDepictionRegistration
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Wheeled
             + DepictionAction_CriticalFX_Tank
+            + DepictionAction_FX_Amphibious_NoPropulsion
 
     SubDepictions = [
     ] + HumanSubDepictions_Gama_Goat_trans_US
@@ -35041,7 +35490,7 @@ unnamed TacticVehicleDepictionRegistration
         DepictionOperator_CriticalEffects,
         DepictionOperator_Chassis_Vehicle,
         DepictionOperator_Propulsion_Wheels_Generic,
-        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_MovementFX_Amphibious,
         DepictionOperator_EjectableProps_Vehicle,
     ]
 
@@ -35050,6 +35499,7 @@ unnamed TacticVehicleDepictionRegistration
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Wheeled
             + DepictionAction_CriticalFX_Tank
+            + DepictionAction_FX_Amphibious_NoPropulsion
 
     SubDepictions = [
     ] + HumanSubDepictions_Gama_Goat_trans_USMCR_US
@@ -38625,6 +39075,42 @@ unnamed TacticVehicleDepictionRegistration
     SubDepictions = [
     ] + HumanSubDepictions_HMGteam_UKvz59_TCH
 )
+// Dépiction de l'unité HMGteam_ZGU1_CUB
+DepictionOperator_HMGteam_ZGU1_CUB_Weapon1 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+    NbFX = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'HMGteam_ZGU1_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_HMGteam_ZGU1_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_SOVIET,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_HydraulicRecoil_AutoCannon,
+        DepictionOperator_HMGteam_ZGU1_CUB_Weapon1,
+        DepictionOperator_Carriable_ATGM,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_HMG_team_14_5_mm_ZGU1 ),
+            ]
+            + DepictionAction_CriticalFX_ATGM
+
+    SubDepictions = [
+    ] + HumanSubDepictions_HMGteam_ZGU1_CUB
+)
 // Dépiction de l'unité HS30_Panzermorser_120mm_RFA
 DepictionOperator_HS30_Panzermorser_120mm_RFA_Weapon1 is DepictionOperator_WeaponInstantFire
 (
@@ -41166,6 +41652,59 @@ unnamed TacticVehicleDepictionRegistration
     SubDepictions = [
     ] + HumanSubDepictions_Howz_M198_155mm_USMC_US
 )
+// Dépiction de l'unité Howz_M30_122mm_CUB
+DepictionOperator_Howz_M30_122mm_CUB_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+DepictionOperator_Howz_M30_122mm_CUB_Weapon2 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag2"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_2']
+    NbProj = 1
+)
+DepictionOperator_Howz_M30_122mm_CUB_Weapon3 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag3"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_3']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'Howz_M30_122mm_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_Howz_M30_122mm_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_HydraulicRecoil,
+        DepictionOperator_Howz_M30_122mm_CUB_Weapon1,
+        DepictionOperator_Howz_M30_122mm_CUB_Weapon2,
+        DepictionOperator_Howz_M30_122mm_CUB_Weapon3,
+        DepictionOperator_Propulsion_Wheels_Canon,
+        DepictionOperator_Carriable_Canon_Arms30,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_Howz_Canon_M30_Howitzer_122mm ),
+                ( "weapon_effet_tag2", Weapon_Howz_Canon_M30_Howitzer_122mm_SMOKE ),
+                ( "weapon_effet_tag3", Weapon_Howz_Canon_M30_Howitzer_122mm_Direct ),
+            ]
+            + DepictionAction_CriticalFX_Towed
+
+    SubDepictions = [
+    ] + HumanSubDepictions_Howz_M30_122mm_CUB
+)
 // Dépiction de l'unité Howz_M30_122mm_DDR
 DepictionOperator_Howz_M30_122mm_DDR_Weapon1 is DepictionOperator_WeaponInstantFire
 (
@@ -41432,6 +41971,112 @@ unnamed TacticVehicleDepictionRegistration
 
     SubDepictions = [
     ] + HumanSubDepictions_Howz_M30_122mm_TCH
+)
+// Dépiction de l'unité Howz_M31_122mm_CUB
+DepictionOperator_Howz_M31_122mm_CUB_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+DepictionOperator_Howz_M31_122mm_CUB_Weapon2 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag2"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_2']
+    NbProj = 1
+)
+DepictionOperator_Howz_M31_122mm_CUB_Weapon3 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag3"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_3']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'Howz_M31_122mm_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_Howz_M31_122mm_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_HydraulicRecoil,
+        DepictionOperator_Howz_M31_122mm_CUB_Weapon1,
+        DepictionOperator_Howz_M31_122mm_CUB_Weapon2,
+        DepictionOperator_Howz_M31_122mm_CUB_Weapon3,
+        DepictionOperator_Propulsion_Wheels_Canon,
+        DepictionOperator_Carriable_Canon_Arms30,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_Howz_Canon_A19_Howitzer_122mm ),
+                ( "weapon_effet_tag2", Weapon_Howz_Canon_A19_Howitzer_122mm_SMOKE ),
+                ( "weapon_effet_tag3", Weapon_Howz_Canon_A19_Howitzer_122mm_Direct ),
+            ]
+            + DepictionAction_CriticalFX_Towed
+
+    SubDepictions = [
+    ] + HumanSubDepictions_Howz_M31_122mm_CUB
+)
+// Dépiction de l'unité Howz_M43_152mm_CUB
+DepictionOperator_Howz_M43_152mm_CUB_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+DepictionOperator_Howz_M43_152mm_CUB_Weapon2 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag2"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_2']
+    NbProj = 1
+)
+DepictionOperator_Howz_M43_152mm_CUB_Weapon3 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag3"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_3']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'Howz_M43_152mm_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_Howz_M43_152mm_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_HydraulicRecoil,
+        DepictionOperator_Howz_M43_152mm_CUB_Weapon1,
+        DepictionOperator_Howz_M43_152mm_CUB_Weapon2,
+        DepictionOperator_Howz_M43_152mm_CUB_Weapon3,
+        DepictionOperator_Propulsion_Wheels_Canon,
+        DepictionOperator_Carriable_Canon_Arms30,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_Howz_Canon_D1_towed_152mm ),
+                ( "weapon_effet_tag2", Weapon_Howz_Canon_D1_towed_152mm_SMOKE ),
+                ( "weapon_effet_tag3", Weapon_Howz_Canon_D1_towed_152mm_Direct ),
+            ]
+            + DepictionAction_CriticalFX_Towed
+
+    SubDepictions = [
+    ] + HumanSubDepictions_Howz_M43_152mm_CUB
 )
 // Dépiction de l'unité Howz_M46_130mm_DDR
 DepictionOperator_Howz_M46_130mm_DDR_Weapon1 is DepictionOperator_WeaponInstantFire
@@ -43240,6 +43885,54 @@ unnamed TacticVehicleDepictionRegistration
 
     SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_Iltis_trans_RFA), TowedUnitSubDepictionGenerator(Mesh = $/GFX/DepictionResources/Modele_Iltis_trans_RFA) ]
 )
+// Dépiction de l'unité Isuzu_Pickup_B10_Militia_CUB
+DepictionOperator_Isuzu_Pickup_B10_Militia_CUB_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+DepictionOperator_Isuzu_Pickup_B10_Militia_CUB_Weapon2 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag2"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_2']
+    NbProj = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'Isuzu_Pickup_B10_Militia_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_Isuzu_Pickup_B10_Militia_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_CUCV,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_Vehicle,
+        DepictionOperator_Propulsion_Wheels_Generic,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_HydraulicRecoil,
+        DepictionOperator_Isuzu_Pickup_B10_Militia_CUB_Weapon1,
+        DepictionOperator_Isuzu_Pickup_B10_Militia_CUB_Weapon2,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_RocketInf_B10_RCL_82mm_HEAT_TOWED ),
+                ( "weapon_effet_tag2", Weapon_RocketInf_B10_RCL_82mm_HE_TOWED ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+    ] + HumanSubDepictions_Isuzu_Pickup_B10_Militia_CUB
+)
 // Dépiction de l'unité Isuzu_Pickup_CUB
 unnamed TacticVehicleDepictionRegistration
 (
@@ -43269,6 +43962,47 @@ unnamed TacticVehicleDepictionRegistration
     ] + HumanSubDepictions_Isuzu_Pickup_CUB
 
     SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_Isuzu_Pickup_CUB) ]
+)
+// Dépiction de l'unité Isuzu_Pickup_ZPU_Militia_CUB
+DepictionOperator_Isuzu_Pickup_ZPU_Militia_CUB_Weapon1 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+    NbFX = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'Isuzu_Pickup_ZPU_Militia_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_Isuzu_Pickup_ZPU_Militia_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_CUCV,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank_AutoCanon,
+        DepictionOperator_Propulsion_Wheels_Generic,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        $/GFX/Sound/DepictionOperator_TurretSound_ST_LARS,
+        DepictionOperator_Turret_1_HydraulicRecoil_AutoCannon,
+        DepictionOperator_Isuzu_Pickup_ZPU_Militia_CUB_Weapon1,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_DCA_1_canon_ZGU1_14_5mm ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+    ] + HumanSubDepictions_Isuzu_Pickup_ZPU_Militia_CUB
 )
 // Dépiction de l'unité Jaguar_1_RFA
 DepictionOperator_Jaguar_1_RFA_Weapon1 is DepictionOperator_WeaponMissileCarriageFire
@@ -53785,7 +54519,7 @@ unnamed TacticVehicleDepictionRegistration
     Operators = 
     [
         DepictionOperator_CropFlattening,
-        $/GFX/Sound/DepictionOperator_MovementSound_SM_M577,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_M113,
         DepictionOperator_SoundProbe,
         DepictionOperator_CriticalEffects,
         DepictionOperator_Chassis_MediumTank_NoCanonRecoil,
@@ -54481,6 +55215,62 @@ unnamed TacticVehicleDepictionRegistration
     ]
 
     SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_M113A1_reco_DK), TowedUnitSubDepictionGenerator(Mesh = $/GFX/DepictionResources/Modele_M113A1_reco_DK) ]
+)
+// Dépiction de l'unité M113A1_reco_NG_US
+DepictionOperator_M113A1_reco_NG_US_Weapon1 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+    NbFX = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'M113A1_reco_NG_US'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_M113A1_reco_NG_US
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_M113,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank_AutoCanon,
+        DepictionOperator_Propulsion_ContinuousTrack,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        $/GFX/Sound/DepictionOperator_TurretSound_ST_SAM_SOVIET,
+        DepictionOperator_Turret_1_HydraulicRecoil_AutoCannon,
+        DepictionOperator_M113A1_reco_NG_US_Weapon1,
+        DepictionOperator_CarouselWithSpecificAngle_Radar
+        (
+            CoveragePercentage = 25
+            RevolutionsPerMinute = 10
+            WaitTimeInSeconds = 5
+            WeaponIgnoredProperties = 
+            [
+                "WeaponIgnored_1",
+            ]
+        ),
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_Gatling_m134_7_62mm ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Tracked
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+        ObjectSubDepiction
+        (
+            Anchor = "base_tourelle_01"
+            MeshDescriptor = $/GFX/DepictionResources/Modele_M113A1_reco_NG_US_Tourelle_01
+        ),
+    ]
 )
 // Dépiction de l'unité M113A1_reco_NL
 DepictionOperator_M113A1_reco_NL_Weapon1 is DepictionOperator_WeaponContinuousFire
@@ -56302,6 +57092,66 @@ unnamed TacticVehicleDepictionRegistration
     ]
 
     SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_M113_reco_ESP) ]
+)
+// Dépiction de l'unité M116_Husky_US
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'M116_Husky_US'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_M116_Husky_US
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_M113,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank,
+        DepictionOperator_Propulsion_ContinuousTrack,
+        DepictionOperator_MovementFX_Amphibious,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Tracked
+            + DepictionAction_CriticalFX_Tank
+            + DepictionAction_FX_Amphibious_NoPropulsion
+
+    SubDepictions = [
+    ] + HumanSubDepictions_M116_Husky_US
+
+    SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_M116_Husky_US) ]
+)
+// Dépiction de l'unité M116_Husky_supply_US
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'M116_Husky_supply_US'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_M116_Husky_supply_US
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_M113,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank,
+        DepictionOperator_Propulsion_ContinuousTrack,
+        DepictionOperator_MovementFX_Amphibious,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Tracked
+            + DepictionAction_CriticalFX_Tank
+            + DepictionAction_FX_Amphibious_NoPropulsion
+
+    SubDepictions = [
+    ] + HumanSubDepictions_M116_Husky_supply_US
 )
 // Dépiction de l'unité M125_HOWZ_DK
 DepictionOperator_M125_HOWZ_DK_Weapon1 is DepictionOperator_WeaponInstantFire
@@ -58984,6 +59834,62 @@ unnamed TacticVehicleDepictionRegistration
             ]
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+)
+// Dépiction de l'unité M247_SergeantYork_US
+DepictionOperator_M247_SergeantYork_US_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01", "fx_tourelle1_tir_02"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+DepictionOperator_M247_SergeantYork_US_Weapon5 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag5"
+    Anchors = ["fx_tourelle5_tir_01", "fx_tourelle5_tir_02"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_5', 'WeaponShootData_1_5', 'WeaponShootData_2_5', 'WeaponShootData_3_5']
+    NbProj = 4
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'M247_SergeantYork_US'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_M247_SergeantYork_US
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_M60_Patton,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank_AutoCanon,
+        DepictionOperator_Propulsion_ContinuousTrack,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        $/GFX/Sound/DepictionOperator_TurretSound_ST_SAM_US,
+        DepictionOperator_Turret_1_HydraulicRecoil_AutoCannon,
+        DepictionOperator_M247_SergeantYork_US_Weapon1,
+        DepictionOperator_M247_SergeantYork_US_Weapon5,
+        DepictionOperator_Carousel_Radar
+        (
+            RevolutionsPerMinute = 30
+            WaitTimeInSeconds = 0
+            WeaponIgnoredProperties = 
+            [
+                "WeaponIgnored_1",
+                "WeaponIgnored_5",
+            ]
+        ),
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_DCA_2_canon_Bofors_40mm_York ),
+                ( "weapon_effet_tag5", Weapon_SMOKE_Vehicle_Grenadex8 ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Tracked
             + DepictionAction_CriticalFX_Tank
 )
 // Dépiction de l'unité M270_MLRS_FR
@@ -62838,6 +63744,129 @@ unnamed TacticVehicleDepictionRegistration
             + DepictionAction_MovementFX_Tracked
             + DepictionAction_CriticalFX_Tank
 )
+// Dépiction de l'unité M48A5E1_US
+DepictionOperator_M48A5E1_US_Weapon1 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_1']
+    NbProj = 1
+)
+DepictionOperator_M48A5E1_US_Weapon2 is DepictionOperator_WeaponInstantFire
+(
+    FireEffectTag = "weapon_effet_tag2"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = ['WeaponShootData_0_2']
+    NbProj = 1
+)
+DepictionOperator_M48A5E1_US_Weapon3 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag3"
+    Anchors = ["fx_tourelle2_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_3"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+    NbFX = 1
+)
+DepictionOperator_M48A5E1_US_Weapon4 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag4"
+    Anchors = ["fx_tourelle4_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_4"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_4"
+    NbFX = 1
+)
+DepictionOperator_M48A5E1_US_Weapon5 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag5"
+    Anchors = ["fx_tourelle3_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_5"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_5"
+    NbFX = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'M48A5E1_US'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_M48A5E1_US
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_M60_Patton,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank,
+        DepictionOperator_Propulsion_ContinuousTrack,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        $/GFX/Sound/DepictionOperator_TurretSound_ST_M60_Patton,
+        DepictionOperator_Turret_1_HydraulicRecoil,
+        DepictionOperator_Turret_4_Aim,
+        DepictionOperator_M48A5E1_US_Weapon1,
+        DepictionOperator_M48A5E1_US_Weapon2,
+        DepictionOperator_M48A5E1_US_Weapon4,
+        DepictionOperator_Heat,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_Canon_AP_105mm_M68_M48A5 ),
+                ( "weapon_effet_tag2", Weapon_Canon_HE_105mm_M68_M48A5 ),
+                ( "weapon_effet_tag4", Weapon_MMG_M240_7_62mm ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Tracked
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+        TSubDepiction
+        (
+            Anchors = ["base_tourelle_02"]
+            Depiction = TDepictionDescriptor
+            (
+                CoatingName = "M48A5E1_US_turret2"
+                ResidentMaterialTags = [ MaterialTagMech ]
+                AdditionalTextures = $/M3D/Shader/VehicleDestTextures
+                Selector = ~/OnlyHighDepictionSelector
+                DepictionAlternatives = [
+                    DepictionVisual_LOD_High( MeshDescriptor = $/GFX/DepictionResources/Modele_M48A5E1_US_Tourelle_02 )
+                ]
+                Operators = [
+                    DepictionOperator_Reset_Generic,
+                    DepictionOperator_Turret_2_Aim,
+                    DepictionOperator_Turret_2_TurretRockingRecoil_LightMachineGun,
+                    DepictionOperator_M48A5E1_US_Weapon3,
+                ]
+                Actions = MAP[
+                    ( "weapon_effet_tag3", Weapon_MMG_M60D_7_62mm ),
+                ]
+            )
+        ),
+        TSubDepiction
+        (
+            Anchors = ["base_tourelle_03"]
+            Depiction = TDepictionDescriptor
+            (
+                CoatingName = "M48A5E1_US_turret3"
+                ResidentMaterialTags = [ MaterialTagMech ]
+                AdditionalTextures = $/M3D/Shader/VehicleDestTextures
+                Selector = ~/OnlyHighDepictionSelector
+                DepictionAlternatives = [
+                    DepictionVisual_LOD_High( MeshDescriptor = $/GFX/DepictionResources/Modele_M48A5E1_US_Tourelle_03 )
+                ]
+                Operators = [
+                    DepictionOperator_Reset_Generic,
+                    DepictionOperator_Turret_3_Aim,
+                    DepictionOperator_Turret_3_TurretRockingRecoil_LightMachineGun,
+                    DepictionOperator_M48A5E1_US_Weapon5,
+                ]
+                Actions = MAP[
+                    ( "weapon_effet_tag5", Weapon_MMG_M60D_7_62mm ),
+                ]
+            )
+        ),
+    ]
+)
 // Dépiction de l'unité M48A5E_CMD_ESP
 DepictionOperator_M48A5E_CMD_ESP_Weapon1 is DepictionOperator_WeaponInstantFire
 (
@@ -63568,6 +64597,35 @@ unnamed TacticVehicleDepictionRegistration
     ]
 
     SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_M4_VBE_BRZ), TowedUnitSubDepictionGenerator(Mesh = $/GFX/DepictionResources/Modele_M4_VBE_BRZ) ]
+)
+// Dépiction de l'unité M520_Goer_supply_US
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'M520_Goer_supply_US'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_M520_Goer_supply_US
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_M35,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_Vehicle,
+        DepictionOperator_Propulsion_Wheels_Generic,
+        DepictionOperator_MovementFX_Amphibious,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+            + DepictionAction_FX_Amphibious_NoPropulsion
+
+    SubDepictions = [
+    ] + HumanSubDepictions_M520_Goer_supply_US
 )
 // Dépiction de l'unité M53_59_Praga_TCH
 DepictionOperator_M53_59_Praga_TCH_Weapon1 is DepictionOperator_WeaponContinuousFire
@@ -65904,6 +66962,72 @@ unnamed TacticVehicleDepictionRegistration
             + DepictionAction_CriticalFX_Tank
             + DepictionAction_FX_Amphibious_NoPropulsion
 )
+// Dépiction de l'unité M925_guntruck_NG_US
+DepictionOperator_M925_guntruck_NG_US_Weapon1 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+    NbFX = 1
+)
+DepictionOperator_M925_guntruck_NG_US_Weapon2 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag2"
+    Anchors = ["fx_tourelle2_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_2"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_2"
+    NbFX = 1
+)
+DepictionOperator_M925_guntruck_NG_US_Weapon3 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag3"
+    Anchors = ["fx_tourelle3_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_3"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_3"
+    NbFX = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'M925_guntruck_NG_US'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_M925_guntruck_NG_US
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_812,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank_NoCanonRecoil,
+        DepictionOperator_Propulsion_Wheels_Generic,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        DepictionOperator_Turret_1_TurretRockingRecoil_LightMachineGun,
+        DepictionOperator_Turret_2_Aim,
+        DepictionOperator_Turret_2_TurretRockingRecoil_LightMachineGun,
+        DepictionOperator_Turret_3_Aim,
+        DepictionOperator_Turret_3_TurretRockingRecoil_LightMachineGun,
+        DepictionOperator_M925_guntruck_NG_US_Weapon1,
+        DepictionOperator_M925_guntruck_NG_US_Weapon2,
+        DepictionOperator_M925_guntruck_NG_US_Weapon3,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_Gatling_m134_7_62mm ),
+                ( "weapon_effet_tag2", Weapon_Gatling_m134_7_62mm ),
+                ( "weapon_effet_tag3", Weapon_HMG_12_7_mm_M2HB ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+    ] + HumanSubDepictions_M925_guntruck_NG_US
+
+    SubDepictionGenerators = [ TransportedInfantrySubGenerator(Mesh = $/GFX/DepictionResources/Modele_M925_guntruck_NG_US) ]
+)
 // Dépiction de l'unité M925_supply_COL
 unnamed TacticVehicleDepictionRegistration
 (
@@ -67618,7 +68742,7 @@ unnamed TacticVehicleDepictionRegistration
     ]
 
     Actions = MAP[
-                ( "weapon_effet_tag1", Weapon_ATGM_9M114M_Ataka ),
+                ( "weapon_effet_tag1", Weapon_ATGM_9M114M_Ataka_x12_autoload ),
             ]
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Tracked
@@ -67656,7 +68780,7 @@ unnamed TacticVehicleDepictionRegistration
     ]
 
     Actions = MAP[
-                ( "weapon_effet_tag1", Weapon_ATGM_9M114M_KokonM ),
+                ( "weapon_effet_tag1", Weapon_ATGM_9M114M_KokonM_x12_autoload ),
             ]
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Tracked
@@ -67694,7 +68818,7 @@ unnamed TacticVehicleDepictionRegistration
     ]
 
     Actions = MAP[
-                ( "weapon_effet_tag1", Weapon_ATGM_9M114M_KokonM ),
+                ( "weapon_effet_tag1", Weapon_ATGM_9M114M_KokonM_x12_autoload ),
             ]
             + DepictionAction_Stress_And_Wrecked
             + DepictionAction_MovementFX_Tracked
@@ -94753,6 +95877,47 @@ unnamed TacticVehicleDepictionRegistration
 
     SubDepictions = [
     ] + HumanSubDepictions_ZIL_131_ZPU_Militia_CUB
+)
+// Dépiction de l'unité ZIL_131_ZU_CUB
+DepictionOperator_ZIL_131_ZU_CUB_Weapon1 is DepictionOperator_WeaponContinuousFire
+(
+    FireEffectTag = "weapon_effet_tag1"
+    Anchors = ["fx_tourelle1_tir_01"]
+    WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    WeaponActiveAndCanShootPropertyName = "WeaponActiveAndCanShoot_1"
+    NbFX = 1
+)
+unnamed TacticVehicleDepictionRegistration
+(
+    BlackHoleKey = 'ZIL_131_ZU_CUB'
+    Selector = SpecificMechanicalDepictionSelector
+    Alternatives = Alternatives_ZIL_131_ZU_CUB
+
+    Operators = 
+    [
+        DepictionOperator_CropFlattening,
+        $/GFX/Sound/DepictionOperator_MovementSound_SM_Zil_131,
+        DepictionOperator_SoundProbe,
+        DepictionOperator_CriticalEffects,
+        DepictionOperator_Chassis_MediumTank_AutoCanon,
+        DepictionOperator_Propulsion_Wheels_Generic,
+        DepictionOperator_MovementFX_Standard,
+        DepictionOperator_Turret_1_Aim,
+        $/GFX/Sound/DepictionOperator_TurretSound_ST_LARS,
+        DepictionOperator_Turret_1_HydraulicRecoil_AutoCannon,
+        DepictionOperator_ZIL_131_ZU_CUB_Weapon1,
+        DepictionOperator_EjectableProps_Vehicle,
+    ]
+
+    Actions = MAP[
+                ( "weapon_effet_tag1", Weapon_DCA_2_canon_ZU23_2_23mm ),
+            ]
+            + DepictionAction_Stress_And_Wrecked
+            + DepictionAction_MovementFX_Wheeled
+            + DepictionAction_CriticalFX_Tank
+
+    SubDepictions = [
+    ] + HumanSubDepictions_ZIL_131_ZU_CUB
 )
 // Dépiction de l'unité ZIL_131_supply_Naval_SOV
 unnamed TacticVehicleDepictionRegistration

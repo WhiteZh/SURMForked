@@ -65,6 +65,10 @@ Texture_Speciality_Icon_cmd is TUIResourceTexture
 (
     FileName = "GameData:/Assets/2D/Interface/Common/UnitsIcons/Specialties/cmd.png"
 )
+Texture_Speciality_Icon_dive_bomber is TUIResourceTexture
+(
+    FileName = "GameData:/Assets/2D/Interface/Common/UnitsIcons/Specialties/dive_bomber.png"
+)
 Texture_Speciality_Icon_electronic_warfare is TUIResourceTexture
 (
     FileName = "GameData:/Assets/2D/Interface/Common/UnitsIcons/Specialties/electronic_warfare.png"
@@ -140,6 +144,10 @@ Texture_Speciality_Icon_instructor is TUIResourceTexture
 Texture_Speciality_Icon_jammer is TUIResourceTexture
 (
     FileName = "GameData:/Assets/2D/Interface/Common/UnitsIcons/Specialties/jammer.png"
+)
+Texture_Speciality_Icon_level_bomber is TUIResourceTexture
+(
+    FileName = "GameData:/Assets/2D/Interface/Common/UnitsIcons/Specialties/level_bomber.png"
 )
 Texture_Speciality_Icon_militia is TUIResourceTexture
 (
@@ -290,6 +298,7 @@ UnitSpecialityAdditionalTextureBank is TBUCKToolAdditionalTextureBank
         ("Texture_Speciality_Icon_bomb", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_bomb)]),
         ("Texture_Speciality_Icon_canBeAirlifted", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_canBeAirlifted)]),
         ("Texture_Speciality_Icon_cmd", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_cmd)]),
+        ("Texture_Speciality_Icon_dive_bomber", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_dive_bomber)]),
         ("Texture_Speciality_Icon_electronic_warfare", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_electronic_warfare)]),
         ("Texture_Speciality_Icon_engineer", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_engineer)]),
         ("Texture_Speciality_Icon_eo_dazzler", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_eo_dazzler)]),
@@ -309,6 +318,7 @@ UnitSpecialityAdditionalTextureBank is TBUCKToolAdditionalTextureBank
         ("Texture_Speciality_Icon_infantry_half", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_infantry_half)]),
         ("Texture_Speciality_Icon_instructor", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_instructor)]),
         ("Texture_Speciality_Icon_jammer", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_jammer)]),
+        ("Texture_Speciality_Icon_level_bomber", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_level_bomber)]),
         ("Texture_Speciality_Icon_militia", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_militia)]),
         ("Texture_Speciality_Icon_mlrs", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_mlrs)]),
         ("Texture_Speciality_Icon_mortar", MAP [(~/ComponentState/Normal, ~/Texture_Speciality_Icon_mortar)]),

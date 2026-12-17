@@ -1,0 +1,248 @@
+//------------------------------------------------------------------------------
+// Armes
+//------------------------------------------------------------------------------
+
+//------------------------------------------------------------------------------
+//----------------------------------ARMES USA-----------------------------------
+//------------------------------------------------------------------------------
+
+export Modele_M72_LAW   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M72A4.fbx" )
+export Modele_M47_DRAGON   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M47_Dragon_II.fbx" )
+export Modele_Test_missile_AA_inf   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M72A4.fbx" )
+export Modele_MANPAD_FIM92   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/FIM-92_Stinger.fbx" )
+export Modele_MANPAD_FIM92_A   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/FIM-92_Stinger.fbx" )
+
+export Modele_M14_Sniper is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M14_Sniper_Rifle/M14_Sniper_Rifle.fbx" )
+export Modele_M14 is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M14_Sniper_Rifle/M14_Rifle.fbx" )
+export Modele_M16A1_Carbine is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M16A1_Carbine.fbx" )
+export Modele_M16A2   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M16A2.fbx" )
+export Modele_M16A1 is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M16A1.fbx" )
+export Modele_M24_Sniper is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M24_Sniper_Rifle/M24_Sniper_Rifle.fbx" )
+
+export Modele_MainNue is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/main_nue.fbx" )
+export Modele_M60   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M60.fbx" )
+export Modele_M72A4 is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M72A4.fbx" )
+export Modele_M202_Flash is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M202_Flash.fbx" )
+export Modele_M249 is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M249.fbx" )
+export Modele_M240B              is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/M240B.fbx" )
+export Modele_M47_DRAGON_II   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M47_Dragon_II.fbx" )
+export Modele_M47_DRAGON_II_SWI   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M47_Dragon_II.fbx" )
+export Modele_M67_RCL   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M67_RCL.fbx" )
+export Modele_AT_4   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/AT_4.fbx" )
+export Modele_M82_Barrett   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M82_Barrett/M82_Barrett.fbx" )
+export Modele_M2_Flamethrower   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M2_Flamethrower/M2_Flamethrower.fbx" )
+export Modele_M2_Flamethrower_fuel   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M2_Flamethrower/M2_Flamethrower_bidon.fbx" )
+export Modele_M20_SuperBaz   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M20_Super_Bazooka/M20_Super_Bazooka.fbx" )
+export Modele_M60E3   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M60E3/M60E3.fbx" )
+export Modele_Remington_Model_700   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/Remington_Model_700/Remington_Model_700.fbx" )
+export Modele_Viper   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/Viper/Viper.fbx" )
+export Modele_M1919 is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M1919/M1919.fbx" )
+export Modele_M16A1_LMG is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M16A1_LMG/M16A1_LMG.fbx" )
+export Modele_M25_SWS is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M25_SWS/M25_SWS.fbx" )
+export Modele_SMAW is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/SMAW/SMAW.fbx" )
+export Modele_Sniper_M40A1 is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/Sniper_M40A1/Sniper_M40A1.fbx" )
+export Modele_M18_RR is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M18_RR/M18_RR.fbx" )
+
+export Modele_M21_Silenced  is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/Sniper_M21_Silenced/Sniper_M21_Silenced.fbx" )
+export Modele_M16A2_DMR     is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/M16A2_DMR/M16A2_DMR.fbx" )
+export Modele_Colt_M365     is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/Colt_M365/Colt_M365.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES BRZ---------------------------------
+//------------------------------------------------------------------------------
+export Modele_MD2           is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BRZ/MD2/MD2.fbx" )
+export Modele_Kar_98K_Scope is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BRZ/Kar_98K_Scope/Kar_98K_Scope.fbx" )
+export Modele_BAR           is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BRZ/BAR/BAR.fbx" )
+export Modele_Uru           is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BRZ/Uru/Uru.fbx" )
+export Modele_M9_Bazooka    is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BRZ/M9_Bazooka/M9_Bazooka.fbx" )
+export Modele_Madsen_LMG    is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BRZ/Madsen_LMG/Madsen_LMG.fbx" )
+export Modele_LC_T1_M1      is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BRZ/LC_T1_M1_Flamethrower/LC_T1_M1_Flamethrower_gun.fbx" )
+export Modele_LC_T1_M1_fuel is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BRZ/LC_T1_M1_Flamethrower/LC_T1_M1_Flamethrower_fuel.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES VEN---------------------------------
+//------------------------------------------------------------------------------
+export Modele_Catatumbo         is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/VEN/Catatumbo/Catatumbo.fbx" )
+export Modele_FAL_M60           is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/VEN/FAL_M60/FAL_M60.fbx" )
+export Modele_M9_7_Flamethrower is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/VEN/M9_7_Flamethrower/M9_7_Flamethrower.fbx" )
+export Modele_M9_7_Flamethrower_fuel is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/VEN/M9_7_Flamethrower/M9_7_Flamethrower_fuel.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES COL---------------------------------
+//------------------------------------------------------------------------------
+export Modele_Galil             is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/COL/Galil/Galil.fbx" )
+export Modele_Hawk_MM1          is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/COL/Hawk_MM1/Hawk_MM1.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES CUB---------------------------------
+//------------------------------------------------------------------------------
+export Modele_Vz_52_57          is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/CUB/Vz_52_57/Vz_52_57.fbx" )
+export Modele_Wz_43_52          is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/CUB/Wz_43_52/Wz_43_52.fbx" )
+export Modele_B10_RCL           is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/CUB/B10_RCL/B10_RCL.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES CAN---------------------------------
+//------------------------------------------------------------------------------
+export Modele_C3A1_Sniper   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/CAN/C3A1_SNIPER_RIFLE/C3A1_SNIPER_RIFLE.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES SOV---------------------------------
+//------------------------------------------------------------------------------
+export Modele_AK74   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/AK_74.fbx" )
+export Modele_AKs74   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/AKs_74.fbx" )
+export Modele_AKs74U   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/AKs_74U.fbx" )
+export Modele_AKM   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/POL/AKM/AKM.fbx" )
+export Modele_AKMS   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/POL/AKMS/AKMS.fbx" )
+export Modele_kbk_AKM   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/POL/AKM/AKM.fbx" )
+export Modele_kbk_AKMS   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/POL/AKMS/AKMS.fbx" )
+export Modele_Wz88_Tantal   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/Wz88_Tantal.fbx" )
+export Modele_SA7_Grail   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SA7_Grail.fbx" )
+export Modele_SAM_igla   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SA7_Grail.fbx" )
+export Modele_MANPAD_igla   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SA7_Grail.fbx" )
+export Modele_MANPAD_igla1   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SA7_Grail.fbx" )
+export Modele_MANPAD_Strela3   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SA7_Grail.fbx" )
+export Modele_ATGM_9K115_Metis_M   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/9K115_Metis.fbx" )
+export Modele_AS_Val   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/AS_Val.fbx" )
+export Modele_PKM   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/PKM.fbx" )
+export Modele_RPK   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPK.fbx" )
+export Modele_RPK74   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPK74/RPK74.fbx" )
+export Modele_VSS_Vintorez   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/VSS_Vintorez.fbx" )
+export Modele_RPG7VR   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPG_7VR.fbx" )
+export Modele_RPG76Komar   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPG_76_Komar.fbx" )
+export Modele_RPG16   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPG_16.fbx" )
+export Modele_RPG18   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPG_18.fbx" )
+export Modele_RPG22   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPG_22.fbx" )
+export Modele_RPG26   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPG_26.fbx" )
+export Modele_RPG27   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPG_27.fbx" )
+export Modele_RPG2   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPG_2.fbx" )
+export Modele_RPO_A_Shmel   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/RPO_A_Shmel.fbx" )
+export Modele_AGI_3x40   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/AGI_3x40.fbx" )
+export Modele_Dragunov   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SVD_Dragunov/SVD_Dragunov.fbx" )
+export Modele_Mosin_Nagant_Scope   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/Mosin_Nagant_Scope/Mosin_Nagant_Scope.fbx" )
+export Modele_Mosin_Nagant   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/Mosin_Nagant_Scope/Mosin_Nagant.fbx" )
+export Modele_Mosin_Nagant_PEM   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/Mosin_Nagant_Scope/Mosin_Nagant_PEM.fbx" )
+export Modele_DP28   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/DP28/DP28.fbx" )
+export Modele_RP46   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/DP28/RP46.fbx" )
+export Modele_PPS43   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/PPS43/PPS43.fbx" )
+export Modele_KS_23   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/KS_23/KS_23.fbx" )
+
+//------------------------------------------------------------------------------
+//------------------------------------ARMES DDR---------------------------------
+//------------------------------------------------------------------------------
+export Modele_STG941   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/Wieger_StG_941.fbx" )
+export Modele_STG942   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/Wieger_StG_942.fbx" )
+export Modele_RPG7V   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/RPG_7V.fbx" )
+export Modele_RPG29   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/RPG_29.fbx" )
+export Modele_RPG29_RCL   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/RPG_29_RCL.fbx" )
+export Modele_LPO50   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/LPO_50.fbx" )
+export Modele_LPO50_fuel   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/LPO_50_Bidon.fbx" )
+export Modele_MANPAD_Strela2M is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SA7_Grail.fbx" )
+export Modele_MANPAD_Strela2MA is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SA7_Grail.fbx" )
+export Modele_MANPAD_HQ5A is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/SOV/SA7_Grail.fbx" )
+export Modele_Skorpion is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/Skorpion_vz61.fbx" )
+export Modele_PM63_RAK is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DDR/PM63_RAK.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES RFA---------------------------------
+//------------------------------------------------------------------------------
+export Modele_Armbrust           is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/Armbrust_300.fbx" )
+export Modele_Carl_Gustav_M2     is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/Carl_Gustav_M2.fbx" )
+export Modele_G3A4               is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/G3A4.fbx" )
+export Modele_Handflammpatrone   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/Handflammpatrone.fbx" )
+export Modele_HK21               is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/HK21.fbx" )
+export Modele_MG3                is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/MG3.fbx" )
+export Modele_MP5A3              is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/MP5A3.fbx" )
+export Modele_MP5SD3              is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/MP5SD3.fbx" )
+export Modele_Panzerfaust_3      is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/Panzerfaust_3.fbx" )
+export Modele_Panzerfaust_44     is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/Panzerfaust_44.fbx" )
+export Modele_Uzi                is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/Uzi.fbx" )
+export Modele_MANPAD_FIM43   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/USA/FIM_43_Redeye.fbx" )
+export Modele_G3A3ZF               is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/G3A3ZF/G3A3ZF.fbx" )
+export Modele_PSG1               is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/RFA/PSG1/PSG1.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES UK----------------------------------
+//------------------------------------------------------------------------------
+export Modele_Javelin            is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/Javelin.fbx" )
+export Modele_MANPAD_Blowpipe    is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/Javelin.fbx" )
+export Modele_Javelin_LML        is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/Javelin.fbx" )
+export Modele_L1A1_SLR           is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/L1A1_SLR.fbx" )
+export Modele_L1A1_SLR_scope     is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/L1A1_SLR_scope/L1A1_SLR_scope.fbx" )
+export Modele_L2A3               is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/L2A3.fbx" )
+export Modele_L7A2               is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/MAG_L7A2.fbx" )
+export Modele_L85A1              is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/L85A1.fbx" )
+export Modele_L86A1_LSW          is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/L86A1_LSW.fbx" )
+export Modele_LAW_80             is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/LAW_80.fbx" )
+export Modele_L4A4_Bren          is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/Bren.fbx" )
+export Modele_L96A1              is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/L96A1/L96A1.fbx" )
+export Modele_M3_Grease_Gun      is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/M3_Grease_Gun/M3_Grease_Gun.fbx" )
+export Modele_L42A1              is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/UK/L42A1/L42A1.fbx" )
+
+//------------------------------------------------------------------------------
+//------------------------------------ARMES FR----------------------------------
+//------------------------------------------------------------------------------
+export Modele_AANF1   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/AANF1.fbx" )
+export Modele_APILAS   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/APILAS.fbx" )
+export Modele_Famas_F1   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/Famas_F1.fbx" )
+export Modele_FR_F2   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/FR_F2.fbx" )
+export Modele_LRAC_F1   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/LRAC_F1.fbx" )
+export Modele_MAS_49_56   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/MAS_49_56.fbx" )
+export Modele_MAT_49   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/MAT_49.fbx" )
+export Modele_Mistral   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/Mistral.fbx" )
+export Modele_RBS70   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/VEN/DCA_RBS70/DCA_RBS70.fbx" )
+export Modele_SIG_540   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/SIG_540.fbx" )
+export Modele_SIG_543   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/SIG_543.fbx" )
+export Modele_LRAC_73   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/LRAC_73mm.fbx" )
+export Modele_LFP54   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/LFP54.fbx" )
+export Modele_LFP54_fuel   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/LFP54_bidon.fbx" )
+export Modele_FR_F1   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/FR_F1/FR_F1.fbx" )
+export Modele_ATGM_Eryx   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/Eryx/Eryx.fbx" )
+export Modele_ATGM_SuperDragon_II_SWI   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/Eryx/Eryx.fbx" )
+export Modele_Wasp_58   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/Wasp_58/Wasp_58.fbx" )
+export Modele_Famas_AC58   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/FAMAS_AC58/FAMAS_AC58.fbx" )
+export Modele_MAS36_STRIM65   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/FR/MAS36_STRIM65/MAS36_STRIM65.fbx" )
+
+//------------------------------------------------------------------------------
+//------------------------------------ARMES BEL----------------------------------
+//------------------------------------------------------------------------------
+export Modele_FALO   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/FALO/FALO.fbx" )
+export Modele_FNC   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/FNC/FNC.fbx" )
+export Modele_FNC_Para   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/FNC_Para/FNC_Para.fbx" )
+export Modele_Vigneron_M2   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/Vigneron_M2/Vigneron_M2.fbx" )
+export Modele_FN_Model_30_11   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/FN_Model_30_11/FN_Model_30_11.fbx" )
+export Modele_RL_83   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/RL_83/RL_83.fbx" )
+export Modele_RL_100   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/RL_100/RL_100.fbx" )
+export Modele_FAL_sniper   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/FAL_sniper/FAL_sniper.fbx" )
+export Modele_FAL_sniper_ZF4   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/FAL_sniper/Sniper_FAL_ZF4.fbx" )
+export Modele_M1_Carbine   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/M1_Carbine/M1_Carbine.fbx" )
+export Modele_MP40   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/MP40/MP40.fbx" )
+export Modele_FAL_Energa   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/FAL_Energa/FAL_Energa.fbx" )
+export Modele_FAL_SuperEnerga   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/BEL/FAL_SuperEnerga/FAL_SuperEnerga.fbx" )
+
+//------------------------------------------------------------------------------
+//------------------------------------ARMES TCH----------------------------------
+//------------------------------------------------------------------------------
+export Modele_RPG_75   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/TCH/RPG_75/RPG_75.fbx" )
+export Modele_T21_Tarasnice   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/TCH/T21_Tarasnice/T21_Tarasnice.fbx" )
+export Modele_UK_vz_59   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/TCH/UK_vz_59/UK_vz_59.fbx" )
+export Modele_UK_vz_59L   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/TCH/UK_vz_59L/UK_vz_59L.fbx" )
+export Modele_Vz_58_rifle   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/TCH/Vz_58_rifle/Vz_58_rifle.fbx" )
+export Modele_Vz_58V_rifle   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/TCH/Vz_58V_rifle/Vz_58V_rifle.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES ESP---------------------------------
+//------------------------------------------------------------------------------
+export Modele_C90CR   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ESP/C90CR/C90CR.fbx" )
+export Modele_CETME   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ESP/CETME_C/CETME_C.fbx" )
+export Modele_CETME_Scope   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ESP/CETME_C_SCOPE/CETME_C_SCOPE.fbx" )
+export Modele_CETME_L   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ESP/CETME_L/CETME_L.fbx" )
+export Modele_CETME_AMELI   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ESP/CETME_AMELI/CETME_AMELI.fbx" )
+export Modele_M43_sniper   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ESP/M43_sniper/M43_sniper.fbx" )
+export Modele_M65   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ESP/M65/M65.fbx" )
+export Modele_Z70_B   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ESP/Z70_B/Z70_B.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES DK----------------------------------
+//------------------------------------------------------------------------------
+export Modele_G3A5   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DK/G3A5/G3A5.fbx" )
+export Modele_G3A5_scope   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DK/G3A5_scope/G3A5_scope.fbx" )
+export Modele_HK53A3   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DK/HK53A3/HK53A3.fbx" )
+export Modele_Hovea   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DK/Hovea/Hovea.fbx" )
+export Modele_Husqvarna_M37   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DK/Husqvarna_M37/Husqvarna_M37.fbx" )
+export Modele_M1_Garand   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DK/M1_Garand/M1_Garand.fbx" )
+export Modele_M1C   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DK/M1C/M1C.fbx" )
+export Modele_G3_Energa   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/DK/G3_Energa/G3_Energa.fbx" )
+//------------------------------------------------------------------------------
+//------------------------------------ARMES ITA---------------------------------
+//------------------------------------------------------------------------------
+export Modele_BM59_SuperEnerga   is TResourceMesh( Mesh="GameData:/Assets/3D/Ammo/Armes/ITA/BM59_SuperEnerga/BM59_SuperEnerga.fbx" )

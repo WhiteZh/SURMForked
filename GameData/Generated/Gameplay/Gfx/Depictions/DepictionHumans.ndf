@@ -1134,6 +1134,174 @@ HumanSubDepictionsShowroom_ATteam_Konkurs_TTsko_SOV is
         MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_TTsko
     ),
 ]
+HumanSubDepictions_ATteam_Malyutka_CUB is 
+[
+    SubDepiction_ATGMServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB_LOW
+    ),
+    SubDepiction_ATGMServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ATteam_Malyutka_CUB is 
+[
+    ShowroomSubDepiction_ATGMServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+    ),
+    ShowroomSubDepiction_ATGMServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+    ),
+]
+HumanSubDepictions_ATteam_Malyutka_DDR is 
+[
+    SubDepiction_ATGMServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_DDR
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_DDR_LOW
+    ),
+    SubDepiction_ATGMServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_DDR
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_DDR_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ATteam_Malyutka_DDR is 
+[
+    ShowroomSubDepiction_ATGMServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_DDR
+    ),
+    ShowroomSubDepiction_ATGMServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_DDR
+    ),
+]
+HumanSubDepictions_ATteam_Malyutka_POL is 
+[
+    SubDepiction_ATGMServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_POL
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_POL_LOW
+    ),
+    SubDepiction_ATGMServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_POL
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_POL_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ATteam_Malyutka_POL is 
+[
+    ShowroomSubDepiction_ATGMServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_POL
+    ),
+    ShowroomSubDepiction_ATGMServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_POL
+    ),
+]
+HumanSubDepictions_ATteam_Malyutka_Para_POL is 
+[
+    SubDepiction_ATGMServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_Para_POL
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_Para_POL_LOW
+    ),
+    SubDepiction_ATGMServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_Para_POL
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_Para_POL_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ATteam_Malyutka_Para_POL is 
+[
+    ShowroomSubDepiction_ATGMServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_Para_POL
+    ),
+    ShowroomSubDepiction_ATGMServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_Para_POL
+    ),
+]
+HumanSubDepictions_ATteam_Malyutka_Reserve_SOV is 
+[
+    SubDepiction_ATGMServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_Rezervisti_SOV
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_Rezervisti_SOV_LOW
+    ),
+    SubDepiction_ATGMServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_Rezervisti_SOV
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_Rezervisti_SOV_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ATteam_Malyutka_Reserve_SOV is 
+[
+    ShowroomSubDepiction_ATGMServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_Rezervisti_SOV
+    ),
+    ShowroomSubDepiction_ATGMServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_Rezervisti_SOV
+    ),
+]
+HumanSubDepictions_ATteam_Malyutka_SOV is 
+[
+    SubDepiction_ATGMServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_SOV
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_SOV_LOW
+    ),
+    SubDepiction_ATGMServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_SOV
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_SOV_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ATteam_Malyutka_SOV is 
+[
+    ShowroomSubDepiction_ATGMServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_SOV
+    ),
+    ShowroomSubDepiction_ATGMServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_SOV
+    ),
+]
+HumanSubDepictions_ATteam_Malyutka_TCH is 
+[
+    SubDepiction_ATGMServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_vz85_TCH
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_vz85_TCH_LOW
+    ),
+    SubDepiction_ATGMServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz85_TCH
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz85_TCH_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ATteam_Malyutka_TCH is 
+[
+    ShowroomSubDepiction_ATGMServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_vz85_TCH
+    ),
+    ShowroomSubDepiction_ATGMServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz85_TCH
+    ),
+]
 HumanSubDepictions_ATteam_Milan_1_BEL is 
 [
     SubDepiction_ATGMServantLeft
@@ -2094,6 +2262,30 @@ HumanSubDepictionsShowroom_ATteam_RCL_vz59_82mm_TCH is
         MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz60_TCH
     ),
 ]
+HumanSubDepictions_ATteam_RPG29_MININT_CUB is 
+[
+    SubDepiction_ATGMServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_MININT_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_MININT_CUB_LOW
+    ),
+    SubDepiction_ATGMServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_MININT_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_MININT_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ATteam_RPG29_MININT_CUB is 
+[
+    ShowroomSubDepiction_ATGMServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_MININT_CUB
+    ),
+    ShowroomSubDepiction_ATGMServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_MININT_CUB
+    ),
+]
 HumanSubDepictions_ATteam_TOW2A_US is 
 [
     SubDepiction_ATGMServantLeft
@@ -3003,6 +3195,15 @@ HumanSubDepictions_BM14M_SOV is
     ),
 ]
 HumanSubDepictionsShowroom_BM14M_SOV is []
+HumanSubDepictions_BM14_17M_CUB is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_BM14_17M_CUB is []
 HumanSubDepictions_BM21V_GradV_SOV is 
 [
     SubDepiction_Driver
@@ -3244,6 +3445,20 @@ HumanSubDepictions_BTR_60P_CUB is
     ),
 ]
 HumanSubDepictionsShowroom_BTR_60P_CUB is []
+HumanSubDepictions_BTR_60_30_2_CUB is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB_LOW
+    ),
+    SubDepiction_GunnerLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_BTR_60_30_2_CUB is []
 HumanSubDepictions_BTR_ZD_Skrezhet_SOV is 
 [
     SubDepiction_GunnerLeft
@@ -6203,6 +6418,24 @@ HumanSubDepictions_DaimlerBenz_Typ1017_trans_RFA is
     ),
 ]
 HumanSubDepictionsShowroom_DaimlerBenz_Typ1017_trans_RFA is []
+HumanSubDepictions_Dnepr_MV650M_SideCar_AGS_CUB is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_Dnepr_MV650M_SideCar_AGS_CUB is []
+HumanSubDepictions_Dnepr_MV650M_SideCar_CMD_CUB is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_Dnepr_MV650M_SideCar_CMD_CUB is []
 HumanSubDepictions_Dnepr_MV650M_SideCar_CUB is 
 [
     SubDepiction_Driver
@@ -8878,6 +9111,35 @@ HumanSubDepictionsShowroom_HMGteam_UKvz59_TCH is
         MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz85_TCH
     ),
 ]
+HumanSubDepictions_HMGteam_ZGU1_CUB is 
+[
+    SubDepiction_ServantWalkOnlyLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_MTT_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_MTT_CUB_LOW
+    ),
+    SubDepiction_GunnerIdleOnlyLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_MTT_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_MTT_CUB_LOW
+    ),
+    SubDepiction_ServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_MTT_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_MTT_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_HMGteam_ZGU1_CUB is 
+[
+    ShowroomSubDepiction_GunnerLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_MTT_CUB
+    ),
+    ShowroomSubDepiction_ServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_MTT_CUB
+    ),
+]
 HumanSubDepictions_Hibneryt_KG_POL is 
 [
     SubDepiction_Driver
@@ -10057,6 +10319,30 @@ HumanSubDepictionsShowroom_Howz_M198_155mm_USMC_US is
         MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_USMC
     ),
 ]
+HumanSubDepictions_Howz_M30_122mm_CUB is 
+[
+    SubDepiction_ServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB_LOW
+    ),
+    SubDepiction_ServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_Howz_M30_122mm_CUB is 
+[
+    ShowroomSubDepiction_ServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+    ),
+    ShowroomSubDepiction_ServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+    ),
+]
 HumanSubDepictions_Howz_M30_122mm_DDR is 
 [
     SubDepiction_ServantLeft
@@ -10175,6 +10461,54 @@ HumanSubDepictionsShowroom_Howz_M30_122mm_TCH is
     ShowroomSubDepiction_ServantRight
     (
         MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz85_TCH
+    ),
+]
+HumanSubDepictions_Howz_M31_122mm_CUB is 
+[
+    SubDepiction_ServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB_LOW
+    ),
+    SubDepiction_ServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_Howz_M31_122mm_CUB is 
+[
+    ShowroomSubDepiction_ServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+    ),
+    ShowroomSubDepiction_ServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+    ),
+]
+HumanSubDepictions_Howz_M43_152mm_CUB is 
+[
+    SubDepiction_ServantLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB_LOW
+    ),
+    SubDepiction_ServantRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_Howz_M43_152mm_CUB is 
+[
+    ShowroomSubDepiction_ServantLeft
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+    ),
+    ShowroomSubDepiction_ServantRight
+    (
+        MeshDescriptor = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
     ),
 ]
 HumanSubDepictions_Howz_M46_130mm_DDR is 
@@ -10698,6 +11032,15 @@ HumanSubDepictions_Iltis_trans_RFA is
     ),
 ]
 HumanSubDepictionsShowroom_Iltis_trans_RFA is []
+HumanSubDepictions_Isuzu_Pickup_B10_Militia_CUB is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_Isuzu_Pickup_B10_Militia_CUB is []
 HumanSubDepictions_Isuzu_Pickup_CUB is 
 [
     SubDepiction_Driver
@@ -10707,6 +11050,20 @@ HumanSubDepictions_Isuzu_Pickup_CUB is
     ),
 ]
 HumanSubDepictionsShowroom_Isuzu_Pickup_CUB is []
+HumanSubDepictions_Isuzu_Pickup_ZPU_Militia_CUB is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB_LOW
+    ),
+    SubDepiction_GunnerLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_Isuzu_Pickup_ZPU_Militia_CUB is []
 HumanSubDepictions_Kalmar_supply_SOV is 
 [
     SubDepiction_Driver
@@ -11452,6 +11809,24 @@ HumanSubDepictions_M1038_Humvee_US is
     ),
 ]
 HumanSubDepictionsShowroom_M1038_Humvee_US is []
+HumanSubDepictions_M116_Husky_US is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_US
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_US_LOW
+    ),
+]
+HumanSubDepictionsShowroom_M116_Husky_US is []
+HumanSubDepictions_M116_Husky_supply_US is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_US
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_US_LOW
+    ),
+]
+HumanSubDepictionsShowroom_M116_Husky_supply_US is []
 HumanSubDepictions_M151A2_CAV_US is 
 [
     SubDepiction_Driver
@@ -11465,8 +11840,8 @@ HumanSubDepictions_M151A2_FAV_USMC_US is
 [
     SubDepiction_Driver
     (
-        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_UK
-        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_UK_LOW
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_USMC
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_USMC_LOW
     ),
 ]
 HumanSubDepictionsShowroom_M151A2_FAV_USMC_US is []
@@ -12008,6 +12383,15 @@ HumanSubDepictions_M48_Chaparral_MIM72F_US is
     ),
 ]
 HumanSubDepictionsShowroom_M48_Chaparral_MIM72F_US is []
+HumanSubDepictions_M520_Goer_supply_US is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_US
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_US_LOW
+    ),
+]
+HumanSubDepictionsShowroom_M520_Goer_supply_US is []
 HumanSubDepictions_M53_59_Praga_TCH is 
 [
     SubDepiction_Driver
@@ -12067,6 +12451,15 @@ HumanSubDepictions_M812_supply_US is
     ),
 ]
 HumanSubDepictionsShowroom_M812_supply_US is []
+HumanSubDepictions_M925_guntruck_NG_US is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_US
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_US_LOW
+    ),
+]
+HumanSubDepictionsShowroom_M925_guntruck_NG_US is []
 HumanSubDepictions_M925_supply_COL is 
 [
     SubDepiction_Driver
@@ -14472,8 +14865,8 @@ HumanSubDepictions_T34_KS19_CUB is
 [
     SubDepiction_GunnerRight
     (
-        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_US
-        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_US_LOW
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB_LOW
     ),
 ]
 HumanSubDepictionsShowroom_T34_KS19_CUB is []
@@ -15621,6 +16014,25 @@ HumanSubDepictions_ZIL_131_ZPU_Militia_CUB is
     ),
 ]
 HumanSubDepictionsShowroom_ZIL_131_ZPU_Militia_CUB is []
+HumanSubDepictions_ZIL_131_ZU_CUB is 
+[
+    SubDepiction_Driver
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Driver_CUB_LOW
+    ),
+    SubDepiction_GunnerRight
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB_LOW
+    ),
+    SubDepiction_GunnerLeft
+    (
+        MeshDescriptorHigh = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB
+        MeshDescriptorLow = $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB_LOW
+    ),
+]
+HumanSubDepictionsShowroom_ZIL_131_ZU_CUB is []
 HumanSubDepictions_ZIL_131_supply_SOV is 
 [
     SubDepiction_Driver
@@ -16256,6 +16668,83 @@ unnamed TTransportedInfantryCatalogEntries
         TTransportedInfantryEntry
         (
             Count = 2
+            Identifier = "ATteam_Malyutka_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "ATteam_Malyutka_DDR"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_DDR,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_DDR,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "ATteam_Malyutka_POL"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_POL,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_POL,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "ATteam_Malyutka_Para_POL"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_Para_POL,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_Para_POL,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "ATteam_Malyutka_Reserve_SOV"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_Rezervisti_SOV,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_Rezervisti_SOV,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "ATteam_Malyutka_SOV"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_SOV,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_SOV,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "ATteam_Malyutka_TCH"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_vz85_TCH,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz85_TCH,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
             Identifier = "ATteam_Milan_1_BEL"
             Meshes = 
             [
@@ -16690,6 +17179,17 @@ unnamed TTransportedInfantryCatalogEntries
             [
                 $/GFX/DepictionResources/MeshDescriptor_Servant_G_vz60_TCH,
                 $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz60_TCH,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "ATteam_RPG29_MININT_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_MININT_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_MININT_CUB,
             ]
             UniqueCount = 2
         ),
@@ -17189,6 +17689,16 @@ unnamed TTransportedInfantryCatalogEntries
         TTransportedInfantryEntry
         (
             Count = 1
+            Identifier = "BM14_17M_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
+            ]
+            UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 1
             Identifier = "BM21V_GradV_SOV"
             Meshes = 
             [
@@ -17430,6 +17940,17 @@ unnamed TTransportedInfantryCatalogEntries
                 $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
             ]
             UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "BTR_60_30_2_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB,
+            ]
+            UniqueCount = 2
         ),
         TTransportedInfantryEntry
         (
@@ -18781,6 +19302,26 @@ unnamed TTransportedInfantryCatalogEntries
             Meshes = 
             [
                 $/GFX/DepictionResources/MeshDescriptor_Driver_RFA,
+            ]
+            UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 1
+            Identifier = "Dnepr_MV650M_SideCar_AGS_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
+            ]
+            UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 1
+            Identifier = "Dnepr_MV650M_SideCar_CMD_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
             ]
             UniqueCount = 1
         ),
@@ -20310,6 +20851,17 @@ unnamed TTransportedInfantryCatalogEntries
         TTransportedInfantryEntry
         (
             Count = 2
+            Identifier = "HMGteam_ZGU1_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_MTT_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_MTT_CUB,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
             Identifier = "Hibneryt_KG_POL"
             Meshes = 
             [
@@ -20870,6 +21422,17 @@ unnamed TTransportedInfantryCatalogEntries
         TTransportedInfantryEntry
         (
             Count = 2
+            Identifier = "Howz_M30_122mm_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
             Identifier = "Howz_M30_122mm_DDR"
             Meshes = 
             [
@@ -20919,6 +21482,28 @@ unnamed TTransportedInfantryCatalogEntries
             [
                 $/GFX/DepictionResources/MeshDescriptor_Servant_G_vz85_TCH,
                 $/GFX/DepictionResources/MeshDescriptor_Servant_D_vz85_TCH,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "Howz_M31_122mm_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB,
+            ]
+            UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "Howz_M43_152mm_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB,
             ]
             UniqueCount = 2
         ),
@@ -21232,12 +21817,33 @@ unnamed TTransportedInfantryCatalogEntries
         TTransportedInfantryEntry
         (
             Count = 1
+            Identifier = "Isuzu_Pickup_B10_Militia_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
+            ]
+            UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 1
             Identifier = "Isuzu_Pickup_CUB"
             Meshes = 
             [
                 $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
             ]
             UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 2
+            Identifier = "Isuzu_Pickup_ZPU_Militia_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB,
+            ]
+            UniqueCount = 2
         ),
         TTransportedInfantryEntry
         (
@@ -22047,6 +22653,26 @@ unnamed TTransportedInfantryCatalogEntries
         TTransportedInfantryEntry
         (
             Count = 1
+            Identifier = "M116_Husky_US"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_US,
+            ]
+            UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 1
+            Identifier = "M116_Husky_supply_US"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_US,
+            ]
+            UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 1
             Identifier = "M151A2_CAV_US"
             Meshes = 
             [
@@ -22060,7 +22686,7 @@ unnamed TTransportedInfantryCatalogEntries
             Identifier = "M151A2_FAV_USMC_US"
             Meshes = 
             [
-                $/GFX/DepictionResources/MeshDescriptor_Driver_UK,
+                $/GFX/DepictionResources/MeshDescriptor_Driver_USMC,
             ]
             UniqueCount = 1
         ),
@@ -22641,6 +23267,16 @@ unnamed TTransportedInfantryCatalogEntries
         ),
         TTransportedInfantryEntry
         (
+            Count = 1
+            Identifier = "M520_Goer_supply_US"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_US,
+            ]
+            UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
             Count = 2
             Identifier = "M53_59_Praga_TCH"
             Meshes = 
@@ -22694,6 +23330,16 @@ unnamed TTransportedInfantryCatalogEntries
         (
             Count = 1
             Identifier = "M812_supply_US"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_US,
+            ]
+            UniqueCount = 1
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 1
+            Identifier = "M925_guntruck_NG_US"
             Meshes = 
             [
                 $/GFX/DepictionResources/MeshDescriptor_Driver_US,
@@ -24178,7 +24824,7 @@ unnamed TTransportedInfantryCatalogEntries
             Identifier = "T34_KS19_CUB"
             Meshes = 
             [
-                $/GFX/DepictionResources/MeshDescriptor_Servant_D_US,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB,
             ]
             UniqueCount = 1
         ),
@@ -25402,6 +26048,18 @@ unnamed TTransportedInfantryCatalogEntries
                 $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB,
             ]
             UniqueCount = 2
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 3
+            Identifier = "ZIL_131_ZU_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/MeshDescriptor_Driver_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_D_CUB,
+                $/GFX/DepictionResources/MeshDescriptor_Servant_G_CUB,
+            ]
+            UniqueCount = 3
         ),
         TTransportedInfantryEntry
         (

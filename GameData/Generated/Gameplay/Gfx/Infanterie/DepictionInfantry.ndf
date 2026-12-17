@@ -14411,6 +14411,65 @@ TacticDepiction_HvyScout_ESP_Ghost is TemplateInfantryDepictionFactoryGhost
   Selector = InfantrySelectorTactic_01_04
   Alternatives = TacticDepiction_HvyScout_ESP_Alternatives
 )
+// *****************************[ HvyScout_Militia_CUB ]*********************************
+AllWeaponAlternatives_HvyScout_Militia_CUB is [
+  TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_PM63_RAK ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_2'] MeshDescriptor = $/GFX/DepictionResources/Modele_AKM ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_3'] MeshDescriptor = $/GFX/DepictionResources/Modele_FALO ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_4'] MeshDescriptor = $/GFX/DepictionResources/Modele_RPG7V ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none'] ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_RPG7V ),
+]
+AllWeaponSubDepiction_HvyScout_Militia_CUB is TemplateAllSubWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_HvyScout_Militia_CUB
+  Operators = [
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_PM_PM63_RAK"
+      WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_FM_AKM"
+      WeaponShootDataPropertyName = "WeaponShootData_0_2"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_SAW_FALO"
+      WeaponShootDataPropertyName = "WeaponShootData_0_3"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_RocketInf_RPG7"
+      WeaponShootDataPropertyName = "WeaponShootData_0_4"
+    ),
+  ]
+)
+AllWeaponSubDepictionBackpack_HvyScout_Militia_CUB is TemplateAllSubBackpackWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_HvyScout_Militia_CUB
+)
+TacticDepiction_HvyScout_Militia_CUB_Alternatives is [
+  TDepictionVisual( SelectorId = [LOD_High, '01'] MeshDescriptor = $/GFX/DepictionResources/Modele_Militia_CUB ),
+  TDepictionVisual( SelectorId = [LOD_High, '02'] MeshDescriptor = $/GFX/DepictionResources/Modele_Militia_CUB_02 ),
+  TDepictionVisual( SelectorId = [LOD_High, '03'] MeshDescriptor = $/GFX/DepictionResources/Modele_Militia_CUB_03 ),
+  TDepictionVisual( SelectorId = [LOD_High, '04'] MeshDescriptor = $/GFX/DepictionResources/Modele_Militia_CUB_04 ),
+  TDepictionVisual( SelectorId = [LOD_High, '05'] MeshDescriptor = $/GFX/DepictionResources/Modele_Militia_CUB_05 ),
+  TDepictionVisual( SelectorId = [LOD_Low]  MeshDescriptor = $/GFX/DepictionResources/Modele_Militia_CUB_LOW ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none']  ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_Militia_CUB ),
+]
+TacticDepiction_HvyScout_Militia_CUB_Soldier is TemplateInfantryDepictionFactoryTactic
+(
+  Selector = InfantrySelectorTactic_01_05
+  Alternatives = TacticDepiction_HvyScout_Militia_CUB_Alternatives
+  SubDepictions = [AllWeaponSubDepiction_HvyScout_Militia_CUB, AllWeaponSubDepictionBackpack_HvyScout_Militia_CUB]
+  Operators = [DepictionOperator_SkeletalAnimation2_Default( ConditionalTags = [ ('smg', 'WeaponAlternative_1') ] )]
+)
+TacticDepiction_HvyScout_Militia_CUB_Ghost is TemplateInfantryDepictionFactoryGhost
+(
+  Selector = InfantrySelectorTactic_01_05
+  Alternatives = TacticDepiction_HvyScout_Militia_CUB_Alternatives
+)
 // *****************************[ HvyScout_NG_Alaska_US ]*********************************
 AllWeaponAlternatives_HvyScout_NG_Alaska_US is [
   TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_M16A1 ),
@@ -19276,6 +19335,57 @@ TacticDepiction_MANPAD_Strela_3_SOV_Ghost is TemplateInfantryDepictionFactoryGho
 (
   Selector = InfantrySelectorTactic_01_03
   Alternatives = TacticDepiction_MANPAD_Strela_3_SOV_Alternatives
+)
+// *****************************[ MININT_BEN_CUB ]*********************************
+AllWeaponAlternatives_MININT_BEN_CUB is [
+  TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_Wz_43_52 ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_2'] MeshDescriptor = $/GFX/DepictionResources/Modele_RPK ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_3'] MeshDescriptor = $/GFX/DepictionResources/Modele_MainNue ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none'] ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_MainNue ),
+]
+AllWeaponSubDepiction_MININT_BEN_CUB is TemplateAllSubWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_MININT_BEN_CUB
+  Operators = [
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_PM_Wz_43_52"
+      WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_SAW_RPK_7_62mm"
+      WeaponShootDataPropertyName = "WeaponShootData_0_2"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_Grenade_Flashbang"
+      WeaponShootDataPropertyName = "WeaponShootData_0_3"
+    ),
+  ]
+)
+AllWeaponSubDepictionBackpack_MININT_BEN_CUB is TemplateAllSubBackpackWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_MININT_BEN_CUB
+)
+TacticDepiction_MININT_BEN_CUB_Alternatives is [
+  TDepictionVisual( SelectorId = [LOD_High, '01'] MeshDescriptor = $/GFX/DepictionResources/Modele_MININT_BEN_CUB ),
+  TDepictionVisual( SelectorId = [LOD_High, '02'] MeshDescriptor = $/GFX/DepictionResources/Modele_MININT_BEN_CUB_02 ),
+  TDepictionVisual( SelectorId = [LOD_High, '03'] MeshDescriptor = $/GFX/DepictionResources/Modele_MININT_BEN_CUB_03 ),
+  TDepictionVisual( SelectorId = [LOD_Low]  MeshDescriptor = $/GFX/DepictionResources/Modele_MININT_BEN_CUB_LOW ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none']  ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_MININT_BEN_CUB ),
+]
+TacticDepiction_MININT_BEN_CUB_Soldier is TemplateInfantryDepictionFactoryTactic
+(
+  Selector = InfantrySelectorTactic_01_03
+  Alternatives = TacticDepiction_MININT_BEN_CUB_Alternatives
+  SubDepictions = [AllWeaponSubDepiction_MININT_BEN_CUB, AllWeaponSubDepictionBackpack_MININT_BEN_CUB]
+  Operators = [DepictionOperator_SkeletalAnimation2_Default( ConditionalTags = [ ('smg', 'WeaponAlternative_1'), ('grenade', 'WeaponAlternative_3') ] )]
+)
+TacticDepiction_MININT_BEN_CUB_Ghost is TemplateInfantryDepictionFactoryGhost
+(
+  Selector = InfantrySelectorTactic_01_03
+  Alternatives = TacticDepiction_MININT_BEN_CUB_Alternatives
 )
 // *****************************[ MP_AT_NL ]*********************************
 AllWeaponAlternatives_MP_AT_NL is [
@@ -24178,7 +24288,7 @@ TacticDepiction_Mountaineers_LAW_US_Ghost is TemplateInfantryDepictionFactoryGho
 )
 // *****************************[ Mountaineers_Scout_US ]*********************************
 AllWeaponAlternatives_Mountaineers_Scout_US is [
-  TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_M16A1 ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_M16A2 ),
   TDepictionVisual( SelectorId = ['WeaponAlternative_2'] MeshDescriptor = $/GFX/DepictionResources/Modele_M72A4 ),
   TMeshlessDepictionDescriptor( SelectorId = ['none'] ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_M72A4 ),
 ]
@@ -24188,7 +24298,7 @@ AllWeaponSubDepiction_Mountaineers_Scout_US is TemplateAllSubWeaponDepiction
   Operators = [
     DepictionOperator_WeaponInstantFireInfantry
     (
-      FireEffectTag = "FireEffect_FM_M16A1"
+      FireEffectTag = "FireEffect_FM_M16"
       WeaponShootDataPropertyName = "WeaponShootData_0_1"
     ),
     DepictionOperator_WeaponInstantFireInfantry
@@ -24693,6 +24803,60 @@ TacticDepiction_NatGuard_M67_US_Ghost is TemplateInfantryDepictionFactoryGhost
   Selector = InfantrySelectorTactic_00_01
   Alternatives = TacticDepiction_NatGuard_M67_US_Alternatives
 )
+// *****************************[ NatGuard_old_US ]*********************************
+AllWeaponAlternatives_NatGuard_old_US is [
+  TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_M16A1 ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_2'] MeshDescriptor = $/GFX/DepictionResources/Modele_M60 ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_3'] MeshDescriptor = $/GFX/DepictionResources/Modele_M72A4 ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none'] ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_M72A4 ),
+]
+AllWeaponSubDepiction_NatGuard_old_US is TemplateAllSubWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_NatGuard_old_US
+  Operators = [
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_FM_M16A1"
+      WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_MMG_M60_7_62mm"
+      WeaponShootDataPropertyName = "WeaponShootData_0_2"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_RocketInf_M72_LAW_66mm"
+      WeaponShootDataPropertyName = "WeaponShootData_0_3"
+    ),
+  ]
+)
+AllWeaponSubDepictionBackpack_NatGuard_old_US is TemplateAllSubBackpackWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_NatGuard_old_US
+)
+TacticDepiction_NatGuard_old_US_Alternatives is [
+  TDepictionVisual( SelectorId = [LOD_High, '01'] MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_LAW_US ),
+  TDepictionVisual( SelectorId = [LOD_High, '02'] MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_LAW_US_02 ),
+  TDepictionVisual( SelectorId = [LOD_High, '03'] MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_LAW_US_03 ),
+  TDepictionVisual( SelectorId = [LOD_High, '04'] MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_LAW_US_04 ),
+  TDepictionVisual( SelectorId = [LOD_High, '05'] MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_LAW_US_05 ),
+  TDepictionVisual( SelectorId = [LOD_High, '06'] MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_LAW_US_06 ),
+  TDepictionVisual( SelectorId = [LOD_Low]  MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_LAW_US_LOW ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none']  ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_NatGuard_LAW_US ),
+]
+TacticDepiction_NatGuard_old_US_Soldier is TemplateInfantryDepictionFactoryTactic
+(
+  Selector = InfantrySelectorTactic_00_06
+  Alternatives = TacticDepiction_NatGuard_old_US_Alternatives
+  SubDepictions = [AllWeaponSubDepiction_NatGuard_old_US, AllWeaponSubDepictionBackpack_NatGuard_old_US]
+  Operators = [DepictionOperator_SkeletalAnimation2_Default( ConditionalTags = [ ('mmg', 'WeaponAlternative_2'), ('bazooka', 'WeaponAlternative_3') ] )]
+)
+TacticDepiction_NatGuard_old_US_Ghost is TemplateInfantryDepictionFactoryGhost
+(
+  Selector = InfantrySelectorTactic_00_06
+  Alternatives = TacticDepiction_NatGuard_old_US_Alternatives
+)
 // *****************************[ Naval_Engineers_CMD_POL ]*********************************
 AllWeaponAlternatives_Naval_Engineers_CMD_POL is [
   TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_AK74 ),
@@ -24788,7 +24952,7 @@ AllWeaponSubDepictionBackpack_Naval_Engineers_Flam_POL is TemplateAllSubBackpack
 )
 SubDepictionFuel_Naval_Engineers_Flam_POL is TemplateWeaponAccessorySubDepiction
 (
-  EnabledValue = 'WeaponAlternative_2'
+  EnabledValue = 'WeaponAlternative_4'
   MeshDescriptor = $/GFX/DepictionResources/Modele_LPO50_fuel
 )
 TacticDepiction_Naval_Engineers_Flam_POL_Alternatives is [
@@ -32186,6 +32350,65 @@ TacticDepiction_Rifles_HMG_US_Ghost is TemplateInfantryDepictionFactoryGhost
   Selector = InfantrySelectorTactic_00_10
   Alternatives = TacticDepiction_Rifles_HMG_US_Alternatives
 )
+// *****************************[ Rifles_Instructor_CUB ]*********************************
+AllWeaponAlternatives_Rifles_Instructor_CUB is [
+  TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_AKM ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_2'] MeshDescriptor = $/GFX/DepictionResources/Modele_RPK ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_3'] MeshDescriptor = $/GFX/DepictionResources/Modele_Dragunov ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_4'] MeshDescriptor = $/GFX/DepictionResources/Modele_RPG7V ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none'] ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_RPG7V ),
+]
+AllWeaponSubDepiction_Rifles_Instructor_CUB is TemplateAllSubWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_Rifles_Instructor_CUB
+  Operators = [
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_FM_AKM"
+      WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_SAW_RPK_7_62mm"
+      WeaponShootDataPropertyName = "WeaponShootData_0_2"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_Sniper_SVD_Dragunov"
+      WeaponShootDataPropertyName = "WeaponShootData_0_3"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_RocketInf_RPG7"
+      WeaponShootDataPropertyName = "WeaponShootData_0_4"
+    ),
+  ]
+)
+AllWeaponSubDepictionBackpack_Rifles_Instructor_CUB is TemplateAllSubBackpackWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_Rifles_Instructor_CUB
+)
+TacticDepiction_Rifles_Instructor_CUB_Alternatives is [
+  TDepictionVisual( SelectorId = [LOD_High, '01'] MeshDescriptor = $/GFX/DepictionResources/Modele_Barbudos_CUB ),
+  TDepictionVisual( SelectorId = [LOD_High, '02'] MeshDescriptor = $/GFX/DepictionResources/Modele_Barbudos_CUB_02 ),
+  TDepictionVisual( SelectorId = [LOD_High, '03'] MeshDescriptor = $/GFX/DepictionResources/Modele_Barbudos_CUB_03 ),
+  TDepictionVisual( SelectorId = [LOD_High, '04'] MeshDescriptor = $/GFX/DepictionResources/Modele_Barbudos_CUB_04 ),
+  TDepictionVisual( SelectorId = [LOD_High, '05'] MeshDescriptor = $/GFX/DepictionResources/Modele_Barbudos_CUB_05 ),
+  TDepictionVisual( SelectorId = [LOD_Low]  MeshDescriptor = $/GFX/DepictionResources/Modele_Barbudos_CUB_LOW ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none']  ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_Barbudos_CUB ),
+]
+TacticDepiction_Rifles_Instructor_CUB_Soldier is TemplateInfantryDepictionFactoryTactic
+(
+  Selector = InfantrySelectorTactic_01_05
+  Alternatives = TacticDepiction_Rifles_Instructor_CUB_Alternatives
+  SubDepictions = [AllWeaponSubDepiction_Rifles_Instructor_CUB, AllWeaponSubDepictionBackpack_Rifles_Instructor_CUB]
+  Operators = [DepictionOperator_SkeletalAnimation2_Default()]
+)
+TacticDepiction_Rifles_Instructor_CUB_Ghost is TemplateInfantryDepictionFactoryGhost
+(
+  Selector = InfantrySelectorTactic_01_05
+  Alternatives = TacticDepiction_Rifles_Instructor_CUB_Alternatives
+)
 // *****************************[ Rifles_LAW_DK ]*********************************
 AllWeaponAlternatives_Rifles_LAW_DK is [
   TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_Hovea ),
@@ -35621,7 +35844,8 @@ TacticDepiction_SAS_UK_Ghost is TemplateInfantryDepictionFactoryGhost
 AllWeaponAlternatives_SEK_RFA is [
   TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_MP5A3 ),
   TDepictionVisual( SelectorId = ['WeaponAlternative_2'] MeshDescriptor = $/GFX/DepictionResources/Modele_PSG1 ),
-  TMeshlessDepictionDescriptor( SelectorId = ['none'] ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_PSG1 ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_3'] MeshDescriptor = $/GFX/DepictionResources/Modele_MainNue ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none'] ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_MainNue ),
 ]
 AllWeaponSubDepiction_SEK_RFA is TemplateAllSubWeaponDepiction
 (
@@ -35636,6 +35860,11 @@ AllWeaponSubDepiction_SEK_RFA is TemplateAllSubWeaponDepiction
     (
       FireEffectTag = "FireEffect_Sniper_PSG1"
       WeaponShootDataPropertyName = "WeaponShootData_0_2"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_Grenade_Flashbang"
+      WeaponShootDataPropertyName = "WeaponShootData_0_3"
     ),
   ]
 )
@@ -35658,7 +35887,7 @@ TacticDepiction_SEK_RFA_Soldier is TemplateInfantryDepictionFactoryTactic
   Selector = InfantrySelectorTactic_00_06
   Alternatives = TacticDepiction_SEK_RFA_Alternatives
   SubDepictions = [AllWeaponSubDepiction_SEK_RFA, AllWeaponSubDepictionBackpack_SEK_RFA]
-  Operators = [DepictionOperator_SkeletalAnimation2_Default( ConditionalTags = [ ('smg', 'WeaponAlternative_1') ] )]
+  Operators = [DepictionOperator_SkeletalAnimation2_Default( ConditionalTags = [ ('smg', 'WeaponAlternative_1'), ('grenade', 'WeaponAlternative_3') ] )]
 )
 TacticDepiction_SEK_RFA_Ghost is TemplateInfantryDepictionFactoryGhost
 (
@@ -40921,6 +41150,55 @@ TacticDepiction_Security_Mobile_NL_Ghost is TemplateInfantryDepictionFactoryGhos
 (
   Selector = InfantrySelectorTactic_01_03
   Alternatives = TacticDepiction_Security_Mobile_NL_Alternatives
+)
+// *****************************[ Security_NG_US ]*********************************
+AllWeaponAlternatives_Security_NG_US is [
+  TDepictionVisual( SelectorId = ['WeaponAlternative_1'] MeshDescriptor = $/GFX/DepictionResources/Modele_M16A1 ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_2'] MeshDescriptor = $/GFX/DepictionResources/Modele_M60 ),
+  TDepictionVisual( SelectorId = ['WeaponAlternative_3'] MeshDescriptor = $/GFX/DepictionResources/Modele_M72A4 ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none'] ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_M72A4 ),
+]
+AllWeaponSubDepiction_Security_NG_US is TemplateAllSubWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_Security_NG_US
+  Operators = [
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_FM_M16A1"
+      WeaponShootDataPropertyName = "WeaponShootData_0_1"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_MMG_M60_7_62mm"
+      WeaponShootDataPropertyName = "WeaponShootData_0_2"
+    ),
+    DepictionOperator_WeaponInstantFireInfantry
+    (
+      FireEffectTag = "FireEffect_RocketInf_M72_LAW_66mm"
+      WeaponShootDataPropertyName = "WeaponShootData_0_3"
+    ),
+  ]
+)
+AllWeaponSubDepictionBackpack_Security_NG_US is TemplateAllSubBackpackWeaponDepiction
+(
+  Alternatives = AllWeaponAlternatives_Security_NG_US
+)
+TacticDepiction_Security_NG_US_Alternatives is [
+  TDepictionVisual( SelectorId = [LOD_High, '01'] MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_Engineers_US ),
+  TDepictionVisual( SelectorId = [LOD_Low]  MeshDescriptor = $/GFX/DepictionResources/Modele_NatGuard_Engineers_US_LOW ),
+  TMeshlessDepictionDescriptor( SelectorId = ['none']  ReferenceMeshForSkeleton = $/GFX/DepictionResources/Modele_NatGuard_Engineers_US ),
+]
+TacticDepiction_Security_NG_US_Soldier is TemplateInfantryDepictionFactoryTactic
+(
+  Selector = InfantrySelectorTactic_00_01
+  Alternatives = TacticDepiction_Security_NG_US_Alternatives
+  SubDepictions = [AllWeaponSubDepiction_Security_NG_US, AllWeaponSubDepictionBackpack_Security_NG_US]
+  Operators = [DepictionOperator_SkeletalAnimation2_Default( ConditionalTags = [ ('mmg', 'WeaponAlternative_2'), ('bazooka', 'WeaponAlternative_3') ] )]
+)
+TacticDepiction_Security_NG_US_Ghost is TemplateInfantryDepictionFactoryGhost
+(
+  Selector = InfantrySelectorTactic_00_01
+  Alternatives = TacticDepiction_Security_NG_US_Alternatives
 )
 // *****************************[ Security_NL ]*********************************
 AllWeaponAlternatives_Security_NL is [
@@ -48126,6 +48404,22 @@ unnamed TTransportedInfantryCatalogEntries
         ),
         TTransportedInfantryEntry
         (
+            Count = 5
+            Identifier = "HvyScout_Militia_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/Modele_Militia_CUB,
+                $/GFX/DepictionResources/Modele_Militia_CUB_02,
+                $/GFX/DepictionResources/Modele_Militia_CUB_03,
+                $/GFX/DepictionResources/Modele_Militia_CUB_04,
+                $/GFX/DepictionResources/Modele_Militia_CUB_05,
+            ]
+            UniqueCount = 1
+            UnitMimetic = TacticDepiction_HvyScout_Militia_CUB_Soldier
+            UnitMimeticGhost = TacticDepiction_HvyScout_Militia_CUB_Ghost
+        ),
+        TTransportedInfantryEntry
+        (
             Count = 3
             Identifier = "HvyScout_NG_Alaska_US"
             Meshes = 
@@ -49448,6 +49742,20 @@ unnamed TTransportedInfantryCatalogEntries
             UniqueCount = 1
             UnitMimetic = TacticDepiction_MANPAD_Strela_3_SOV_Soldier
             UnitMimeticGhost = TacticDepiction_MANPAD_Strela_3_SOV_Ghost
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 3
+            Identifier = "MININT_BEN_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/Modele_MININT_BEN_CUB,
+                $/GFX/DepictionResources/Modele_MININT_BEN_CUB_02,
+                $/GFX/DepictionResources/Modele_MININT_BEN_CUB_03,
+            ]
+            UniqueCount = 1
+            UnitMimetic = TacticDepiction_MININT_BEN_CUB_Soldier
+            UnitMimeticGhost = TacticDepiction_MININT_BEN_CUB_Ghost
         ),
         TTransportedInfantryEntry
         (
@@ -50929,6 +51237,23 @@ unnamed TTransportedInfantryCatalogEntries
             UniqueCount = 0
             UnitMimetic = TacticDepiction_NatGuard_M67_US_Soldier
             UnitMimeticGhost = TacticDepiction_NatGuard_M67_US_Ghost
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 6
+            Identifier = "NatGuard_old_US"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/Modele_NatGuard_LAW_US,
+                $/GFX/DepictionResources/Modele_NatGuard_LAW_US_02,
+                $/GFX/DepictionResources/Modele_NatGuard_LAW_US_03,
+                $/GFX/DepictionResources/Modele_NatGuard_LAW_US_04,
+                $/GFX/DepictionResources/Modele_NatGuard_LAW_US_05,
+                $/GFX/DepictionResources/Modele_NatGuard_LAW_US_06,
+            ]
+            UniqueCount = 0
+            UnitMimetic = TacticDepiction_NatGuard_old_US_Soldier
+            UnitMimeticGhost = TacticDepiction_NatGuard_old_US_Ghost
         ),
         TTransportedInfantryEntry
         (
@@ -52978,6 +53303,22 @@ unnamed TTransportedInfantryCatalogEntries
             UniqueCount = 0
             UnitMimetic = TacticDepiction_Rifles_HMG_US_Soldier
             UnitMimeticGhost = TacticDepiction_Rifles_HMG_US_Ghost
+        ),
+        TTransportedInfantryEntry
+        (
+            Count = 5
+            Identifier = "Rifles_Instructor_CUB"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/Modele_Barbudos_CUB,
+                $/GFX/DepictionResources/Modele_Barbudos_CUB_02,
+                $/GFX/DepictionResources/Modele_Barbudos_CUB_03,
+                $/GFX/DepictionResources/Modele_Barbudos_CUB_04,
+                $/GFX/DepictionResources/Modele_Barbudos_CUB_05,
+            ]
+            UniqueCount = 1
+            UnitMimetic = TacticDepiction_Rifles_Instructor_CUB_Soldier
+            UnitMimeticGhost = TacticDepiction_Rifles_Instructor_CUB_Ghost
         ),
         TTransportedInfantryEntry
         (
@@ -55404,6 +55745,18 @@ unnamed TTransportedInfantryCatalogEntries
         ),
         TTransportedInfantryEntry
         (
+            Count = 1
+            Identifier = "Security_NG_US"
+            Meshes = 
+            [
+                $/GFX/DepictionResources/Modele_NatGuard_Engineers_US,
+            ]
+            UniqueCount = 0
+            UnitMimetic = TacticDepiction_Security_NG_US_Soldier
+            UnitMimeticGhost = TacticDepiction_Security_NG_US_Ghost
+        ),
+        TTransportedInfantryEntry
+        (
             Count = 5
             Identifier = "Security_NL"
             Meshes = 
@@ -56330,7 +56683,6 @@ unnamed TUnitMimeticRegistration
         ('squad_Airmobile_MILAN_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Airmobile_Mot_CMD_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Airmobile_Mot_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
-        ('squad_Airmobile_TA_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Airmobile_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Alfa_Group_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Avispas_Negras_reco_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
@@ -56338,7 +56690,6 @@ unnamed TUnitMimeticRegistration
         ('squad_BGS_hvy_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Barbudos_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_BorderGuard_CMD_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_BorderGuard_Scout_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_BorderGuard_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_ChasseurArdennais_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_ChasseurArdennais_CMD_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -56348,19 +56699,15 @@ unnamed TUnitMimeticRegistration
         ('squad_Commando_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Commando_Scout_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Commandos_Air_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Commandos_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Commandos_CMD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Commandos_COL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Commandos_CRAP_Para_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Commandos_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Commandos_Legion_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Commandos_Marine_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
-        ('squad_Commandos_Marine_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Commandos_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Commandos_Para_CMD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Commandos_Para_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
-        ('squad_Commandos_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Conscrits_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_DShV_Afgantsy_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_DShV_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_DShV_HMG_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
@@ -56368,7 +56715,6 @@ unnamed TUnitMimeticRegistration
         ('squad_DShV_Metis_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_DShV_RPG16_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_DShV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Deckungsgruppe_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_DeltaForce_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_EPIGN_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Engineer_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
@@ -56384,11 +56730,8 @@ unnamed TUnitMimeticRegistration
         ('squad_Engineers_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Engineers_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Engineers_CMD_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Engineers_CMD_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Engineers_CMD_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
-        ('squad_Engineers_CMD_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Engineers_CMD_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Engineers_CMD_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Engineers_CMD_DShV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_CMD_ESP', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Engineers_CMD_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
@@ -56400,29 +56743,20 @@ unnamed TUnitMimeticRegistration
         ('squad_Engineers_CMD_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_CMD_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Engineers_CMD_VDV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Engineers_CMD_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Engineers_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Engineers_CarlG_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
-        ('squad_Engineers_CarlG_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Engineers_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Engineers_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Engineers_DShV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Engineers_ESP', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Engineers_Flam_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Engineers_Flam_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Engineers_Flam_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Engineers_Flam_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Engineers_Flam_DShV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Engineers_Flam_Naval_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_Flam_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Engineers_Flam_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Engineers_Flam_Reserve_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_Flam_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_Flam_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Engineers_Flam_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_Flam_VDV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Engineers_Flam_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Engineers_Flash_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Engineers_Geb_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Engineers_M4_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
@@ -56433,37 +56767,26 @@ unnamed TUnitMimeticRegistration
         ('squad_Engineers_Naval_CMD_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Engineers_Naval_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Engineers_Naval_Flam_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Engineers_Naval_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_Naval_Scout_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Engineers_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
-        ('squad_Engineers_Partisan_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Engineers_Reserve_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Engineers_Reserve_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Engineers_Reserve_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Engineers_Reserve_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Engineers_Reserve_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Engineers_Scout_Jouk_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_Scout_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Engineers_Scout_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Engineers_Scout_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_Scout_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Engineers_Scout_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_TA_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Engineers_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Engineers_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Engineers_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Engineers_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Engineers_USMCR_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Engineers_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Engineers_VDV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Engineers_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Engineers_paras_CMD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Engineers_paras_Flam_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Engineers_paras_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Escorte_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_FAST_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Fallschirm_B1_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Fallschirm_Engineers_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Fallschirm_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
@@ -56479,21 +56802,10 @@ unnamed TUnitMimeticRegistration
         ('squad_Fallschirmjager_Scout_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Feldgendarmerie_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Fernspaher_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_FireSupport_Naval_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_FireSupport_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_FireSupport_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_ForceRecon_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Frogmen_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_GIGN_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_GardeRep_CMD_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_GardeRep_DMR_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_GardeRep_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Gebirgsjager_CMD_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Gebirgsjager_Hvy_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Gebirgsjager_JagdKdo_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Gebirgsjager_PzF3_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Gebirgsjager_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Gebirgsjager_Scout_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Gendarmerie_Air_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Gendarmerie_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Gendarmerie_Mobile_CMD_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -56507,26 +56819,16 @@ unnamed TUnitMimeticRegistration
         ('squad_Grenzer_Flam_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Grenzer_Mot_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Groupe_AT_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Groupe_AT_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Groupe_AT_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Groupe_AT_Legion_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Groupe_AT_Light_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Groupe_AT_MVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Groupe_AT_Marines_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Groupe_AT_Mountaineers_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Groupe_AT_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Groupe_AT_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Groupe_AT_Para_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
-        ('squad_Groupe_AT_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Groupe_AT_Reserve_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Groupe_AT_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Groupe_AT_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Groupe_AT_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Groupe_AT_USMCR_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Groupe_AT_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Groupe_AT_Wach_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Groupe_AT_para_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Groupe_AT_para_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Guards_CMD_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Guards_CarlG_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Guards_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
@@ -56537,37 +56839,23 @@ unnamed TUnitMimeticRegistration
         ('squad_Gun_Group_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Gvardeitsy_BTR_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Gvardeitsy_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Gvardeitsy_HMG_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Gvardeitsy_Metis_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Gvardeitsy_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Gvardeitsy_SVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_HeimatschutzJager_CMD_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_HeimatschutzJager_PzF_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_HeimatschutzJager_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Hochgebirgjager_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Hussards_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Hussards_para_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_HvyScout_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_HvyScout_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_HvyScout_COL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_HvyScout_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_HvyScout_Cavalry_ESP', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_HvyScout_Cuba_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_HvyScout_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_HvyScout_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_HvyScout_DShV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_HvyScout_ESP', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_HvyScout_NG_Alaska_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_HvyScout_NG_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_HvyScout_NG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_HvyScout_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_HvyScout_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_HvyScout_Reserve_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_HvyScout_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_HvyScout_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_HvyScout_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_HvyScout_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Instructor_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Jaeger_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Jager_Aufk_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Jager_CMD_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
@@ -56576,8 +56864,6 @@ unnamed TUnitMimeticRegistration
         ('squad_Jager_noAT_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_KGB_BorderGuard_Aero_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_KGB_BorderGuard_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_KGB_BorderGuard_LRRP_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_KGB_BorderGuard_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_KSK18_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_KSM_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_KdA_CMD_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
@@ -56585,7 +56871,6 @@ unnamed TUnitMimeticRegistration
         ('squad_LRRP_Aero_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_LRRP_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_LRRP_CEWI_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_LRRP_COLT_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_LRRP_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_LRRP_FOLT_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_LRRP_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -56606,12 +56891,9 @@ unnamed TUnitMimeticRegistration
         ('squad_Luftsturmjager_Metis_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MANPAD_Blowpipe_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_MANPAD_Blowpipe_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
-        ('squad_MANPAD_Igla_Cuba_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_MANPAD_Igla_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MANPAD_Igla_DShV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MANPAD_Igla_Gvardeitsy_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_MANPAD_Igla_Naval_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_MANPAD_Igla_Naval_VDV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MANPAD_Igla_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MANPAD_Igla_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MANPAD_Igla_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
@@ -56625,33 +56907,23 @@ unnamed TUnitMimeticRegistration
         ('squad_MANPAD_Mistral_Legion_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_MANPAD_Mistral_para_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_MANPAD_Mistral_para_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_MANPAD_RBS70_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_MANPAD_Redeye_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_MANPAD_Redeye_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MANPAD_Redeye_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MANPAD_Stinger_C_Aero_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_MANPAD_Stinger_C_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_MANPAD_Stinger_C_Marine_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_MANPAD_Stinger_C_Mountaineers_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_MANPAD_Stinger_C_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_MANPAD_Stinger_C_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_MANPAD_Stinger_C_USMCR_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_MANPAD_Stinger_C_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_MANPAD_Stinger_C_para_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_MANPAD_Stinger_NG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_MANPAD_Strela_2M_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_MANPAD_Strela_2M_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MANPAD_Strela_2M_FJ_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_MANPAD_Strela_2M_Naval_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_MANPAD_Strela_2M_Naval_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_MANPAD_Strela_2M_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_MANPAD_Strela_2M_Para_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_MANPAD_Strela_2M_Para_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_MANPAD_Strela_2M_Reserve_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MANPAD_Strela_2M_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MANPAD_Strela_3_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
+        ('squad_MININT_BEN_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_MP_AT_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_MP_Air_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_MP_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_MP_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_MP_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
@@ -56677,33 +56949,22 @@ unnamed TUnitMimeticRegistration
         ('squad_Marine_Scout_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Marines_CMD_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Marines_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Mech_Rifles_AT4_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Mech_Rifles_AT_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Mech_Rifles_CMD_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Mech_Rifles_CMD_COL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Mech_Rifles_CMD_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Mech_Rifles_CMD_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Mech_Rifles_CMD_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Mech_Rifles_COL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Mech_Rifles_Carl_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Mech_Rifles_Dragon_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Mech_Rifles_LAW_COL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Mech_Rifles_M72_LAW_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Mech_Rifles_MG_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Mech_Rifles_RPG18_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Mech_Rifles_RPG7_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Mech_Rifles_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Militia_CMD_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Militia_CMD_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Militia_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Militia_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Militia_MAG_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Militia_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Militsiya_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Militsiya_Reserve_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Militsiya_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_BTR_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_MotRifles_BTR_MVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_BTR_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_BTR_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_CMD_Cuba_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
@@ -56711,38 +56972,25 @@ unnamed TUnitMimeticRegistration
         ('squad_MotRifles_CMD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_MotRifles_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_CMD_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_MotRifles_CMD_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_Cuba_RPG22_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_MotRifles_Cuba_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_MotRifles_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MotRifles_HMG_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MotRifles_HMG_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_MotRifles_HMG_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_MotRifles_Instructor_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_MVD_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_MVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_Metis_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MotRifles_Metis_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_MotRifles_Metis_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_MotRifles_Naval_CMD_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_MotRifles_Naval_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MotRifles_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_MotRifles_RPG22_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_RPG27_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_MotRifles_RPG7VS_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_RPG7_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_SVD_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_MotRifles_SVD_MVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotRifles_SVD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_MotRifles_Strela_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_MotRifles_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_MotRifles_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_MotSchutzen_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Mountaineers_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Mountaineers_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Mountaineers_LAW_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Mountaineers_Scout_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_NatGuard_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_NatGuard_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_NatGuard_Engineers_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
@@ -56756,22 +57004,11 @@ unnamed TUnitMimeticRegistration
         ('squad_Naval_Engineers_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Naval_Rifle_CMD_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Naval_Rifle_CMD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
-        ('squad_Naval_Rifle_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Naval_Rifle_CMD_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Naval_Rifle_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Naval_Rifle_Hvy_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Naval_Rifle_IFV_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Naval_Rifle_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
-        ('squad_Naval_Rifle_RPG22_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Naval_Rifle_Reserve_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Naval_Rifle_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Naval_Rifle_SVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Naval_Rifle_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Naval_VDV_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Naval_VDV_Reserve_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Naval_VDV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Navy_SEAL_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Navy_SEAL_reco_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_OMON_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Panzergrenadier_APC_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Panzergrenadier_CMD_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
@@ -56781,7 +57018,6 @@ unnamed TUnitMimeticRegistration
         ('squad_ParaCmdo_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_ParaCmdo_CMD_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_ParaCmdo_Pionier_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_ParaCmdo_reserve_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Para_CMD_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Para_CMD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Para_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -56795,7 +57031,6 @@ unnamed TUnitMimeticRegistration
         ('squad_Para_Sapeurs_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Para_Sapeurs_Flam_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Para_Security_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
-        ('squad_Paratroopers_CMD_COL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Paratroopers_CMD_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Paratroopers_CMD_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Paratroopers_COL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
@@ -56806,54 +57041,40 @@ unnamed TUnitMimeticRegistration
         ('squad_Paratroopers_TA_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Paratroopers_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Paratroopers_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Partisan_HMG_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Partisan_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Pathfinder_NG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Pathfinders_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Pioneer_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Provincial_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Provincial_CMD_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_PzGrenadier_Instructor_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_PzGrenadier_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_RMP_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Ranger_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Ranger_Stinger_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Ranger_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Ranger_tuto_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rangers_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Reserve_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Reserve_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Reserve_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Reserve_CMD_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Reserve_CMD_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Reserve_CMD_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Reserve_CMD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Reserve_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Reserve_CMD_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Reserve_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Reserve_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Reserve_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Reserve_HMG_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Reserve_HMG_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Reserve_Hvy_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Reserve_IFV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Reserve_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Reserve_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Reserve_Polizei_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Reserve_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Reserve_SVD_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
-        ('squad_Reserve_SVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Reserve_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Reserviste_CMD_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Reserviste_DMR_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Reserviste_FAMAS_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Reserviste_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_APILAS_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Rifles_AT4_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Rifles_AT_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_AT_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Rifles_Aero_CMD_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Rifles_Aero_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_BMR_CMD_ESP', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_BMR_ESP', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -56879,11 +57100,9 @@ unnamed TUnitMimeticRegistration
         ('squad_Rifles_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_Gurkhas_CMD_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Rifles_Gurkhas_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
-        ('squad_Rifles_HMG_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Rifles_HMG_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Rifles_HMG_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Rifles_HMG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_LAW_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Rifles_LAW_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_Legion_APILAS_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_Legion_CMD_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -56911,28 +57130,16 @@ unnamed TUnitMimeticRegistration
         ('squad_Rifles_RIMa_APILAS_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_RIMa_CMD_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_RIMa_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Rifles_RIMa_Instructor_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Rifles_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Rifles_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Rifles_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMCR_AT4_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMCR_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMCR_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMCR_HMG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMCR_LAW_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMC_AT4_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_USMC_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMC_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMC_HMG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_USMC_LAW_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Rifles_half_AT4_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_half_CMD_NG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_half_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_half_Cav_AT4_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_half_Cav_CMD_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_half_Cav_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Rifles_half_Cav_LAW_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_half_Dragon_NG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_half_Dragon_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Rifles_half_LAW_NG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
@@ -56943,8 +57150,6 @@ unnamed TUnitMimeticRegistration
         ('squad_SAS_Sniper_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_SAS_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_SEK_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_SEP_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Sapeurs_Aero_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Sapeurs_CMD_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Sapeurs_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Sapeurs_Flam_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -56953,7 +57158,6 @@ unnamed TUnitMimeticRegistration
         ('squad_Sapeurs_Legion_Flam_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Sapeurs_Rhin_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Scout_AT_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Scout_AT_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Scout_AT_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Scout_AT_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Scout_Aero_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -56963,8 +57167,6 @@ unnamed TUnitMimeticRegistration
         ('squad_Scout_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Scout_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Scout_COL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Scout_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Scout_Cav_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Scout_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Scout_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
         ('squad_Scout_DShV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
@@ -56972,30 +57174,20 @@ unnamed TUnitMimeticRegistration
         ('squad_Scout_FJ_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Scout_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Scout_GSR_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
-        ('squad_Scout_GSR_NG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Scout_GSR_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Scout_Heimat_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Scout_KdA_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Scout_LAI_USMCR_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Scout_LAI_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Scout_LRRP_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Scout_LRRP_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Scout_LRRP_Para_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Scout_LRRP_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_LRRP_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Scout_LRRP_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Scout_LUX', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_FR)),
         ('squad_Scout_Legion_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
-        ('squad_Scout_Light_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Scout_MVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_Militia_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Scout_Motorized_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Scout_NG_Alaska_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Scout_NG_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Scout_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Scout_Naval_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Scout_Naval_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Scout_Naval_VDV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Scout_ParaCmdo_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Scout_ParaCmdo_Mech_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
@@ -57005,39 +57197,28 @@ unnamed TUnitMimeticRegistration
         ('squad_Scout_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Scout_RIMa_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Scout_Reserve_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Scout_Reserve_DK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Scout_Reserve_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Scout_Reserviste_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Scout_SF_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Scout_SF_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Scout_SIGINT_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Scout_SIGINT_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_SIGINT_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_SpetsnazGRU_Stinger_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Scout_Spetsnaz_Naval_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_Spetsnaz_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_Spetsnaz_VDV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_TA_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Scout_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Scout_TTsko_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
-        ('squad_Scout_URSN_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Scout_USMCR_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
-        ('squad_Scout_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),
         ('squad_Scout_VDV_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Scout_Vysadkari_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Scout_Wach_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Scout_crew_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Scout_para_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Scout_para_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Scout_para_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Security_CMD_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
-        ('squad_Security_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Security_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Security_Heimat_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Security_MVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Security_Marine_RFA', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
         ('squad_Security_Mobile_NL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_NL)),
@@ -57049,9 +57230,6 @@ unnamed TUnitMimeticRegistration
         ('squad_Security_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Security_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
         ('squad_Security_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_UK)),
-        ('squad_Security_VPB_DDR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_GER)),
-        ('squad_Sniper_AMR_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Sniper_BRZ', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Sniper_CAN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_UK)),
         ('squad_Sniper_CIA_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_FR)),
         ('squad_Sniper_ESP', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_UK)),
@@ -57063,8 +57241,6 @@ unnamed TUnitMimeticRegistration
         ('squad_Sniper_Legion_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_FR)),
         ('squad_Sniper_M82_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_US)),
         ('squad_Sniper_MVD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Sniper_Militia_CUB', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
-        ('squad_Sniper_Mountaineers_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_US)),
         ('squad_Sniper_NG_Alaska_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_US)),
         ('squad_Sniper_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Sniper_RIMa_FR', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_FR)),
@@ -57072,13 +57248,10 @@ unnamed TUnitMimeticRegistration
         ('squad_Sniper_TCH', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_SOVIET)),
         ('squad_Sniper_UK', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_UK)),
         ('squad_Sniper_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_US)),
-        ('squad_Sniper_USMCR_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_US)),
         ('squad_Sniper_USMC_US', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_Crew_US)),
-        ('squad_Sniper_VEN', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SPAIN)),
         ('squad_Sniper_paras_POL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_POL)),
         ('squad_Spetsnaz_CMD_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Spetsnaz_FireSupport_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
-        ('squad_Spetsnaz_Naval_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Spetsnaz_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_Spetsnaz_Vympel_SOV', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_SOVIET)),
         ('squad_StayBehind_BEL', TemplateInfantryDepictionSquad( SoundOperator = $/GFX/Sound/DepictionOperator_MovementSound_SM_Infanterie_US)),

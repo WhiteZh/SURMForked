@@ -713,7 +713,7 @@ MatrixCostName_TCH_2_MSD_multi is MAP
     (Factory/Logistic, [1, 1, 1, 2, 2, 3, 3]),
     (Factory/Planes, [1, 1, 2, 3, 3, 3]),
     (Factory/Recons, [1, 1, 1, 1, 2, 3, 3, 3]),
-    (Factory/Tanks, [1, 1, 2, 3, 3, 3]),
+    (Factory/Tanks, [1, 1, 1, 1, 2, 3, 3, 3]),
 ]
 
 MatrixCostName_TCH_303_Tank_multi is MAP
@@ -846,6 +846,19 @@ MatrixCostName_US_24th_Inf_multi is MAP
     (Factory/Defense,     [0,] ),//55cases 107pts...Coef 1,95
 ]
 
+MatrixCostName_US_26th_Inf_multi is MAP
+[
+    (Factory/Art, [1, 1, 2, 3, 3]),
+    (Factory/DCA, [1, 1, 1, 2, 3, 3, 3]),
+    (Factory/Defense, [0]),
+    (Factory/Helis, [1, 2, 3]),
+    (Factory/Infantry, [1, 1, 1, 1, 1, 1, 1, 1, 2, 3]),
+    (Factory/Logistic, [1, 1, 1, 1, 2, 3, 3, 3]),
+    (Factory/Planes, [1, 1, 1, 2, 2, 3, 3]),
+    (Factory/Recons, [1, 1, 2, 3, 3]),
+    (Factory/Tanks, [1, 1, 1, 1, 2, 2, 3, 3]),
+]
+
 MatrixCostName_US_2nd_Marine_multi is MAP
 [
     (Factory/Art, [1, 1, 2, 3, 3, 3]),
@@ -975,6 +988,19 @@ MatrixCostName_CUB_1a_Division_Tankes_multi is MAP
     (Factory/Planes, [1, 1, 1, 2, 3, 3, 3]),
     (Factory/Recons, [1, 1, 2, 2, 3, 3, 3]),
     (Factory/Tanks, [1, 1, 1, 1, 1, 1, 1, 2, 2, 3]),
+]
+
+MatrixCostName_CUB_MTT_multi is MAP
+[
+    (Factory/Art, [1, 1, 1, 2, 3, 3, 3]),
+    (Factory/DCA, [1, 1, 1, 2, 3, 3, 3]),
+    (Factory/Defense, [0, 0, 0, 0]),
+    (Factory/Helis, [1, 2]),
+    (Factory/Infantry, [1, 1, 1, 1, 1, 1, 1, 1, 1, 2]),
+    (Factory/Logistic, [1, 1, 1, 1, 2, 3]),
+    (Factory/Planes, [1, 1, 1, 2, 2, 3, 3, 3]),
+    (Factory/Recons, [1, 1, 1, 2, 3, 3]),
+    (Factory/Tanks, [1, 1, 1, 1, 2, 3, 3, 3]),
 ]
 MatrixCostName_US_4th_Marine_multi is MAP
 [

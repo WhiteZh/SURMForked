@@ -14764,6 +14764,13 @@ Descriptor_Deck_Pack_81mm_mortar_Guards_UK_LandRover_UK_1_1 is DeckPackDescripto
     Number = 1
 )
 
+Descriptor_Deck_Pack_81mm_mortar_NG_US_M151_MUTT_trans_US_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_M151_MUTT_trans_US
+    Unit = $/GFX/Unit/Descriptor_Unit_81mm_mortar_NG_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_81mm_mortar_Para_UK_Supacat_ATMP_UK_1_10 is DeckPackDescriptor
 (
     Xp = 1
@@ -14896,6 +14903,13 @@ Descriptor_Deck_Pack_A7D_Corsair_II_US_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_A7D_Corsair_II_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_A7E_Corsair_II_LGB_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_A7E_Corsair_II_LGB_US
     Number = 1
 )
 
@@ -15658,6 +15672,13 @@ Descriptor_Deck_Pack_ATteam_ITOW_DK_LandRover_DK_0_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_ATteam_ITOW_NG_US_M151_MUTT_trans_US_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_M151_MUTT_trans_US
+    Unit = $/GFX/Unit/Descriptor_Unit_ATteam_ITOW_NG_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_ATteam_ITOW_NG_US_M151_MUTT_trans_US_1_1 is DeckPackDescriptor
 (
     Xp = 1
@@ -15768,6 +15789,13 @@ Descriptor_Deck_Pack_ATteam_Konkurs_TTsko_SOV_UAZ_469_SOV_0_1 is DeckPackDescrip
 (
     Transport = $/GFX/Unit/Descriptor_Unit_UAZ_469_SOV
     Unit = $/GFX/Unit/Descriptor_Unit_ATteam_Konkurs_TTsko_SOV
+    Number = 1
+)
+
+Descriptor_Deck_Pack_ATteam_Malyutka_CUB_GAZ_69_CUB_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_69_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_ATteam_Malyutka_CUB
     Number = 1
 )
 
@@ -16155,6 +16183,14 @@ Descriptor_Deck_Pack_ATteam_RCL_SPG9_VDV_SOV_LUAZ_967M_SOV_1_1 is DeckPackDescri
     Xp = 1
     Transport = $/GFX/Unit/Descriptor_Unit_LUAZ_967M_SOV
     Unit = $/GFX/Unit/Descriptor_Unit_ATteam_RCL_SPG9_VDV_SOV
+    Number = 1
+)
+
+Descriptor_Deck_Pack_ATteam_RPG29_MININT_CUB_GAZ_69_MP_CUB_2_1 is DeckPackDescriptor
+(
+    Xp = 2
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_69_MP_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_ATteam_RPG29_MININT_CUB
     Number = 1
 )
 
@@ -16758,6 +16794,12 @@ Descriptor_Deck_Pack_BM14M_SOV_0_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_BM14_17M_CUB_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_BM14_17M_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_BM21V_GradV_SOV_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_BM21V_GradV_SOV
@@ -17049,6 +17091,12 @@ Descriptor_Deck_Pack_BMR_PM_81_ESP_0_1 is DeckPackDescriptor
 Descriptor_Deck_Pack_BRDM_1_PSNR1_POL_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_BRDM_1_PSNR1_POL
+    Number = 1
+)
+
+Descriptor_Deck_Pack_BRDM_1_Shmel_CUB_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_BRDM_1_Shmel_CUB
     Number = 1
 )
 
@@ -17346,6 +17394,13 @@ Descriptor_Deck_Pack_BRM_1_SOV_2_999 is DeckPackDescriptor
 Descriptor_Deck_Pack_BTR_40A_SOV_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_BTR_40A_SOV
+    Number = 1
+)
+
+Descriptor_Deck_Pack_BTR_50_CMD_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_BTR_50_CMD_CUB
     Number = 1
 )
 
@@ -18428,6 +18483,14 @@ Descriptor_Deck_Pack_DCA_ZU_23_2_DDR_UAZ_469_trans_DDR_0_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_DCA_ZU_23_2_Naval_CUB_GAZ_69_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_69_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_DCA_ZU_23_2_Naval_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_DCA_ZU_23_2_Naval_SOV_ZIL_131_Naval_SOV_1_1 is DeckPackDescriptor
 (
     Xp = 1
@@ -18598,6 +18661,19 @@ Descriptor_Deck_Pack_DeltaForce_US_M998_Humvee_Delta_US_2_1 is DeckPackDescripto
     Xp = 2
     Transport = $/GFX/Unit/Descriptor_Unit_M998_Humvee_Delta_US
     Unit = $/GFX/Unit/Descriptor_Unit_DeltaForce_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Dnepr_MV650M_SideCar_AGS_CUB_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_Dnepr_MV650M_SideCar_AGS_CUB
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Dnepr_MV650M_SideCar_CMD_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_Dnepr_MV650M_SideCar_CMD_CUB
     Number = 1
 )
 
@@ -19347,6 +19423,13 @@ Descriptor_Deck_Pack_F104G_Starfighter_Marine_RFA_1_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_F106_DeltaDart_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_F106_DeltaDart_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_F111E_Aardvark_CBU_US_1_1 is DeckPackDescriptor
 (
     Xp = 1
@@ -19470,6 +19553,13 @@ Descriptor_Deck_Pack_F16A_AA_NL_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_F16A_AA_NL
+    Number = 1
+)
+
+Descriptor_Deck_Pack_F16A_AA_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_F16A_AA_US
     Number = 1
 )
 
@@ -19792,6 +19882,13 @@ Descriptor_Deck_Pack_FAV_TOW_US_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_FAV_TOW_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_FB111A_HE1_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_FB111A_HE1_US
     Number = 1
 )
 
@@ -20330,6 +20427,12 @@ Descriptor_Deck_Pack_Frogmen_DK_Lynx_Mk80_trans_DK_3_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_Frontera_MLRS_CUB_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_Frontera_MLRS_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_GAZ_53_supply_SOV_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_GAZ_53_supply_SOV
@@ -20382,6 +20485,12 @@ Descriptor_Deck_Pack_GIGN_FR_Super_Puma_FR_2_1 is DeckPackDescriptor
     Xp = 2
     Transport = $/GFX/Unit/Descriptor_Unit_Super_Puma_FR
     Unit = $/GFX/Unit/Descriptor_Unit_GIGN_FR
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Gama_Goat_supply_US_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_Gama_Goat_supply_US
     Number = 1
 )
 
@@ -20662,6 +20771,14 @@ Descriptor_Deck_Pack_GreenBerets_ODA_US_MH47D_Super_Chinook_US_2_1 is DeckPackDe
     Xp = 2
     Transport = $/GFX/Unit/Descriptor_Unit_MH47D_Super_Chinook_US
     Unit = $/GFX/Unit/Descriptor_Unit_GreenBerets_ODA_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_GreenBerets_US_M998_Humvee_US_2_1 is DeckPackDescriptor
+(
+    Xp = 2
+    Transport = $/GFX/Unit/Descriptor_Unit_M998_Humvee_US
+    Unit = $/GFX/Unit/Descriptor_Unit_GreenBerets_US
     Number = 1
 )
 
@@ -21088,6 +21205,13 @@ Descriptor_Deck_Pack_HMGteam_UKvz59_TCH_UAZ_469_trans_TCH_2_999 is DeckPackDescr
     Number = 999
 )
 
+Descriptor_Deck_Pack_HMGteam_ZGU1_CUB_Isuzu_Pickup_CUB_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_Isuzu_Pickup_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_HMGteam_ZGU1_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_HS30_Panzermorser_120mm_RFA_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_HS30_Panzermorser_120mm_RFA
@@ -21457,6 +21581,14 @@ Descriptor_Deck_Pack_Howz_M30_122mm_TCH_Praga_V3S_TCH_1_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_Howz_M31_122mm_CUB_KrAZ_255B_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_KrAZ_255B_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Howz_M31_122mm_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_Howz_M46_130mm_DDR_MTLB_trans_DDR_0_1 is DeckPackDescriptor
 (
     Transport = $/GFX/Unit/Descriptor_Unit_MTLB_trans_DDR
@@ -21596,6 +21728,13 @@ Descriptor_Deck_Pack_HvyScout_DShV_SOV_BMP_2D_reco_SOV_1_1 is DeckPackDescriptor
     Xp = 1
     Transport = $/GFX/Unit/Descriptor_Unit_BMP_2D_reco_SOV
     Unit = $/GFX/Unit/Descriptor_Unit_HvyScout_DShV_SOV
+    Number = 1
+)
+
+Descriptor_Deck_Pack_HvyScout_Militia_CUB_GAZ_53_trans_CUB_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_53_trans_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_HvyScout_Militia_CUB
     Number = 1
 )
 
@@ -22177,6 +22316,19 @@ Descriptor_Deck_Pack_KdA_DDR_SPW_152K_DDR_0_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_Kfir_C1P_US_3_1 is DeckPackDescriptor
+(
+    Xp = 3
+    Unit = $/GFX/Unit/Descriptor_Unit_Kfir_C1P_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_KrAZ_255B_supply_CUB_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_KrAZ_255B_supply_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_KrAZ_255B_supply_DDR_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_KrAZ_255B_supply_DDR
@@ -22275,6 +22427,13 @@ Descriptor_Deck_Pack_L39ZO_TCH_2_1 is DeckPackDescriptor
 (
     Xp = 2
     Unit = $/GFX/Unit/Descriptor_Unit_L39ZO_TCH
+    Number = 1
+)
+
+Descriptor_Deck_Pack_L39_CLU_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_L39_CLU_CUB
     Number = 1
 )
 
@@ -23284,6 +23443,12 @@ Descriptor_Deck_Pack_M113A1_TUA_CAN_1_999 is DeckPackDescriptor
     Number = 999
 )
 
+Descriptor_Deck_Pack_M113A1_reco_NG_US_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_M113A1_reco_NG_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_M113A2_TOW_US_1_1 is DeckPackDescriptor
 (
     Xp = 1
@@ -23395,6 +23560,12 @@ Descriptor_Deck_Pack_M113_Lynx_CAN_1_999 is DeckPackDescriptor
 Descriptor_Deck_Pack_M113_PzMorser_RFA_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_M113_PzMorser_RFA
+    Number = 1
+)
+
+Descriptor_Deck_Pack_M116_Husky_supply_US_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_M116_Husky_supply_US
     Number = 1
 )
 
@@ -23676,6 +23847,12 @@ Descriptor_Deck_Pack_M201_RASURA_FR_0_1 is DeckPackDescriptor
 Descriptor_Deck_Pack_M201_RCL_FR_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_M201_RCL_FR
+    Number = 1
+)
+
+Descriptor_Deck_Pack_M247_SergeantYork_US_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_M247_SergeantYork_US
     Number = 1
 )
 
@@ -23965,6 +24142,13 @@ Descriptor_Deck_Pack_M48A2GA2_RFA_2_999 is DeckPackDescriptor
     Number = 999
 )
 
+Descriptor_Deck_Pack_M48A5E1_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_M48A5E1_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_M48A5E_ESP_1_1 is DeckPackDescriptor
 (
     Xp = 1
@@ -23972,10 +24156,23 @@ Descriptor_Deck_Pack_M48A5E_ESP_1_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_M48A5_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_M48A5_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_M48A5_reco_NG_US_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_M48A5_reco_NG_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_M48_Chaparral_MIM72F_NG_US_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_M48_Chaparral_MIM72F_NG_US
     Number = 1
 )
 
@@ -24010,6 +24207,12 @@ Descriptor_Deck_Pack_M48_Chaparral_MIM72F_US_2_999 is DeckPackDescriptor
     Xp = 2
     Unit = $/GFX/Unit/Descriptor_Unit_M48_Chaparral_MIM72F_US
     Number = 999
+)
+
+Descriptor_Deck_Pack_M520_Goer_supply_US_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_M520_Goer_supply_US
+    Number = 1
 )
 
 Descriptor_Deck_Pack_M53_59_Praga_TCH_0_1 is DeckPackDescriptor
@@ -24117,6 +24320,13 @@ Descriptor_Deck_Pack_M577_US_0_999 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_M577_US
     Number = 999
+)
+
+Descriptor_Deck_Pack_M577_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_M577_US
+    Number = 1
 )
 
 Descriptor_Deck_Pack_M577_US_1_100 is DeckPackDescriptor
@@ -24250,10 +24460,22 @@ Descriptor_Deck_Pack_M60A3_Patton_US_2_999 is DeckPackDescriptor
     Number = 999
 )
 
+Descriptor_Deck_Pack_M60A3_Patton_reco_NG_US_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_M60A3_Patton_reco_NG_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_M728A1_CEV_US_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_M728A1_CEV_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_M728_CEV_NG_US_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_M728_CEV_NG_US
     Number = 1
 )
 
@@ -24678,6 +24900,13 @@ Descriptor_Deck_Pack_MANPAD_Stinger_C_DK_LandRover_DK_1_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_MANPAD_Stinger_C_Mountaineers_US_M116_Husky_US_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_M116_Husky_US
+    Unit = $/GFX/Unit/Descriptor_Unit_MANPAD_Stinger_C_Mountaineers_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_MANPAD_Stinger_C_NL_LandRover_NL_0_1 is DeckPackDescriptor
 (
     Transport = $/GFX/Unit/Descriptor_Unit_LandRover_NL
@@ -24824,6 +25053,14 @@ Descriptor_Deck_Pack_MANPAD_Strela_2M_DDR_UAZ_469_trans_DDR_3_12 is DeckPackDesc
     Transport = $/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR
     Unit = $/GFX/Unit/Descriptor_Unit_MANPAD_Strela_2M_DDR
     Number = 12
+)
+
+Descriptor_Deck_Pack_MANPAD_Strela_2M_Naval_CUB_GAZ_69_CUB_2_1 is DeckPackDescriptor
+(
+    Xp = 2
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_69_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_MANPAD_Strela_2M_Naval_CUB
+    Number = 1
 )
 
 Descriptor_Deck_Pack_MANPAD_Strela_2M_Naval_POL_OT_62_TOPAS_JOD_POL_2_1 is DeckPackDescriptor
@@ -24985,6 +25222,14 @@ Descriptor_Deck_Pack_MH_60A_DAP_US_3_1 is DeckPackDescriptor
 (
     Xp = 3
     Unit = $/GFX/Unit/Descriptor_Unit_MH_60A_DAP_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_MININT_BEN_CUB_GAZ_69_MP_CUB_2_1 is DeckPackDescriptor
+(
+    Xp = 2
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_69_MP_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_MININT_BEN_CUB
     Number = 1
 )
 
@@ -25369,6 +25614,13 @@ Descriptor_Deck_Pack_MiG_21PFM_AA_DDR_1_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_MiG_21bis_AA2_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_MiG_21bis_AA2_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_MiG_21bis_AA2_DDR_1_1 is DeckPackDescriptor
 (
     Xp = 1
@@ -25387,6 +25639,20 @@ Descriptor_Deck_Pack_MiG_21bis_AA2_TCH_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_MiG_21bis_AA2_TCH
+    Number = 1
+)
+
+Descriptor_Deck_Pack_MiG_21bis_AA_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_MiG_21bis_AA_CUB
+    Number = 1
+)
+
+Descriptor_Deck_Pack_MiG_21bis_CLU_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_MiG_21bis_CLU_CUB
     Number = 1
 )
 
@@ -25716,6 +25982,13 @@ Descriptor_Deck_Pack_Mi_14PL_AT_DDR_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_Mi_14PL_AT_DDR
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Mi_14PL_RKT_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_Mi_14PL_RKT_CUB
     Number = 1
 )
 
@@ -26329,9 +26602,23 @@ Descriptor_Deck_Pack_Mi_8Z2_TCH_1_2 is DeckPackDescriptor
     Number = 2
 )
 
+Descriptor_Deck_Pack_Mi_8_supply_CUB_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_Mi_8_supply_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_Mi_8_supply_DDR_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_Mi_8_supply_DDR
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Militia_CMD_CUB_GAZ_53_trans_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_53_trans_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Militia_CMD_CUB
     Number = 1
 )
 
@@ -26339,6 +26626,14 @@ Descriptor_Deck_Pack_Militia_DK_Bedford_MJ_4t_trans_DK_0_1 is DeckPackDescriptor
 (
     Transport = $/GFX/Unit/Descriptor_Unit_Bedford_MJ_4t_trans_DK
     Unit = $/GFX/Unit/Descriptor_Unit_Militia_DK
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Militia_MAG_CUB_GAZ_53_trans_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_53_trans_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Militia_MAG_CUB
     Number = 1
 )
 
@@ -27441,6 +27736,37 @@ Descriptor_Deck_Pack_MotSchutzen_DDR_BMP_1_SP2_DDR_0_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_Mountaineers_CMD_US_UH1H_Huey_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_UH1H_Huey_US
+    Unit = $/GFX/Unit/Descriptor_Unit_Mountaineers_CMD_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Mountaineers_Dragon_US_M116_Husky_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_M116_Husky_US
+    Unit = $/GFX/Unit/Descriptor_Unit_Mountaineers_Dragon_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Mountaineers_LAW_US_UH1H_Huey_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_UH1H_Huey_US
+    Unit = $/GFX/Unit/Descriptor_Unit_Mountaineers_LAW_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Mountaineers_Scout_US_M1025_Humvee_AGL_nonPara_US_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_M1025_Humvee_AGL_nonPara_US
+    Unit = $/GFX/Unit/Descriptor_Unit_Mountaineers_Scout_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_Munga_CMD_RFA_1_1 is DeckPackDescriptor
 (
     Xp = 1
@@ -27510,6 +27836,14 @@ Descriptor_Deck_Pack_NatGuard_M67_US_M35_trans_US_1_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_NatGuard_old_US_M35_trans_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_M35_trans_US
+    Unit = $/GFX/Unit/Descriptor_Unit_NatGuard_old_US
+    Number = 1
+)
+
 Descriptor_Deck_Pack_Naval_Engineers_Flam_POL_OT_62_TOPAS_POL_1_1 is DeckPackDescriptor
 (
     Xp = 1
@@ -27523,6 +27857,14 @@ Descriptor_Deck_Pack_Naval_Engineers_POL_BAV_485_POL_1_1 is DeckPackDescriptor
     Xp = 1
     Transport = $/GFX/Unit/Descriptor_Unit_BAV_485_POL
     Unit = $/GFX/Unit/Descriptor_Unit_Naval_Engineers_POL
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Naval_Rifle_CUB_BTR_60_Naval_CUB_2_1 is DeckPackDescriptor
+(
+    Xp = 2
+    Transport = $/GFX/Unit/Descriptor_Unit_BTR_60_Naval_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Naval_Rifle_CUB
     Number = 1
 )
 
@@ -27683,6 +28025,13 @@ Descriptor_Deck_Pack_OH58_CS_US_2_1 is DeckPackDescriptor
 (
     Xp = 2
     Unit = $/GFX/Unit/Descriptor_Unit_OH58_CS_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_OH6A_XM8_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_OH6A_XM8_US
     Number = 1
 )
 
@@ -28867,6 +29216,14 @@ Descriptor_Deck_Pack_Rifles_Gurkhas_CMD_UK_LandRover_UK_2_1 is DeckPackDescripto
     Number = 1
 )
 
+Descriptor_Deck_Pack_Rifles_HMG_CUB_GAZ_53_trans_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_53_trans_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Rifles_HMG_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_Rifles_HMG_TCH_OT_64_SKOT_2A_TCH_1_999 is DeckPackDescriptor
 (
     Xp = 1
@@ -28889,6 +29246,14 @@ Descriptor_Deck_Pack_Rifles_HMG_US_M113A3_US_2_999 is DeckPackDescriptor
     Transport = $/GFX/Unit/Descriptor_Unit_M113A3_US
     Unit = $/GFX/Unit/Descriptor_Unit_Rifles_HMG_US
     Number = 999
+)
+
+Descriptor_Deck_Pack_Rifles_Instructor_CUB_GAZ_53_trans_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_53_trans_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Rifles_Instructor_CUB
+    Number = 1
 )
 
 Descriptor_Deck_Pack_Rifles_LAW_DK_Bedford_MJ_4t_trans_DK_2_1 is DeckPackDescriptor
@@ -29424,6 +29789,13 @@ Descriptor_Deck_Pack_SPz_Kurz_reco_RFA_0_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_SU_100_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_SU_100_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_SU_100_TCH_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_SU_100_TCH
@@ -29663,6 +30035,13 @@ Descriptor_Deck_Pack_Scout_GSR_CAN_Iltis_trans_CAN_1_999 is DeckPackDescriptor
     Transport = $/GFX/Unit/Descriptor_Unit_Iltis_trans_CAN
     Unit = $/GFX/Unit/Descriptor_Unit_Scout_GSR_CAN
     Number = 999
+)
+
+Descriptor_Deck_Pack_Scout_GSR_NG_US_M151_MUTT_trans_US_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_M151_MUTT_trans_US
+    Unit = $/GFX/Unit/Descriptor_Unit_Scout_GSR_NG_US
+    Number = 1
 )
 
 Descriptor_Deck_Pack_Scout_Heimat_RFA_MAN_630_L2AE_trans_RFA_0_1 is DeckPackDescriptor
@@ -30164,6 +30543,13 @@ Descriptor_Deck_Pack_Scout_VDV_SOV_UAZ_469_SOV_2_6 is DeckPackDescriptor
     Number = 6
 )
 
+Descriptor_Deck_Pack_Scout_crew_CUB_Dnepr_MV650M_SideCar_CUB_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_Dnepr_MV650M_SideCar_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Scout_crew_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_Scout_para_FR_VLRA_HMG_FR_1_6 is DeckPackDescriptor
 (
     Xp = 1
@@ -30199,6 +30585,13 @@ Descriptor_Deck_Pack_SeaKing_S61_supply_DK_0_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_Security_CUB_GAZ_53_trans_CUB_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_53_trans_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Security_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_Security_Heimat_RFA_Unimog_trans_RFA_0_1 is DeckPackDescriptor
 (
     Transport = $/GFX/Unit/Descriptor_Unit_Unimog_trans_RFA
@@ -30225,6 +30618,13 @@ Descriptor_Deck_Pack_Security_Mobile_NL_DAF_YA_4400_NL_0_1 is DeckPackDescriptor
 (
     Transport = $/GFX/Unit/Descriptor_Unit_DAF_YA_4400_NL
     Unit = $/GFX/Unit/Descriptor_Unit_Security_Mobile_NL
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Security_NG_US_M925_guntruck_NG_US_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_M925_guntruck_NG_US
+    Unit = $/GFX/Unit/Descriptor_Unit_Security_NG_US
     Number = 1
 )
 
@@ -31146,6 +31546,13 @@ Descriptor_Deck_Pack_T55A_CMD_SOV_1_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_T55A_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_T55A_CUB
+    Number = 1
+)
+
 Descriptor_Deck_Pack_T55A_DDR_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_T55A_DDR
@@ -31190,6 +31597,13 @@ Descriptor_Deck_Pack_T55A_SOV_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_T55A_SOV
+    Number = 1
+)
+
+Descriptor_Deck_Pack_T55A_obr75_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_T55A_obr75_CUB
     Number = 1
 )
 
@@ -31293,6 +31707,13 @@ Descriptor_Deck_Pack_T62_obr72_SOV_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Unit = $/GFX/Unit/Descriptor_Unit_T62_obr72_SOV
+    Number = 1
+)
+
+Descriptor_Deck_Pack_T62_obr75_Instructor_SOV_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_T62_obr75_Instructor_SOV
     Number = 1
 )
 
@@ -33092,6 +33513,13 @@ Descriptor_Deck_Pack_ZSU_23_Shilka_reco_SOV_1_1 is DeckPackDescriptor
     Number = 1
 )
 
+Descriptor_Deck_Pack_ZSU_57_2_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_ZSU_57_2_CUB
+    Number = 1
+)
+
 
 // ---- Entries added from basedat (missing in SURM) ----
 Descriptor_Deck_Pack_A109A_reco_VEN_1_1 is DeckPackDescriptor
@@ -33398,6 +33826,13 @@ Descriptor_Deck_Pack_DCA_Roland_CAROL_VEN_Steyr_MAN_20_280_trans_VEN_0_1 is Deck
     Unit = $/GFX/Unit/Descriptor_Unit_DCA_Roland_CAROL_VEN
     Number = 1
 )
+
+Descriptor_Deck_Pack_DCA_S125_quad_Neva_CUB_KrAZ_255B_CUB_0_1 is DeckPackDescriptor
+(
+    Transport = $/GFX/Unit/Descriptor_Unit_KrAZ_255B_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_DCA_S125_quad_Neva_CUB
+    Number = 1
+)
 Descriptor_Deck_Pack_Dragoon_300_90mm_VEN_0_1 is DeckPackDescriptor
 (
     Unit = $/GFX/Unit/Descriptor_Unit_Dragoon_300_90mm_VEN
@@ -33565,6 +34000,14 @@ Descriptor_Deck_Pack_Groupe_AT_Light_US_M1025_Humvee_AGL_transport_US_0_1 is Dec
     Unit = $/GFX/Unit/Descriptor_Unit_Groupe_AT_Light_US
     Number = 1
 )
+
+Descriptor_Deck_Pack_Groupe_AT_Mountaineers_US_M116_Husky_US_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_M116_Husky_US
+    Unit = $/GFX/Unit/Descriptor_Unit_Groupe_AT_Mountaineers_US
+    Number = 1
+)
 Descriptor_Deck_Pack_Groupe_AT_USMCR_US_M998_Humvee_US_0_1 is DeckPackDescriptor
 (
     Transport = $/GFX/Unit/Descriptor_Unit_M998_Humvee_US
@@ -33655,11 +34098,30 @@ Descriptor_Deck_Pack_HvyScout_VEN_Dragoon_300_VEN_0_1 is DeckPackDescriptor
     Unit = $/GFX/Unit/Descriptor_Unit_HvyScout_VEN
     Number = 1
 )
+
+Descriptor_Deck_Pack_IS2M_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Unit = $/GFX/Unit/Descriptor_Unit_IS2M_CUB
+    Number = 1
+)
 Descriptor_Deck_Pack_Instructor_USMC_US_UH1N_TwinHuey_US_1_1 is DeckPackDescriptor
 (
     Xp = 1
     Transport = $/GFX/Unit/Descriptor_Unit_UH1N_TwinHuey_US
     Unit = $/GFX/Unit/Descriptor_Unit_Instructor_USMC_US
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Isuzu_Pickup_B10_Militia_CUB_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_Isuzu_Pickup_B10_Militia_CUB
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Isuzu_Pickup_ZPU_Militia_CUB_0_1 is DeckPackDescriptor
+(
+    Unit = $/GFX/Unit/Descriptor_Unit_Isuzu_Pickup_ZPU_Militia_CUB
     Number = 1
 )
 Descriptor_Deck_Pack_LAV_AT_USMCR_US_0_1 is DeckPackDescriptor
@@ -33960,6 +34422,14 @@ Descriptor_Deck_Pack_Mortier_BM37_82mm_CUB_GAZ_69_CUB_0_1 is DeckPackDescriptor
 (
     Transport = $/GFX/Unit/Descriptor_Unit_GAZ_69_CUB
     Unit = $/GFX/Unit/Descriptor_Unit_Mortier_BM37_82mm_CUB
+    Number = 1
+)
+
+Descriptor_Deck_Pack_Mortier_BM37_82mm_Naval_CUB_GAZ_69_CUB_1_1 is DeckPackDescriptor
+(
+    Xp = 1
+    Transport = $/GFX/Unit/Descriptor_Unit_GAZ_69_CUB
+    Unit = $/GFX/Unit/Descriptor_Unit_Mortier_BM37_82mm_Naval_CUB
     Number = 1
 )
 Descriptor_Deck_Pack_MotRifles_CMD_Cuba_SOV_BMP_1P_Konkurs_SOV_1_1 is DeckPackDescriptor

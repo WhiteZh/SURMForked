@@ -1290,6 +1290,8 @@ FXWeapon_Bomb_GBU_24_x2 is TIntroduceMobileHappening( Happening = FXProjectile_5
 
 FXWeapon_Bomb_M117_340kg_x4 is TIntroduceMobileHappening( Happening = FXProjectile_5( Action = $/GFX/GameFx/fx_traine_bombe_Mk82 ) )
 
+FXWeapon_Bomb_M118_1400kg_x4 is TIntroduceMobileHappening( Happening = FXProjectile_5( Action = $/GFX/GameFx/fx_traine_bombe_Mk83 ) )
+
 FXWeapon_Bomb_Matra_250kg_x10 is TIntroduceMobileHappening( Happening = FXProjectile_5( Action = $/GFX/GameFx/fx_traine_bombe_MATRA250 ) )
 
 FXWeapon_Bomb_Matra_250kg_x5 is TIntroduceMobileHappening( Happening = FXProjectile_5( Action = $/GFX/GameFx/fx_traine_bombe_MATRA250 ) )
@@ -6051,20 +6053,20 @@ FXWeapon_DCA_1_canon_TCM_20mm is FiringAndProjectile
         (
             Alternatives =
             [
-                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_FK20_simple_douilles_eject_1 ),
-                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_FK20_simple_douilles_eject_2 ),
-                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_FK20_simple_douilles_eject_3 ),
+                FXFiring_8( Action = $/GFX/GameFx/fx_tir_obus_FK20_double_douilles_eject_1 ),
+                FXFiring_8( Action = $/GFX/GameFx/fx_tir_obus_FK20_double_douilles_eject_2 ),
+                FXFiring_8( Action = $/GFX/GameFx/fx_tir_obus_FK20_double_douilles_eject_3 ),
             ]
         ),
         TRandomHappening
         (
             Alternatives =
             [
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_1 ),
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_2 ),
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_3 ),
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_4 ),
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_5 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_1 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_2 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_3 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_4 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_5 ),
             ]
         )
     ]
@@ -6077,20 +6079,20 @@ FXWeapon_DCA_1_canon_TCM_20mm_TOWED is FiringAndProjectile
         (
             Alternatives =
             [
-                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_FK20_simple_douilles_eject_1 ),
-                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_FK20_simple_douilles_eject_2 ),
-                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_FK20_simple_douilles_eject_3 ),
+                FXFiring_8( Action = $/GFX/GameFx/fx_tir_obus_FK20_double_douilles_eject_1 ),
+                FXFiring_8( Action = $/GFX/GameFx/fx_tir_obus_FK20_double_douilles_eject_2 ),
+                FXFiring_8( Action = $/GFX/GameFx/fx_tir_obus_FK20_double_douilles_eject_3 ),
             ]
         ),
         TRandomHappening
         (
             Alternatives =
             [
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_1 ),
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_2 ),
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_3 ),
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_4 ),
-                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_5 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_1 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_2 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_3 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_4 ),
+                FXProjectile_13( Action = $/GFX/GameFx/fx_traine_2A38_No_Proximity_Fuze_5 ),
             ]
         )
     ]
@@ -6116,6 +6118,30 @@ FXWeapon_DCA_1_canon_Vz57mm is FiringAndProjectile
                 FXProjectile_11( Action = $/GFX/GameFx/fx_traine_obus_M242_HEIT_1 ),
                 FXProjectile_11( Action = $/GFX/GameFx/fx_traine_obus_M242_HEIT_2 ),
                 FXProjectile_11( Action = $/GFX/GameFx/fx_traine_obus_M242_HEIT_3 ),
+            ]
+        )
+    ]
+)
+
+FXWeapon_DCA_1_canon_ZGU1_14_5mm is FiringAndProjectile
+(
+    Happenings = [
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_APZ23_double_douilles_eject_1 ),
+                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_APZ23_double_douilles_eject_2 ),
+                FXFiring_5( Action = $/GFX/GameFx/fx_tir_obus_APZ23_double_douilles_eject_3 ),
+            ]
+        ),
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_AZP23_1 ),
+                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_AZP23_2 ),
+                FXProjectile_9( Action = $/GFX/GameFx/fx_traine_AZP23_3 ),
             ]
         )
     ]
@@ -6220,6 +6246,32 @@ FXWeapon_DCA_2_canon_Bofors_40mm_Duster is FiringAndProjectile
                 FXProjectile_14( Action = $/GFX/GameFx/fx_traine_obus_M242_HEIT_1 ),
                 FXProjectile_14( Action = $/GFX/GameFx/fx_traine_obus_M242_HEIT_2 ),
                 FXProjectile_14( Action = $/GFX/GameFx/fx_traine_obus_M242_HEIT_3 ),
+            ]
+        )
+    ]
+)
+
+FXWeapon_DCA_2_canon_Bofors_40mm_York is FiringAndProjectile
+(
+    Happenings = [
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXFiring_2( Action = $/GFX/GameFx/fx_tir_obus_40mm_Bofor_Douiles_1 ),
+                FXFiring_2( Action = $/GFX/GameFx/fx_tir_obus_40mm_Bofor_Douiles_2 ),
+                FXFiring_2( Action = $/GFX/GameFx/fx_tir_obus_40mm_Bofor_Douiles_3 ),
+                FXFiring_2( Action = $/GFX/GameFx/fx_tir_obus_40mm_Bofor_Douiles_4 ),
+                FXFiring_2( Action = $/GFX/GameFx/fx_tir_obus_40mm_Bofor_Douiles_5 ),
+            ]
+        ),
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXProjectile_14( Action = $/GFX/GameFx/fx_traine_obus_S60_HEIT_1 ),
+                FXProjectile_14( Action = $/GFX/GameFx/fx_traine_obus_S60_HEIT_2 ),
+                FXProjectile_14( Action = $/GFX/GameFx/fx_traine_obus_S60_HEIT_3 ),
             ]
         )
     ]
@@ -10174,6 +10226,38 @@ FXWeapon_HMG_team_14_5_mm_KPVT is FiringAndProjectile
     ]
 )
 
+FXWeapon_HMG_team_14_5_mm_ZGU1 is FiringAndProjectile
+(
+    Happenings = [
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXFiring_5( Action = $/GFX/GameFx/fx_tir_Cal50_douilles_eject_1 ),
+                FXFiring_5( Action = $/GFX/GameFx/fx_tir_Cal50_douilles_eject_2 ),
+                FXFiring_5( Action = $/GFX/GameFx/fx_tir_Cal50_douilles_eject_3 ),
+                FXFiring_5( Action = $/GFX/GameFx/fx_tir_Cal50_douilles_eject_4 ),
+                FXFiring_5( Action = $/GFX/GameFx/fx_tir_Cal50_douilles_eject_5 ),
+            ]
+        ),
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_1 ),
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_2 ),
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_3 ),
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_4 ),
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_5 ),
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_6 ),
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_7 ),
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_8 ),
+                FXProjectile_25( Action = $/GFX/GameFx/fx_traine_Cal50_9 ),
+            ]
+        )
+    ]
+)
+
 FXWeapon_HowzAir_Canon_M2_105mm_Direct_AC130 is FiringAndProjectile
 (
     Happenings = [
@@ -12516,6 +12600,14 @@ FXWeapon_Lance_grenade_M129_40mm is FiringAndProjectile
 )
 
 FXWeapon_Lance_grenade_Mk19_40mm is FiringAndProjectile
+(
+    Happenings = [
+        FXFiring_17( Action = $/GFX/GameFx/fx_tir_Grenade_MG17_petit_douille ),
+        FXProjectile_32( Action = $/GFX/GameFx/fx_traine_grenade_AGS17 )
+    ]
+)
+
+FXWeapon_Lance_grenade_XM8_40mm is FiringAndProjectile
 (
     Happenings = [
         FXFiring_17( Action = $/GFX/GameFx/fx_tir_Grenade_MG17_petit_douille ),
@@ -17821,6 +17913,48 @@ FXWeapon_RocketArt_M14OF_140mm_x16_SMOKE is FiringAndProjectile
     ]
 )
 
+FXWeapon_RocketArt_M14OF_140mm_x17 is FiringAndProjectile
+(
+    Happenings = [
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXFiring_3( Action = $/GFX/GameFx/fx_tir_roquette_MLRS_1 ),
+                FXFiring_3( Action = $/GFX/GameFx/fx_tir_roquette_MLRS_2 ),
+                FXFiring_3( Action = $/GFX/GameFx/fx_tir_roquette_MLRS_3 ),
+                FXFiring_3( Action = $/GFX/GameFx/fx_tir_roquette_MLRS_4 ),
+            ]
+        ),
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXProjectile_34( Action = $/GFX/GameFx/fx_traine_roquette_MD_24F_1 ),
+                FXProjectile_34( Action = $/GFX/GameFx/fx_traine_roquette_MD_24F_2 ),
+                FXProjectile_34( Action = $/GFX/GameFx/fx_traine_roquette_MD_24F_3 ),
+                FXProjectile_34( Action = $/GFX/GameFx/fx_traine_roquette_MD_24F_4 ),
+            ]
+        )
+    ]
+)
+
+FXWeapon_RocketArt_M14OF_140mm_x17_SMOKE is FiringAndProjectile
+(
+    Happenings = [
+        FXFiring_3( Action = $/GFX/GameFx/fx_tir_obus_122mm_douille ),
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXProjectile_34( Action = $/GFX/GameFx/fx_traine_obus_122mm_1 ),
+                FXProjectile_34( Action = $/GFX/GameFx/fx_traine_obus_122mm_2 ),
+                FXProjectile_34( Action = $/GFX/GameFx/fx_traine_obus_122mm_3 ),
+            ]
+        )
+    ]
+)
+
 FXWeapon_RocketArt_M21OF_122mm is FiringAndProjectile
 (
     Happenings = [
@@ -18977,6 +19111,40 @@ FXWeapon_RocketInf_RPG29_105mm is FiringAndProjectile
 (
     Happenings = [
         FXFiring_3( Action = $/GFX/GameFx/fx_tir_LAW ),
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXProjectile_16( Action = $/GFX/GameFx/fx_traine_LAW_1 ),
+                FXProjectile_16( Action = $/GFX/GameFx/fx_traine_LAW_2 ),
+                FXProjectile_16( Action = $/GFX/GameFx/fx_traine_LAW_3 ),
+                FXProjectile_16( Action = $/GFX/GameFx/fx_traine_LAW_4 ),
+            ]
+        )
+    ]
+)
+
+FXWeapon_RocketInf_RPG29_RCL_105mm_HE_TOWED is FiringAndProjectile
+(
+    Happenings = [
+        FXFiring_3( Action = $/GFX/GameFx/fx_tir_Recoiless_Gun ),
+        TRandomHappening
+        (
+            Alternatives =
+            [
+                FXProjectile_7( Action = $/GFX/GameFx/fx_traine_LAW_1 ),
+                FXProjectile_7( Action = $/GFX/GameFx/fx_traine_LAW_2 ),
+                FXProjectile_7( Action = $/GFX/GameFx/fx_traine_LAW_3 ),
+                FXProjectile_7( Action = $/GFX/GameFx/fx_traine_LAW_4 ),
+            ]
+        )
+    ]
+)
+
+FXWeapon_RocketInf_RPG29_RCL_105mm_TOWED is FiringAndProjectile
+(
+    Happenings = [
+        FXFiring_3( Action = $/GFX/GameFx/fx_tir_Recoiless_Gun ),
         TRandomHappening
         (
             Alternatives =

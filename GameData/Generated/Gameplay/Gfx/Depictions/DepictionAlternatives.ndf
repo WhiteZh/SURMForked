@@ -949,6 +949,48 @@ Alternatives_ATteam_Konkurs_TTsko_SOV is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Konkurs_TTsko_SOV_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Konkurs_TTsko_SOV_LOW ),
 ]
+Alternatives_ATteam_Malyutka_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_CUB_LOW ),
+]
+Alternatives_ATteam_Malyutka_DDR is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_DDR ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_DDR_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_DDR_LOW ),
+]
+Alternatives_ATteam_Malyutka_POL is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_POL ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_POL_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_POL_LOW ),
+]
+Alternatives_ATteam_Malyutka_Para_POL is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_Para_POL ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_Para_POL_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_Para_POL_LOW ),
+]
+Alternatives_ATteam_Malyutka_Reserve_SOV is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_Reserve_SOV ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_Reserve_SOV_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_Reserve_SOV_LOW ),
+]
+Alternatives_ATteam_Malyutka_SOV is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_SOV ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_SOV_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_SOV_LOW ),
+]
+Alternatives_ATteam_Malyutka_TCH is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_TCH ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_TCH_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Malyutka_TCH_LOW ),
+]
 Alternatives_ATteam_Milan_1_BEL is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_Milan_1_BEL ),
@@ -1188,6 +1230,12 @@ Alternatives_ATteam_RCL_vz59_82mm_TCH is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_RCL_vz59_82mm_TCH ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_RCL_vz59_82mm_TCH_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_RCL_vz59_82mm_TCH_LOW ),
+]
+Alternatives_ATteam_RPG29_MININT_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_RPG29_MININT_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_RPG29_MININT_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ATteam_RPG29_MININT_CUB_LOW ),
 ]
 Alternatives_ATteam_TOW2A_US is 
 [
@@ -1524,6 +1572,12 @@ Alternatives_BM14M_SOV is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_BM14M_SOV ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_BM14M_SOV_MID ),
     DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_BM14M_SOV_LOW ),
+]
+Alternatives_BM14_17M_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_BM14_17M_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_BM14_17M_CUB_MID ),
+    DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_BM14_17M_CUB_LOW ),
 ]
 Alternatives_BM21V_GradV_SOV is 
 [
@@ -2232,6 +2286,12 @@ Alternatives_BTR_40_SOV is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_BTR_40_SOV ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_BTR_40_SOV_MID ),
     DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_BTR_40_SOV_LOW ),
+]
+Alternatives_BTR_50_CMD_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_BTR_50_CMD_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_BTR_50_CMD_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_BTR_50_CMD_CUB_LOW ),
 ]
 Alternatives_BTR_50_CMD_DDR is 
 [
@@ -3384,6 +3444,18 @@ Alternatives_DaimlerBenz_Typ1017_trans_RFA is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_DaimlerBenz_Typ1017_trans_RFA ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_DaimlerBenz_Typ1017_trans_RFA_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_DaimlerBenz_Typ1017_trans_RFA_LOW ),
+]
+Alternatives_Dnepr_MV650M_SideCar_AGS_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Dnepr_MV650M_SideCar_AGS_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Dnepr_MV650M_SideCar_AGS_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Dnepr_MV650M_SideCar_AGS_CUB_LOW ),
+]
+Alternatives_Dnepr_MV650M_SideCar_CMD_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Dnepr_MV650M_SideCar_CMD_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Dnepr_MV650M_SideCar_CMD_CUB_MID ),
+    DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_Dnepr_MV650M_SideCar_CMD_CUB_LOW ),
 ]
 Alternatives_Dnepr_MV650M_SideCar_CUB is 
 [
@@ -4693,6 +4765,12 @@ Alternatives_HMGteam_UKvz59_TCH is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_HMGteam_UKvz59_TCH_MID ),
     DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_HMGteam_UKvz59_TCH_LOW ),
 ]
+Alternatives_HMGteam_ZGU1_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_HMGteam_ZGU1_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_HMGteam_ZGU1_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_HMGteam_ZGU1_CUB_LOW ),
+]
 Alternatives_HS30_Panzermorser_120mm_RFA is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_HS30_Panzermorser_120mm_RFA ),
@@ -5005,6 +5083,12 @@ Alternatives_Howz_M198_155mm_USMC_US is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M198_155mm_USMC_US_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M198_155mm_USMC_US_LOW ),
 ]
+Alternatives_Howz_M30_122mm_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M30_122mm_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M30_122mm_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M30_122mm_CUB_LOW ),
+]
 Alternatives_Howz_M30_122mm_DDR is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M30_122mm_DDR ),
@@ -5034,6 +5118,18 @@ Alternatives_Howz_M30_122mm_TCH is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M30_122mm_TCH ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M30_122mm_TCH_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M30_122mm_TCH_LOW ),
+]
+Alternatives_Howz_M31_122mm_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M31_122mm_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M31_122mm_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M31_122mm_CUB_LOW ),
+]
+Alternatives_Howz_M43_152mm_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M43_152mm_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M43_152mm_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Howz_M43_152mm_CUB_LOW ),
 ]
 Alternatives_Howz_M46_130mm_DDR is 
 [
@@ -5239,11 +5335,23 @@ Alternatives_Iltis_trans_RFA is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Iltis_trans_RFA_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Iltis_trans_RFA_LOW ),
 ]
+Alternatives_Isuzu_Pickup_B10_Militia_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_B10_Militia_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_B10_Militia_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_B10_Militia_CUB_LOW ),
+]
 Alternatives_Isuzu_Pickup_CUB is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_CUB ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_CUB_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_CUB_LOW ),
+]
+Alternatives_Isuzu_Pickup_ZPU_Militia_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_ZPU_Militia_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_ZPU_Militia_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Isuzu_Pickup_ZPU_Militia_CUB_LOW ),
 ]
 Alternatives_Jaguar_1_RFA is 
 [
@@ -6337,6 +6445,12 @@ Alternatives_M113A1_reco_DK is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M113A1_reco_DK_MID ),
     DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_M113A1_reco_DK_LOW ),
 ]
+Alternatives_M113A1_reco_NG_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M113A1_reco_NG_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M113A1_reco_NG_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_M113A1_reco_NG_US_LOW ),
+]
 Alternatives_M113A1_reco_NL is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M113A1_reco_NL ),
@@ -6516,6 +6630,18 @@ Alternatives_M113_reco_ESP is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M113_reco_ESP ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M113_reco_ESP_MID ),
     DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_M113_reco_ESP_LOW ),
+]
+Alternatives_M116_Husky_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M116_Husky_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M116_Husky_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_M116_Husky_US_LOW ),
+]
+Alternatives_M116_Husky_supply_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M116_Husky_supply_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M116_Husky_supply_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_M116_Husky_supply_US_LOW ),
 ]
 Alternatives_M125_HOWZ_DK is 
 [
@@ -6786,6 +6912,12 @@ Alternatives_M20_CMD_COL is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M20_CMD_COL ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M20_CMD_COL_MID ),
     DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_M20_CMD_COL_LOW ),
+]
+Alternatives_M247_SergeantYork_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M247_SergeantYork_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M247_SergeantYork_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_M247_SergeantYork_US_LOW ),
 ]
 Alternatives_M270_MLRS_FR is 
 [
@@ -7195,6 +7327,12 @@ Alternatives_M48A2GA2_nonHeimat_RFA is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M48A2GA2_nonHeimat_RFA_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_M48A2GA2_nonHeimat_RFA_LOW ),
 ]
+Alternatives_M48A5E1_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M48A5E1_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M48A5E1_US_MID ),
+    DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle2", "tourelle3" ] MeshDescriptor=$/GFX/DepictionResources/Modele_M48A5E1_US_LOW ),
+]
 Alternatives_M48A5E_CMD_ESP is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M48A5E_ESP ),
@@ -7242,6 +7380,12 @@ Alternatives_M4_VBE_BRZ is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M4_VBE_BRZ ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M4_VBE_BRZ_MID ),
     DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1" ] MeshDescriptor=$/GFX/DepictionResources/Modele_M4_VBE_BRZ_LOW ),
+]
+Alternatives_M520_Goer_supply_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M520_Goer_supply_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M520_Goer_supply_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_M520_Goer_supply_US_LOW ),
 ]
 Alternatives_M53_59_Praga_TCH is 
 [
@@ -7476,6 +7620,12 @@ Alternatives_M901_TOW_US is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M901_TOW_US ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M901_TOW_US_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_M901_TOW_US_LOW ),
+]
+Alternatives_M925_guntruck_NG_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_M925_guntruck_NG_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_M925_guntruck_NG_US_MID ),
+    DepictionVisual_LOD_Low( DisabledOperators=[ "tourelle1", "tourelle2", "tourelle3", "tourelle4" ] MeshDescriptor=$/GFX/DepictionResources/Modele_M925_guntruck_NG_US_LOW ),
 ]
 Alternatives_M925_supply_COL is 
 [
@@ -10579,6 +10729,12 @@ Alternatives_ZIL_131_ZPU_Militia_CUB is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ZIL_131_ZPU_Militia_CUB_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ZIL_131_ZPU_Militia_CUB_LOW ),
 ]
+Alternatives_ZIL_131_ZU_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ZIL_131_ZU_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_ZIL_131_ZU_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_ZIL_131_ZU_CUB_LOW ),
+]
 Alternatives_ZIL_131_supply_SOV is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_ZIL_131_supply_SOV ),
@@ -10830,6 +10986,12 @@ Alternatives_A7E_Corsair_II_CLU_US is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_A7E_Corsair_II_CLU_US ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_A7E_Corsair_II_CLU_US_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_A7E_Corsair_II_CLU_US_LOW ),
+]
+Alternatives_A7E_Corsair_II_LGB_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_A7E_Corsair_II_LGB_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_A7E_Corsair_II_LGB_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_A7E_Corsair_II_LGB_US_LOW ),
 ]
 Alternatives_A7E_Corsair_II_RKT_US is 
 [
@@ -11575,6 +11737,12 @@ Alternatives_F104G_Starfighter_RFA is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_F104G_Starfighter_RFA_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_F104G_Starfighter_RFA_LOW ),
 ]
+Alternatives_F106_DeltaDart_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_F106_DeltaDart_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_F106_DeltaDart_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_F106_DeltaDart_US_LOW ),
+]
 Alternatives_F111E_Aardvark_CBU_US is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_F111E_Aardvark_CBU_US ),
@@ -12169,6 +12337,12 @@ Alternatives_FA16_CAS_US is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_FA16_CAS_US_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_FA16_CAS_US_LOW ),
 ]
+Alternatives_FB111A_HE1_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_FB111A_HE1_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_FB111A_HE1_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_FB111A_HE1_US_LOW ),
+]
 Alternatives_G91_R3_Gina_HE_RFA is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_G91_R3_Gina_HE_RFA ),
@@ -12481,11 +12655,23 @@ Alternatives_Ka_50_SOV is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Ka_50_SOV_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Ka_50_SOV_LOW ),
 ]
+Alternatives_Kfir_C1P_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Kfir_C1P_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Kfir_C1P_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Kfir_C1P_US_LOW ),
+]
 Alternatives_Kfir_C2_COL is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Kfir_C2_COL ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Kfir_C2_COL_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Kfir_C2_COL_LOW ),
+]
+Alternatives_L39C_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_L39C_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_L39C_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_L39C_CUB_LOW ),
 ]
 Alternatives_L39ZA_TCH is 
 [
@@ -12540,6 +12726,12 @@ Alternatives_L39ZO_TCH is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_L39ZO_TCH ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_L39ZO_TCH_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_L39ZO_TCH_LOW ),
+]
+Alternatives_L39_CLU_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_L39_CLU_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_L39_CLU_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_L39_CLU_CUB_LOW ),
 ]
 Alternatives_Lynx_AH_Mk1_LBH_UK is 
 [
@@ -14029,6 +14221,18 @@ Alternatives_OH58_CS_US is
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_OH58_CS_US_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_OH58_CS_US_LOW ),
 ]
+Alternatives_OH6A_XM8_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_OH6A_XM8_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_OH6A_XM8_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_OH6A_XM8_US_LOW ),
+]
+Alternatives_OH6A_reco_US is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_OH6A_reco_US ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_OH6A_reco_US_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_OH6A_reco_US_LOW ),
+]
 Alternatives_OH6_DK is 
 [
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_OH6_DK ),
@@ -15030,4 +15234,10 @@ Alternatives_Yak28_PP_EW_SOV is
     DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Yak28_PP_EW_SOV ),
     DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Yak28_PP_EW_SOV_MID ),
     DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Yak28_PP_EW_SOV_LOW ),
+]
+Alternatives_Z326T_reco_CUB is 
+[
+    DepictionVisual_LOD_High( MeshDescriptor=$/GFX/DepictionResources/Modele_Z326T_reco_CUB ),
+    DepictionVisual_LOD_Mid( MeshDescriptor=$/GFX/DepictionResources/Modele_Z326T_reco_CUB_MID ),
+    DepictionVisual_LOD_Low( MeshDescriptor=$/GFX/DepictionResources/Modele_Z326T_reco_CUB_LOW ),
 ]

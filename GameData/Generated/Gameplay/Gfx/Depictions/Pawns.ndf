@@ -16403,3 +16403,49 @@ unnamed TGhostMimeticRegistration
     ]
 )
 
+
+// ---- SURM pawn depictions (restored 2026-12-16; lost when the updater replaced this file) ----
+Depiction_pion_POL_30RMD_32Reco is StrategicGroundVehiclePawnDepictionDesc
+(
+    MeshDescriptorPawn = $/GFX/DepictionResources/Modele_BRDM_2_POL
+    MeshSocle = $/GFX/DepictionResources/MeshModele_Socle_POL
+)
+Depiction_pion_POL_30RMD_76TKSR is StrategicGroundVehiclePawnDepictionDesc
+(
+    MeshDescriptorPawn = $/GFX/DepictionResources/Modele_T54B_POL
+    MeshSocle = $/GFX/DepictionResources/MeshModele_Socle_POL
+)
+Depiction_pion_POL_30RMD_77Art is StrategicGroundVehiclePawnDepictionDesc
+(
+    MeshDescriptorPawn = $/GFX/DepictionResources/Modele_Howz_M30_122mm_POL
+    MeshSocle = $/GFX/DepictionResources/MeshModele_Socle_POL
+)
+Depiction_pion_POL_30RMD_83MSR is StrategicGroundVehiclePawnDepictionDesc
+(
+    MeshDescriptorPawn = $/GFX/DepictionResources/Modele_BMP_1_SP2_POL
+    MeshSocle = $/GFX/DepictionResources/MeshModele_Socle_POL
+    SubDepictionGenerators = 
+    [
+        SubGenerators_Showroom_BMP_1_SP2_POL,
+    ]
+)
+Depiction_pion_POL_30RMD_84MSR is StrategicGroundVehiclePawnDepictionDesc
+(
+    MeshDescriptorPawn = $/GFX/DepictionResources/Modele_Star_266_POL
+    MeshSocle = $/GFX/DepictionResources/MeshModele_Socle_POL
+)
+Depiction_pion_POL_30RMD_85MSR is StrategicGroundVehiclePawnDepictionDesc
+(
+    MeshDescriptorPawn = $/GFX/DepictionResources/Modele_Star_266_POL
+    MeshSocle = $/GFX/DepictionResources/MeshModele_Socle_POL
+)
+Depiction_pion_POL_6Airborne_HQ is StrategicGroundVehiclePawnDepictionDesc
+(
+    MeshDescriptorPawn = $/GFX/DepictionResources/Modele_UAZ_469_trans_POL
+    MeshSocle = $/GFX/DepictionResources/MeshModele_Socle_POL
+)
+Depiction_pion_TCH_CSLA is StrategicGroundVehiclePawnDepictionDesc
+(
+    MeshDescriptorPawn = $/GFX/DepictionResources/Modele_OT_62_TOPAS_R4M_CMD_TCH
+    MeshSocle = $/GFX/DepictionResources/MeshModele_Socle_TCH
+)

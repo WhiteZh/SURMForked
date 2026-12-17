@@ -1,8 +1,8 @@
 // Ne pas éditer, ce fichier est généré par SmokeDescriptorFileWriter_Specific
 
 
-Wreck				  is 0x00120000
-Crater				  is 0x00140000
+Wreck				  is 0x00300000
+Crater				  is 0x00400000
 
 export Descriptor_Smoke_Fumi105mm is TEntityDescriptor
 (

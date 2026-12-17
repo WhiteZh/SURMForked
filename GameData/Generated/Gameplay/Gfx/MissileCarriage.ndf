@@ -654,6 +654,132 @@ export MissileCarriage_ATteam_Konkurs_TTsko_SOV_Showroom is TMissileCarriageConn
 )
 
 
+export MissileCarriage_ATteam_Malyutka_CUB is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_ATteam_Malyutka_CUB
+    PylonSet = ~/DepictionPylonSet_ATGM
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=6 MissileType=eAGM WeaponIndex=1 ),
+    ]
+)
+
+export MissileCarriage_ATteam_Malyutka_CUB_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_ATteam_Malyutka_CUB.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_ATGM_Showroom
+    WeaponInfos = ~/MissileCarriage_ATteam_Malyutka_CUB.WeaponInfos
+)
+
+
+export MissileCarriage_ATteam_Malyutka_DDR is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_ATteam_Malyutka_DDR
+    PylonSet = ~/DepictionPylonSet_ATGM
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=6 MissileType=eAGM WeaponIndex=1 ),
+    ]
+)
+
+export MissileCarriage_ATteam_Malyutka_DDR_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_ATteam_Malyutka_DDR.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_ATGM_Showroom
+    WeaponInfos = ~/MissileCarriage_ATteam_Malyutka_DDR.WeaponInfos
+)
+
+
+export MissileCarriage_ATteam_Malyutka_POL is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_ATteam_Malyutka_POL
+    PylonSet = ~/DepictionPylonSet_ATGM
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=6 MissileType=eAGM WeaponIndex=1 ),
+    ]
+)
+
+export MissileCarriage_ATteam_Malyutka_POL_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_ATteam_Malyutka_POL.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_ATGM_Showroom
+    WeaponInfos = ~/MissileCarriage_ATteam_Malyutka_POL.WeaponInfos
+)
+
+
+export MissileCarriage_ATteam_Malyutka_Para_POL is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_ATteam_Malyutka_Para_POL
+    PylonSet = ~/DepictionPylonSet_ATGM
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=6 MissileType=eAGM WeaponIndex=1 ),
+    ]
+)
+
+export MissileCarriage_ATteam_Malyutka_Para_POL_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_ATteam_Malyutka_Para_POL.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_ATGM_Showroom
+    WeaponInfos = ~/MissileCarriage_ATteam_Malyutka_Para_POL.WeaponInfos
+)
+
+
+export MissileCarriage_ATteam_Malyutka_Reserve_SOV is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_ATteam_Malyutka_Reserve_SOV
+    PylonSet = ~/DepictionPylonSet_ATGM
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=6 MissileType=eAGM WeaponIndex=1 ),
+    ]
+)
+
+export MissileCarriage_ATteam_Malyutka_Reserve_SOV_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_ATteam_Malyutka_Reserve_SOV.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_ATGM_Showroom
+    WeaponInfos = ~/MissileCarriage_ATteam_Malyutka_Reserve_SOV.WeaponInfos
+)
+
+
+export MissileCarriage_ATteam_Malyutka_SOV is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_ATteam_Malyutka_SOV
+    PylonSet = ~/DepictionPylonSet_ATGM
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=6 MissileType=eAGM WeaponIndex=1 ),
+    ]
+)
+
+export MissileCarriage_ATteam_Malyutka_SOV_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_ATteam_Malyutka_SOV.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_ATGM_Showroom
+    WeaponInfos = ~/MissileCarriage_ATteam_Malyutka_SOV.WeaponInfos
+)
+
+
+export MissileCarriage_ATteam_Malyutka_TCH is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_ATteam_Malyutka_TCH
+    PylonSet = ~/DepictionPylonSet_ATGM
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=6 MissileType=eAGM WeaponIndex=1 ),
+    ]
+)
+
+export MissileCarriage_ATteam_Malyutka_TCH_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_ATteam_Malyutka_TCH.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_ATGM_Showroom
+    WeaponInfos = ~/MissileCarriage_ATteam_Malyutka_TCH.WeaponInfos
+)
+
+
 export MissileCarriage_ATteam_Milan_1_BEL is TMissileCarriageConnoisseur
 (
     MeshDescriptor = $/GFX/DepictionResources/Modele_ATteam_Milan_1_BEL
@@ -8686,6 +8812,25 @@ export MissileCarriage_F104G_Starfighter_RFA_Showroom is TMissileCarriageConnois
 )
 
 
+export MissileCarriage_F106_DeltaDart_US is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_F106_DeltaDart_US
+    PylonSet = ~/DepictionPylonSet_Airplane_FR
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=2 MissileType=eAAM WeaponIndex=2 ),
+        TMissileCarriageWeaponInfo( MissileCount=2 MissileType=eAAM WeaponIndex=3 ),
+    ]
+)
+
+export MissileCarriage_F106_DeltaDart_US_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_F106_DeltaDart_US.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_Airplane_FR_Showroom
+    WeaponInfos = ~/MissileCarriage_F106_DeltaDart_US.WeaponInfos
+)
+
+
 export MissileCarriage_F111E_Aardvark_CBU_US is TMissileCarriageConnoisseur
 (
     MeshDescriptor = $/GFX/DepictionResources/Modele_F111E_Aardvark_CBU_US
@@ -10248,6 +10393,24 @@ export MissileCarriage_FA16_CAS_US_Showroom is TMissileCarriageConnoisseur
 )
 
 
+export MissileCarriage_FB111A_HE1_US is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_FB111A_HE1_US
+    PylonSet = ~/DepictionPylonSet_Airplane_Default
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=4 MissileType=eAGM MountingType=eMountingBomb WeaponIndex=2 ),
+    ]
+)
+
+export MissileCarriage_FB111A_HE1_US_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_FB111A_HE1_US.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_Airplane_Default_Showroom
+    WeaponInfos = ~/MissileCarriage_FB111A_HE1_US.WeaponInfos
+)
+
+
 export MissileCarriage_G91_R3_Gina_HE_RFA is TMissileCarriageConnoisseur
 (
     MeshDescriptor = $/GFX/DepictionResources/Modele_G91_R3_Gina_HE_RFA
@@ -10993,6 +11156,24 @@ export MissileCarriage_L39ZO_TCH_Showroom is TMissileCarriageConnoisseur
     MeshDescriptor = ~/MissileCarriage_L39ZO_TCH.MeshDescriptor
     PylonSet = ~/DepictionPylonSet_Airplane_SOV_Showroom
     WeaponInfos = ~/MissileCarriage_L39ZO_TCH.WeaponInfos
+)
+
+
+export MissileCarriage_L39_CLU_CUB is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_L39_CLU_CUB
+    PylonSet = ~/DepictionPylonSet_Airplane_SOV
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=2 MissileType=eAGM MountingType=eMountingBomb WeaponIndex=2 ),
+    ]
+)
+
+export MissileCarriage_L39_CLU_CUB_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_L39_CLU_CUB.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_Airplane_SOV_Showroom
+    WeaponInfos = ~/MissileCarriage_L39_CLU_CUB.WeaponInfos
 )
 
 
@@ -15974,6 +16155,25 @@ export MissileCarriage_A7E_Corsair_II_CLU_US_Showroom is TMissileCarriageConnois
     PylonSet = ~/DepictionPylonSet_Airplane_Default_Showroom
     WeaponInfos = ~/MissileCarriage_A7E_Corsair_II_CLU_US.WeaponInfos
 )
+
+
+export MissileCarriage_A7E_Corsair_II_LGB_US is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_A7E_Corsair_II_LGB_US
+    PylonSet = ~/DepictionPylonSet_Airplane_Default
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=2 MissileType=eAAM WeaponIndex=2 ),
+        TMissileCarriageWeaponInfo( MissileCount=2 MissileType=eAGM WeaponIndex=3 ),
+    ]
+)
+
+export MissileCarriage_A7E_Corsair_II_LGB_US_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_A7E_Corsair_II_LGB_US.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_Airplane_Default_Showroom
+    WeaponInfos = ~/MissileCarriage_A7E_Corsair_II_LGB_US.WeaponInfos
+)
 export MissileCarriage_A7E_Corsair_II_RKT_US_Showroom is TMissileCarriageConnoisseur
 (
     MeshDescriptor = ~/MissileCarriage_A7E_Corsair_II_RKT_US.MeshDescriptor
@@ -16153,6 +16353,24 @@ export MissileCarriage_Kfir_C2_COL_Showroom is TMissileCarriageConnoisseur
     MeshDescriptor = ~/MissileCarriage_Kfir_C2_COL.MeshDescriptor
     PylonSet = ~/DepictionPylonSet_Airplane_FR_Showroom
     WeaponInfos = ~/MissileCarriage_Kfir_C2_COL.WeaponInfos
+)
+
+
+export MissileCarriage_L39C_CUB is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = $/GFX/DepictionResources/Modele_L39C_CUB
+    PylonSet = ~/DepictionPylonSet_Airplane_SOV
+    WeaponInfos = 
+    [
+        TMissileCarriageWeaponInfo( MissileCount=32 MissileType=eAGM MountingType=eMountingPod WeaponIndex=2 ),
+    ]
+)
+
+export MissileCarriage_L39C_CUB_Showroom is TMissileCarriageConnoisseur
+(
+    MeshDescriptor = ~/MissileCarriage_L39C_CUB.MeshDescriptor
+    PylonSet = ~/DepictionPylonSet_Airplane_SOV_Showroom
+    WeaponInfos = ~/MissileCarriage_L39C_CUB.WeaponInfos
 )
 export MissileCarriage_MiG_21F_CUB_Showroom is TMissileCarriageConnoisseur
 (

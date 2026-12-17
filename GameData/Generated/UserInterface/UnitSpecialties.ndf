@@ -118,6 +118,16 @@ UnitSpecialties is TUnitSpecialtiesContainer
             )
         ),
         (
+            "_dive_bomber",
+            TUnitSpecialtyDescriptor
+            (
+                SpecialtyTextureName       = "Texture_Speciality_Icon_dive_bomber"
+                SpecialtyHintTitleToken    = "TQIBMMHKUK"
+                SpecialtyHintBodyToken     = "QXJVEHPZEN"
+                ShowAsFilterInShowroom = True
+            )
+        ),
+        (
             "_electronic_warfare",
             TUnitSpecialtyDescriptor
             (
@@ -354,6 +364,16 @@ UnitSpecialties is TUnitSpecialtiesContainer
                 SpecialtyHintBodyToken     = "REIDQXMIMJ"
                 SpecialtyHintExtendedToken = "CSUKPTRVAR"
                 ShowAsFilterInShowroom = False
+            )
+        ),
+        (
+            "_level_bomber",
+            TUnitSpecialtyDescriptor
+            (
+                SpecialtyTextureName       = "Texture_Speciality_Icon_level_bomber"
+                SpecialtyHintTitleToken    = "PTVAFHKJLS"
+                SpecialtyHintBodyToken     = "LKELLPWGUQ"
+                ShowAsFilterInShowroom = True
             )
         ),
         (

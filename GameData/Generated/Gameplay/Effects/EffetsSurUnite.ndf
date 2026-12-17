@@ -1232,12 +1232,6 @@ export UnitEffect_Critic_Bailed_Out is TEffectsPackDescriptor
             ModifierType       = ~/ModifierType_Remplacement
             BonusVisionBase    = 0
         ),
-        TUnitEffectIncreaseSpecializedDetectionDescriptor
-        (
-            ModifierType       = ~/ModifierType_Remplacement
-            VisionType         = ~/EVisionRange/HighAltitude
-            BonusValueGRU      = 0
-        ),
         TUnitEffectIncreaseInfluenceValueDescriptor
         (
             ModifierType       = ~/ModifierType_Remplacement
@@ -1320,12 +1314,6 @@ export UnitEffect_Critic_Weakpoint is TEffectsPackDescriptor
         (
             ModifierType       = ~/ModifierType_Remplacement
             BonusVisionBase    = 0
-        ),
-        TUnitEffectIncreaseSpecializedDetectionDescriptor
-        (
-            ModifierType       = ~/ModifierType_Remplacement
-            VisionType         = ~/EVisionRange/HighAltitude
-            BonusValue         = 0
         ),
         TUnitEffectIncreaseInfluenceValueDescriptor
         (

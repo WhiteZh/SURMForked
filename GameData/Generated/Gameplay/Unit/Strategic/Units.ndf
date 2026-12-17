@@ -149550,7 +149550,7 @@ export Descriptor_Unit_pion_SOV_7MSBr_20 is TEntityDescriptor
         ),
         TApparenceModuleDescriptor
         (
-            PickableObject      = true
+            PickableObject      = True
             Depiction           = $/GFX/Depiction/Gfx_pion_SOV_7MSBr_20
             ReferenceMesh       = $/GFX/DepictionResources/MeshModele_Socle_US
             BlackHoleKey        = "pion_SOV_7MSBr_20"
@@ -149560,7 +149560,7 @@ export Descriptor_Unit_pion_SOV_7MSBr_20 is TEntityDescriptor
             InfluenceStrength = 1.0
             MinimumInfluenceStrength = 0.0
             StrengthDecayPerSecond = 0.3
-            PreventsDecayInZone = false
+            PreventsDecayInZone = False
         ),
         ~/InfluencePositionModuleDescriptor,
         ~/InfluenceDataModuleDescriptor,
@@ -149589,9 +149589,9 @@ export Descriptor_Unit_pion_SOV_7MSBr_20 is TEntityDescriptor
         ),
         TStrategicBattleModuleDescriptor
         (
-            CanBeInitialTarget = true
-            HasZoneOfControl = true
-            BattleRole = ~/EStrategicBattleRole/AuxiliarySupport
+            CanBeInitialTarget = True
+            HasZoneOfControl = True
+            BattleRole = ~/EStrategicBattleRole/Fighter
         ),
         TVisibilityModuleDescriptor
         (
@@ -149645,7 +149645,7 @@ export Descriptor_Unit_pion_SOV_7MSBr_3 is TEntityDescriptor
         ),
         TApparenceModuleDescriptor
         (
-            PickableObject      = true
+            PickableObject      = True
             Depiction           = $/GFX/Depiction/Gfx_pion_SOV_7MSBr_3
             ReferenceMesh       = $/GFX/DepictionResources/MeshModele_Socle_US
             BlackHoleKey        = "pion_SOV_7MSBr_3"
@@ -149655,7 +149655,7 @@ export Descriptor_Unit_pion_SOV_7MSBr_3 is TEntityDescriptor
             InfluenceStrength = 1.0
             MinimumInfluenceStrength = 0.0
             StrengthDecayPerSecond = 0.3
-            PreventsDecayInZone = false
+            PreventsDecayInZone = False
         ),
         ~/InfluencePositionModuleDescriptor,
         ~/InfluenceDataModuleDescriptor,
@@ -149684,9 +149684,9 @@ export Descriptor_Unit_pion_SOV_7MSBr_3 is TEntityDescriptor
         ),
         TStrategicBattleModuleDescriptor
         (
-            CanBeInitialTarget = true
-            HasZoneOfControl = true
-            BattleRole = ~/EStrategicBattleRole/AuxiliarySupport
+            CanBeInitialTarget = True
+            HasZoneOfControl = True
+            BattleRole = ~/EStrategicBattleRole/Fighter
         ),
         TVisibilityModuleDescriptor
         (
@@ -149740,7 +149740,7 @@ export Descriptor_Unit_pion_SOV_7MSBr_4 is TEntityDescriptor
         ),
         TApparenceModuleDescriptor
         (
-            PickableObject      = true
+            PickableObject      = True
             Depiction           = $/GFX/Depiction/Gfx_pion_SOV_7MSBr_4
             ReferenceMesh       = $/GFX/DepictionResources/MeshModele_Socle_US
             BlackHoleKey        = "pion_SOV_7MSBr_4"
@@ -149750,7 +149750,7 @@ export Descriptor_Unit_pion_SOV_7MSBr_4 is TEntityDescriptor
             InfluenceStrength = 1.0
             MinimumInfluenceStrength = 0.0
             StrengthDecayPerSecond = 0.3
-            PreventsDecayInZone = false
+            PreventsDecayInZone = False
         ),
         ~/InfluencePositionModuleDescriptor,
         ~/InfluenceDataModuleDescriptor,
@@ -149779,9 +149779,9 @@ export Descriptor_Unit_pion_SOV_7MSBr_4 is TEntityDescriptor
         ),
         TStrategicBattleModuleDescriptor
         (
-            CanBeInitialTarget = true
-            HasZoneOfControl = true
-            BattleRole = ~/EStrategicBattleRole/AuxiliarySupport
+            CanBeInitialTarget = True
+            HasZoneOfControl = True
+            BattleRole = ~/EStrategicBattleRole/Fighter
         ),
         TVisibilityModuleDescriptor
         (

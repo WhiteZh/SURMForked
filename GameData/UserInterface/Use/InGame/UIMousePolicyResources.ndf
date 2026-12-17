@@ -2,8 +2,8 @@
 // MouseWidget Selectors
 //--------------------------------------------------------
 
-// Wreck				  is 0x00120000
-// Crater				  is 0x00140000
+// Wreck				  is 0x00300000
+// Crater				  is 0x00400000
 
 MouseWidgetSelector_DefaultOrder is TUIMouseWidgetSelector_DefaultOrder
 (
@@ -117,8 +117,6 @@ MouseWidgetSelector_Attack is TUIMouseWidgetSelector_Attack
 
     EfficientShotRuleToken = "ER_ESEF"
     NotEfficientShotRuleToken = "ER_ESMA"
-
-    BlinkingInterval = 1.0
 
     TextColorMap = MAP
     [
