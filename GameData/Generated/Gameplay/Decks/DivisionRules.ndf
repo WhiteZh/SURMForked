@@ -127,8 +127,8 @@ Descriptor_Deck_Division_BEL_16e_Mecanisee_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV105_Sultan_para_BEL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -167,8 +167,8 @@ Descriptor_Deck_Division_BEL_16e_Mecanisee_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1BE_CMD_BEL
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -217,8 +217,8 @@ Descriptor_Deck_Division_BEL_16e_Mecanisee_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A5_CMD_BEL
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -250,8 +250,8 @@ Descriptor_Deck_Division_BEL_16e_Mecanisee_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_AIFV_B_50_BEL,$/GFX/Unit/Descriptor_Unit_AIFV_B_C25_BEL, $/GFX/Unit/Descriptor_Unit_AIFV_B_MILAN_BEL]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -277,8 +277,8 @@ Descriptor_Deck_Division_BEL_16e_Mecanisee_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Unimog_trans_BEL, $/GFX/Unit/Descriptor_Unit_M113A1B_BEL, $/GFX/Unit/Descriptor_Unit_M113A1B_MILAN_BEL]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -286,8 +286,8 @@ Descriptor_Deck_Division_BEL_16e_Mecanisee_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_LUX]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -303,8 +303,8 @@ Descriptor_Deck_Division_BEL_16e_Mecanisee_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M1025_Humvee_CMD_LUX
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -735,8 +735,8 @@ Descriptor_Deck_Division_BEL_Division_Mobilisation_multi_Rule is TDeckDivisionRu
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Unimog_trans_BEL, $/GFX/Unit/Descriptor_Unit_AIFV_B_50_BEL ]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -838,8 +838,8 @@ Descriptor_Deck_Division_BEL_Division_Mobilisation_multi_Rule is TDeckDivisionRu
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_BEL
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -915,8 +915,8 @@ Descriptor_Deck_Division_BEL_Division_Mobilisation_multi_Rule is TDeckDivisionRu
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Iltis_CMD_BEL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -971,16 +971,16 @@ Descriptor_Deck_Division_BEL_Division_Mobilisation_multi_Rule is TDeckDivisionRu
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M55_203mm_BEL
             AvailableWithoutTransport = True
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M75_CMD_BEL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1058,8 +1058,8 @@ Descriptor_Deck_Division_BEL_Division_Mobilisation_multi_Rule is TDeckDivisionRu
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Unimog_trans_BEL, $/GFX/Unit/Descriptor_Unit_M75_AIV_BEL ]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1085,8 +1085,8 @@ Descriptor_Deck_Division_BEL_Division_Mobilisation_multi_Rule is TDeckDivisionRu
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Unimog_trans_BEL ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1175,8 +1175,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AVGP_Cougar_CMD_CAN
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1252,8 +1252,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Iltis_trans_CAN, $/GFX/Unit/Descriptor_Unit_M113A1_Dozer_CAN ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1326,8 +1326,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_CAN
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -1370,8 +1370,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Iltis_CMD_CAN
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1386,8 +1386,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A3_CMD_CAN
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -1474,8 +1474,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M577_CAN
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1543,8 +1543,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_M35_trans_CAN, $/GFX/Unit/Descriptor_Unit_M113A1_reserve_CAN ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1561,8 +1561,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_AVGP_Grizzly_CAN, $/GFX/Unit/Descriptor_Unit_M113A1_CAN ]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -1597,8 +1597,8 @@ Descriptor_Deck_Division_CAN_1st_Canadian_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_M35_trans_CAN]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -1822,8 +1822,8 @@ Descriptor_Deck_Division_DK_Jyske_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_DK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -2245,16 +2245,16 @@ Descriptor_Deck_Division_DK_Ostre_Landkommando_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_F18_Hornet_SEAD_US
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_DK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -2653,8 +2653,8 @@ Descriptor_Deck_Division_ESP_Division_Brunete_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AMX_30_EM2_CMD_ESP
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -2677,8 +2677,8 @@ Descriptor_Deck_Division_ESP_Division_Brunete_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AMX_30_E_CMD_ESP
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -2719,8 +2719,8 @@ Descriptor_Deck_Division_ESP_Division_Brunete_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BMR_PC_ESP
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -2814,8 +2814,8 @@ Descriptor_Deck_Division_ESP_Division_Brunete_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Pegaso_3046_ESP, $/GFX/Unit/Descriptor_Unit_M113_ESP ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -2879,8 +2879,8 @@ Descriptor_Deck_Division_ESP_Division_Brunete_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_ESP
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -2974,8 +2974,8 @@ Descriptor_Deck_Division_ESP_Division_Brunete_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M110A2_Howz_ESP
             AvailableWithoutTransport = True
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -3014,8 +3014,8 @@ Descriptor_Deck_Division_ESP_Division_Brunete_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M577_ESP
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -3074,8 +3074,8 @@ Descriptor_Deck_Division_ESP_Division_Brunete_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Pegaso_3046_ESP, $/GFX/Unit/Descriptor_Unit_M113_ESP ]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -3312,8 +3312,8 @@ Descriptor_Deck_Division_ESP_Division_Guzman_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_ESP
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4052,8 +4052,8 @@ Descriptor_Deck_Division_FR_11e_Para_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_VLRA_trans_FR]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4088,8 +4088,8 @@ Descriptor_Deck_Division_FR_11e_Para_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_VLRA_trans_FR]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -4156,8 +4156,8 @@ Descriptor_Deck_Division_FR_11e_Para_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Super_Puma_FR]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4307,8 +4307,8 @@ Descriptor_Deck_Division_FR_152e_Infanterie_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AML_90_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4331,8 +4331,8 @@ Descriptor_Deck_Division_FR_152e_Infanterie_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AMX_13_90mm_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4578,8 +4578,8 @@ Descriptor_Deck_Division_FR_152e_Infanterie_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M201_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4638,8 +4638,8 @@ Descriptor_Deck_Division_FR_152e_Infanterie_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_TRM_2000_FR, $/GFX/Unit/Descriptor_Unit_VAB_Reserve_FR]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4674,8 +4674,8 @@ Descriptor_Deck_Division_FR_152e_Infanterie_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_TRM_2000_FR, $/GFX/Unit/Descriptor_Unit_VAB_FR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4692,8 +4692,8 @@ Descriptor_Deck_Division_FR_152e_Infanterie_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_TRM_2000_FR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -4801,8 +4801,8 @@ Descriptor_Deck_Division_FR_152e_Infanterie_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_VAB_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4839,8 +4839,8 @@ Descriptor_Deck_Division_FR_5e_Blindee_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AMX_10_PC_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4904,8 +4904,8 @@ Descriptor_Deck_Division_FR_5e_Blindee_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AMX_30_B2_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -4963,8 +4963,8 @@ Descriptor_Deck_Division_FR_5e_Blindee_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_AMX_10_P_FR, $/GFX/Unit/Descriptor_Unit_AMX_10_P_MILAN_FR, $/GFX/Unit/Descriptor_Unit_VAB_FR, $/GFX/Unit/Descriptor_Unit_VAB_MILAN_FR]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -5194,8 +5194,8 @@ Descriptor_Deck_Division_FR_5e_Blindee_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_TRM_2000_FR]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -5228,8 +5228,8 @@ Descriptor_Deck_Division_FR_5e_Blindee_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_TRM_2000_FR, $/GFX/Unit/Descriptor_Unit_AMX_13_VCI_12_7mm_FR, $/GFX/Unit/Descriptor_Unit_AMX_13_VCI_20mm_FR]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -5357,8 +5357,8 @@ Descriptor_Deck_Division_FR_6e_Blindee_Legere_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AMX_10_RC_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -5596,8 +5596,8 @@ Descriptor_Deck_Division_FR_6e_Blindee_Legere_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Jaguar_LGB_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -5612,8 +5612,8 @@ Descriptor_Deck_Division_FR_6e_Blindee_Legere_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Jaguar_SEAD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -5707,8 +5707,8 @@ Descriptor_Deck_Division_FR_6e_Blindee_Legere_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Berliet_GBU_15_FR, $/GFX/Unit/Descriptor_Unit_VAB_FR ]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -5725,8 +5725,8 @@ Descriptor_Deck_Division_FR_6e_Blindee_Legere_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Berliet_GBU_15_FR, $/GFX/Unit/Descriptor_Unit_VAB_Legion_FR ]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -5761,8 +5761,8 @@ Descriptor_Deck_Division_FR_6e_Blindee_Legere_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Berliet_GBU_15_FR, $/GFX/Unit/Descriptor_Unit_VAB_Legion_FR ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -5963,8 +5963,8 @@ Descriptor_Deck_Division_FR_Division_du_Rhin_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AMX_13_75mm_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -6096,8 +6096,8 @@ Descriptor_Deck_Division_FR_Division_du_Rhin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_TRM_2000_FR, $/GFX/Unit/Descriptor_Unit_AMX_13_VCI_12_7mm_FR, $/GFX/Unit/Descriptor_Unit_AMX_13_VCI_20mm_FR ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -6157,8 +6157,8 @@ Descriptor_Deck_Division_FR_Division_du_Rhin_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_FR
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),*/
         TDeckUniteRule
         (
@@ -6237,8 +6237,8 @@ Descriptor_Deck_Division_FR_Division_du_Rhin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Unimog_trans_RFA, $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_1_RFA ]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -6328,8 +6328,8 @@ Descriptor_Deck_Division_FR_Division_du_Rhin_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M48A2GA2_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -6429,8 +6429,8 @@ Descriptor_Deck_Division_FR_Division_du_Rhin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_TRM_2000_FR, $/GFX/Unit/Descriptor_Unit_AMX_13_VCI_12_7mm_FR ]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -6465,8 +6465,8 @@ Descriptor_Deck_Division_FR_Division_du_Rhin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_TRM_2000_FR, $/GFX/Unit/Descriptor_Unit_AMX_13_VCG_12_7mm_FR ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*        TDeckUniteRule
         (
@@ -6723,8 +6723,8 @@ Descriptor_Deck_Division_FR_ZdD_Paris_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -7122,8 +7122,8 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AMX_30_B_CMD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -7200,8 +7200,8 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M998_Humvee_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -7244,8 +7244,8 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_F117_Nighthawk_US
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 		TDeckUniteRule
         (
@@ -7373,8 +7373,8 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M998_Humvee_US, $/GFX/Unit/Descriptor_Unit_UH1H_Huey_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -7483,8 +7483,8 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_US]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule //now plt hq
         (
@@ -7659,16 +7659,16 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mirage_IV_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mirage_IV_SEAD_FR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -7748,8 +7748,8 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_TRM_2000_FR, $/GFX/Unit/Descriptor_Unit_VAB_FR]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -7757,8 +7757,8 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Bedford_MJ_4t_trans_UK, $/GFX/Unit/Descriptor_Unit_FV432_UK]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         /*TDeckUniteRule //I don't think these make sense wih the platon HQ available
         (
@@ -7802,8 +7802,8 @@ Descriptor_Deck_Division_NATO_Garnison_Berlin_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_TRM_2000_FR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -7933,8 +7933,8 @@ Descriptor_Deck_Division_NL_4e_Divisie_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AIFV_B_CMD_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8125,16 +8125,16 @@ Descriptor_Deck_Division_NL_4e_Divisie_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A1A1_CMD_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_2A4B_CMD_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8149,8 +8149,8 @@ Descriptor_Deck_Division_NL_4e_Divisie_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_2A4_CMD_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8173,8 +8173,8 @@ Descriptor_Deck_Division_NL_4e_Divisie_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M577_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8200,8 +8200,8 @@ Descriptor_Deck_Division_NL_4e_Divisie_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_AIFV_B_50_NL, $/GFX/Unit/Descriptor_Unit_AIFV_B_C25_NL]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8504,8 +8504,8 @@ Descriptor_Deck_Division_NL_CLKA_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_NL
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -8575,8 +8575,8 @@ Descriptor_Deck_Division_NL_CLKA_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A1A1_CMD_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8591,8 +8591,8 @@ Descriptor_Deck_Division_NL_CLKA_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_2A4B_CMD_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8607,8 +8607,8 @@ Descriptor_Deck_Division_NL_CLKA_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M110A2_HOWZ_NL
             AvailableWithoutTransport = True
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -8639,8 +8639,8 @@ Descriptor_Deck_Division_NL_CLKA_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M38A1_CMD_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8700,8 +8700,8 @@ Descriptor_Deck_Division_NL_CLKA_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_M38A1_NL, $/GFX/Unit/Descriptor_Unit_AIFV_B_50_NL ]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8762,8 +8762,8 @@ Descriptor_Deck_Division_NL_CLKA_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_DAF_YA_4400_NL, $/GFX/Unit/Descriptor_Unit_YP_408_APC_NL ]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -8833,8 +8833,8 @@ Descriptor_Deck_Division_NL_CLKA_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_YP_408_CMD_NL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -9060,8 +9060,8 @@ Descriptor_Deck_Division_POL_15_Zmechanizowana_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -9852,8 +9852,8 @@ Descriptor_Deck_Division_POL_20_Pancerna_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1_SP2_POL, $/GFX/Unit/Descriptor_Unit_BMP_2_POL]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -9937,8 +9937,8 @@ Descriptor_Deck_Division_POL_20_Pancerna_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55A_CMD_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -9953,8 +9953,8 @@ Descriptor_Deck_Division_POL_20_Pancerna_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M1_CMD_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -9969,8 +9969,8 @@ Descriptor_Deck_Division_POL_20_Pancerna_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M1_Wilk_CMD_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -9985,8 +9985,8 @@ Descriptor_Deck_Division_POL_20_Pancerna_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M_CMD_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10179,8 +10179,8 @@ Descriptor_Deck_Division_POL_4_Zmechanizowana_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_POL, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2_POL]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10389,8 +10389,8 @@ Descriptor_Deck_Division_POL_4_Zmechanizowana_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1_SP2_POL]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10440,8 +10440,8 @@ Descriptor_Deck_Division_POL_4_Zmechanizowana_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Star_266_POL, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2_POL, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2A_POL, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2P_POL, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2AM_POL]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10516,8 +10516,8 @@ Descriptor_Deck_Division_POL_4_Zmechanizowana_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55AM_Merida_CMD_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10622,8 +10622,8 @@ Descriptor_Deck_Division_POL_Korpus_Desantowy_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_ASU_85_CMD_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10742,8 +10742,8 @@ Descriptor_Deck_Division_POL_Korpus_Desantowy_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_GAZ_46_POL]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10914,8 +10914,8 @@ Descriptor_Deck_Division_POL_Korpus_Desantowy_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_GAZ_46_POL, $/GFX/Unit/Descriptor_Unit_OT_62_TOPAS_POL]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10941,8 +10941,8 @@ Descriptor_Deck_Division_POL_Korpus_Desantowy_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_POL, $/GFX/Unit/Descriptor_Unit_OT_62_TOPAS_POL, $/GFX/Unit/Descriptor_Unit_OT_62_TOPAS_2AP_POL, $/GFX/Unit/Descriptor_Unit_OT_62_TOPAS_SPG9_POL]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -10975,8 +10975,8 @@ Descriptor_Deck_Division_POL_Korpus_Desantowy_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_PT76B_CMD_Naval_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -11008,8 +11008,8 @@ Descriptor_Deck_Division_POL_Korpus_Desantowy_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_GAZ_66B_POL]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -11135,8 +11135,8 @@ Descriptor_Deck_Division_POL_Korpus_Desantowy_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55A_CMD_POL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -11381,8 +11381,8 @@ Descriptor_Deck_Division_RDA_20_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -11550,8 +11550,8 @@ Descriptor_Deck_Division_RDA_20_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24P_s8_AT2_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -11944,8 +11944,8 @@ Descriptor_Deck_Division_RDA_4_MSD_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BTR_70_DDR, $/GFX/Unit/Descriptor_Unit_MTLB_trans_DDR, $/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -11998,8 +11998,8 @@ Descriptor_Deck_Division_RDA_4_MSD_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -12293,16 +12293,16 @@ Descriptor_Deck_Division_RDA_4_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24P_s8_AT2_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24P_s8_AT_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -12392,8 +12392,8 @@ Descriptor_Deck_Division_RDA_4_MSD_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1_SP1_DDR, $/GFX/Unit/Descriptor_Unit_BMP_1_SP2_DDR, $/GFX/Unit/Descriptor_Unit_BMP_1P_DDR, $/GFX/Unit/Descriptor_Unit_BTR_50_DDR, $/GFX/Unit/Descriptor_Unit_BTR_70_DDR]
             MaxPackNumber = 5
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -12510,8 +12510,8 @@ Descriptor_Deck_Division_RDA_4_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55AM2_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -12526,8 +12526,8 @@ Descriptor_Deck_Division_RDA_4_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55A_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -12705,8 +12705,8 @@ Descriptor_Deck_Division_RDA_7_Panzer_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR, $/GFX/Unit/Descriptor_Unit_MTLB_trans_DDR, $/GFX/Unit/Descriptor_Unit_BTR_70_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         /*TDeckUniteRule //decide if assault units should be platoons or companies
         (
@@ -12900,8 +12900,8 @@ Descriptor_Deck_Division_RDA_7_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24P_s8_AT_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -12959,8 +12959,8 @@ Descriptor_Deck_Division_RDA_7_Panzer_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1_SP1_DDR, $/GFX/Unit/Descriptor_Unit_BMP_1_SP2_DDR, $/GFX/Unit/Descriptor_Unit_BMP_1P_DDR, $/GFX/Unit/Descriptor_Unit_BTR_50_DDR, $/GFX/Unit/Descriptor_Unit_BTR_70_DDR]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13069,8 +13069,8 @@ Descriptor_Deck_Division_RDA_7_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55AM2_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13085,8 +13085,8 @@ Descriptor_Deck_Division_RDA_7_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55A_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13101,8 +13101,8 @@ Descriptor_Deck_Division_RDA_7_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M1_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13117,8 +13117,8 @@ Descriptor_Deck_Division_RDA_7_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 5
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13133,8 +13133,8 @@ Descriptor_Deck_Division_RDA_7_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13269,8 +13269,8 @@ Descriptor_Deck_Division_RDA_9_Panzer_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR, $/GFX/Unit/Descriptor_Unit_MTLB_trans_DDR, $/GFX/Unit/Descriptor_Unit_BTR_70_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -13465,8 +13465,8 @@ Descriptor_Deck_Division_RDA_9_Panzer_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1_SP1_DDR, $/GFX/Unit/Descriptor_Unit_BMP_1_SP2_DDR, $/GFX/Unit/Descriptor_Unit_BMP_1P_DDR, $/GFX/Unit/Descriptor_Unit_BMP_1P_Konkurs_DDR, $/GFX/Unit/Descriptor_Unit_BMP_2_DDR]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13558,8 +13558,8 @@ Descriptor_Deck_Division_RDA_9_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M1_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13582,16 +13582,16 @@ Descriptor_Deck_Division_RDA_9_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72S_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13773,8 +13773,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         /*TDeckUniteRule
         (
@@ -13872,8 +13872,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_W50_LA_A_DDR, $/GFX/Unit/Descriptor_Unit_SPW_152K_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -13996,8 +13996,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24P_s8_AT2_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14063,8 +14063,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_SPW_152K_DDR, $/GFX/Unit/Descriptor_Unit_BTR_50_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14106,8 +14106,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_PT76B_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14131,8 +14131,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_W50_LA_A_DDR, $/GFX/Unit/Descriptor_Unit_SPW_152K_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14176,8 +14176,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = False
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_GAZ_66B_SOV, $/GFX/Unit/Descriptor_Unit_Mi_2_trans_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_non_arme_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_SOV]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14242,8 +14242,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T54B_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14258,8 +14258,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55A_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14290,8 +14290,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T62M_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14347,8 +14347,8 @@ Descriptor_Deck_Division_RDA_KdA_Bezirk_Erfurt_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR, $/GFX/Unit/Descriptor_Unit_PSzH_IV_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14483,8 +14483,8 @@ Descriptor_Deck_Division_RDA_Rugen_Gruppierung_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_W50_LA_A_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14740,8 +14740,8 @@ Descriptor_Deck_Division_RDA_Rugen_Gruppierung_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_W50_LA_A_DDR, $/GFX/Unit/Descriptor_Unit_BTR_70_DDR]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14749,8 +14749,8 @@ Descriptor_Deck_Division_RDA_Rugen_Gruppierung_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Star_266_POL, $/GFX/Unit/Descriptor_Unit_OT_62_TOPAS_POL]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14810,8 +14810,8 @@ Descriptor_Deck_Division_RDA_Rugen_Gruppierung_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_W50_LA_A_DDR, $/GFX/Unit/Descriptor_Unit_SPW_152K_DDR]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14919,8 +14919,8 @@ Descriptor_Deck_Division_RDA_Rugen_Gruppierung_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55A_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -14935,8 +14935,8 @@ Descriptor_Deck_Division_RDA_Rugen_Gruppierung_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -15215,8 +15215,8 @@ Descriptor_Deck_Division_RFA_2_PzGrenadier_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Unimog_trans_RFA]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -15333,8 +15333,8 @@ Descriptor_Deck_Division_RFA_2_PzGrenadier_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Unimog_trans_RFA,$/GFX/Unit/Descriptor_Unit_M113A1G_RFA,]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -15391,8 +15391,8 @@ Descriptor_Deck_Division_RFA_2_PzGrenadier_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A5_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
 					),
         TDeckUniteRule
         (
@@ -15407,8 +15407,8 @@ Descriptor_Deck_Division_RFA_2_PzGrenadier_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_2A3_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -15516,8 +15516,8 @@ Descriptor_Deck_Division_RFA_2_PzGrenadier_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M113A1G_RFA, $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_1_RFA, $/GFX/Unit/Descriptor_Unit_Marder_1A2_RFA, $/GFX/Unit/Descriptor_Unit_Marder_1A3_RFA]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule //panzergrens with dismount MILAN
         (
@@ -15825,8 +15825,8 @@ Descriptor_Deck_Division_RFA_1_Luftlande_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_F4F_Phantom_II_LGB_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -15906,8 +15906,8 @@ Descriptor_Deck_Division_RFA_1_Luftlande_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = true
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_CH53G_trans_RFA ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -15960,8 +15960,8 @@ Descriptor_Deck_Division_RFA_1_Luftlande_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Iltis_trans_RFA, $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_1_RFA, $/GFX/Unit/Descriptor_Unit_UH1D_RFA ]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16072,8 +16072,8 @@ Descriptor_Deck_Division_RFA_1_Luftlande_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A1A2_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16088,8 +16088,8 @@ Descriptor_Deck_Division_RFA_1_Luftlande_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A1_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16144,8 +16144,8 @@ Descriptor_Deck_Division_RFA_1_Luftlande_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M577_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16198,8 +16198,8 @@ Descriptor_Deck_Division_RFA_1_Luftlande_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_M113A1G_RFA, $/GFX/Unit/Descriptor_Unit_Marder_1A1_RFA ]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16521,8 +16521,8 @@ Descriptor_Deck_Division_RFA_5_Panzer_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Unimog_trans_RFA, $/GFX/Unit/Descriptor_Unit_M113A1G_RFA] // $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_1_RFA, $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_MILAN_RFA]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16571,8 +16571,8 @@ Descriptor_Deck_Division_RFA_5_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A5_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16587,8 +16587,8 @@ Descriptor_Deck_Division_RFA_5_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_2A3_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16603,8 +16603,8 @@ Descriptor_Deck_Division_RFA_5_Panzer_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_2A4_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16720,8 +16720,8 @@ Descriptor_Deck_Division_RFA_5_Panzer_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Marder_1A2_RFA,   $/GFX/Unit/Descriptor_Unit_Marder_1A3_RFA]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -16980,8 +16980,8 @@ Descriptor_Deck_Division_RFA_6_PzGrenadier_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -17139,8 +17139,8 @@ Descriptor_Deck_Division_RFA_6_PzGrenadier_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M107A2_175mm_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -17436,8 +17436,8 @@ Descriptor_Deck_Division_RFA_TerrKdo_Sud_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = False
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Iltis_trans_RFA]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -17546,8 +17546,8 @@ Descriptor_Deck_Division_RFA_TerrKdo_Sud_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Unimog_trans_RFA]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -17680,8 +17680,8 @@ Descriptor_Deck_Division_RFA_TerrKdo_Sud_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_US, $/GFX/Unit/Descriptor_Unit_CH47_Chinook_US]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -17760,8 +17760,8 @@ Descriptor_Deck_Division_RFA_TerrKdo_Sud_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Iltis_trans_RFA, $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_1_RFA, $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_MILAN_RFA]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -17803,8 +17803,8 @@ Descriptor_Deck_Division_RFA_TerrKdo_Sud_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Leopard_1A1_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -17835,8 +17835,8 @@ Descriptor_Deck_Division_RFA_TerrKdo_Sud_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M48A2GA2_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -17918,8 +17918,8 @@ Descriptor_Deck_Division_RFA_TerrKdo_Sud_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Super_Puma_FR]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18135,8 +18135,8 @@ Descriptor_Deck_Division_RFA_VTK_42_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18507,8 +18507,8 @@ Descriptor_Deck_Division_SOV_119IndTkBrig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BTR_60_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18516,8 +18516,8 @@ Descriptor_Deck_Division_SOV_119IndTkBrig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_SOV, $/GFX/Unit/Descriptor_Unit_BTR_60_SOV]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18614,8 +18614,8 @@ Descriptor_Deck_Division_SOV_119IndTkBrig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_MTLB_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18654,40 +18654,40 @@ Descriptor_Deck_Division_SOV_119IndTkBrig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24VP_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_AA_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_AT_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_8K_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18755,8 +18755,8 @@ Descriptor_Deck_Division_SOV_119IndTkBrig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1P_Konkurs_SOV]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18773,8 +18773,8 @@ Descriptor_Deck_Division_SOV_119IndTkBrig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_GAZ_66B_SOV, $/GFX/Unit/Descriptor_Unit_Mi_2_trans_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_non_arme_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_SOV]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18831,8 +18831,8 @@ Descriptor_Deck_Division_SOV_119IndTkBrig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T80BV_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 5
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18855,8 +18855,8 @@ Descriptor_Deck_Division_SOV_119IndTkBrig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_TOS1_Buratino_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18977,8 +18977,8 @@ Descriptor_Deck_Division_SOV_157_Rifle_multi_Rule is TDeckDivisionRule //needs w
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BTR_152S_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -18993,8 +18993,8 @@ Descriptor_Deck_Division_SOV_157_Rifle_multi_Rule is TDeckDivisionRule //needs w
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BTR_40B_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19046,8 +19046,8 @@ Descriptor_Deck_Division_SOV_157_Rifle_multi_Rule is TDeckDivisionRule //needs w
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_SOV
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -19283,8 +19283,8 @@ Descriptor_Deck_Division_SOV_157_Rifle_multi_Rule is TDeckDivisionRule //needs w
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Ural_4320_trans_SOV, $/GFX/Unit/Descriptor_Unit_BTR_152K_SOV]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19400,8 +19400,8 @@ Descriptor_Deck_Division_SOV_157_Rifle_multi_Rule is TDeckDivisionRule //needs w
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55AM_1_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19416,8 +19416,8 @@ Descriptor_Deck_Division_SOV_157_Rifle_multi_Rule is TDeckDivisionRule //needs w
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55A_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19448,8 +19448,8 @@ Descriptor_Deck_Division_SOV_157_Rifle_multi_Rule is TDeckDivisionRule //needs w
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_UAZ_469_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19495,8 +19495,8 @@ Descriptor_Deck_Division_SOV_17_Gds_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_2S7M_Malka_SOV
             AvailableWithoutTransport = True
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),*/
         TDeckUniteRule
         (
@@ -19594,8 +19594,8 @@ Descriptor_Deck_Division_SOV_17_Gds_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_UAZ_469_SOV, $/GFX/Unit/Descriptor_Unit_BTR_70_SOV ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19629,8 +19629,8 @@ Descriptor_Deck_Division_SOV_17_Gds_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_SOV
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),*/
 		TDeckUniteRule
         (
@@ -19744,8 +19744,8 @@ Descriptor_Deck_Division_SOV_17_Gds_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_GAZ_66_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_non_arme_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_SOV ]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19879,8 +19879,8 @@ Descriptor_Deck_Division_SOV_17_Gds_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_UAZ_469_SOV, $/GFX/Unit/Descriptor_Unit_BMP_1_SP2_SOV, $/GFX/Unit/Descriptor_Unit_BMP_1P_SOV ]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19915,8 +19915,8 @@ Descriptor_Deck_Division_SOV_17_Gds_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Ural_4320_trans_SOV, $/GFX/Unit/Descriptor_Unit_BTR_152K_SOV ]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19981,8 +19981,8 @@ Descriptor_Deck_Division_SOV_17_Gds_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T10M_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -19997,8 +19997,8 @@ Descriptor_Deck_Division_SOV_17_Gds_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T64A_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -20205,8 +20205,8 @@ Descriptor_Deck_Division_SOV_1_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -20323,32 +20323,32 @@ Descriptor_Deck_Division_SOV_1_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24P_Atakax4_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24P_Atakax8_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT2_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -20688,8 +20688,8 @@ Descriptor_Deck_Division_SOV_25_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_SOV, $/GFX/Unit/Descriptor_Unit_GAZ_46_SOV, $/GFX/Unit/Descriptor_Unit_MTLB_transp_SOV]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -20892,8 +20892,8 @@ Descriptor_Deck_Division_SOV_25_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1P_Konkurs_SOV, $/GFX/Unit/Descriptor_Unit_BMP_1P_Konkurs_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2AG_SOV]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -20984,8 +20984,8 @@ Descriptor_Deck_Division_SOV_25_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T64A_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -21024,8 +21024,8 @@ Descriptor_Deck_Division_SOV_25_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T64BV_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -21040,8 +21040,8 @@ Descriptor_Deck_Division_SOV_25_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T64B_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -21110,8 +21110,8 @@ Descriptor_Deck_Division_SOV_27_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_2S3M1_Akatsiya_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -21220,8 +21220,8 @@ Descriptor_Deck_Division_SOV_27_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BTR_80_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -21521,8 +21521,8 @@ Descriptor_Deck_Division_SOV_27_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T80BV_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -21736,8 +21736,8 @@ Descriptor_Deck_Division_SOV_2_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -21916,16 +21916,16 @@ Descriptor_Deck_Division_SOV_2_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24K_reco_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT2_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -22162,8 +22162,8 @@ Descriptor_Deck_Division_SOV_31_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_UAZ_469_SOV ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -22197,8 +22197,8 @@ Descriptor_Deck_Division_SOV_31_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_SOV
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
 		TDeckUniteRule
         (
@@ -22376,32 +22376,32 @@ Descriptor_Deck_Division_SOV_31_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24K_reco_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_AT_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT2_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -22528,8 +22528,8 @@ Descriptor_Deck_Division_SOV_31_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Praga_V3S_TCH, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2A_TCH ]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -22588,8 +22588,8 @@ Descriptor_Deck_Division_SOV_31_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72B_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -22604,8 +22604,8 @@ Descriptor_Deck_Division_SOV_31_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M1_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -22620,8 +22620,8 @@ Descriptor_Deck_Division_SOV_31_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -22735,16 +22735,16 @@ Descriptor_Deck_Division_SOV_336_Naval_Brigade_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BAV_485_Naval_supply_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 12
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BM21_1_Grad_Naval_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -22846,16 +22846,16 @@ Descriptor_Deck_Division_SOV_336_Naval_Brigade_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Ka_29_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Kalmar_supply_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -23111,8 +23111,8 @@ Descriptor_Deck_Division_SOV_336_Naval_Brigade_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Su_24M_LGB_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -23363,8 +23363,8 @@ Descriptor_Deck_Division_SOV_35_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Mi_2_trans_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_non_arme_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8MTV_SOV]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
 		),
         TDeckUniteRule
         (
@@ -23399,8 +23399,8 @@ Descriptor_Deck_Division_SOV_35_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_SOV]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -23522,16 +23522,16 @@ Descriptor_Deck_Division_SOV_35_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Ka_50_AA_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Ka_50_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -23829,8 +23829,8 @@ Descriptor_Deck_Division_SOV_35_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_GAZ_66B_SOV, $/GFX/Unit/Descriptor_Unit_Mi_2_trans_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_non_arme_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_SOV]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -23871,8 +23871,8 @@ Descriptor_Deck_Division_SOV_35_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T64BV_CMD_SOV
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -23895,8 +23895,8 @@ Descriptor_Deck_Division_SOV_35_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T62M_CMD_SOV
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -23961,8 +23961,8 @@ Descriptor_Deck_Division_SOV_35_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMD_1_SOV, $/GFX/Unit/Descriptor_Unit_BMD_1P_SOV, $/GFX/Unit/Descriptor_Unit_BMD_2_SOV, $/GFX/Unit/Descriptor_Unit_BTR_D_SOV]
             MaxPackNumber = 5
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -24120,8 +24120,8 @@ Descriptor_Deck_Division_SOV_39_Gds_Rifle_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1P_Konkurs_SOV, $/GFX/Unit/Descriptor_Unit_BMP_1PG_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2_SOV, $/GFX/Unit/Descriptor_Unit_BTR_60_SOV, $/GFX/Unit/Descriptor_Unit_UAZ_469_SOV]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -24425,8 +24425,8 @@ Descriptor_Deck_Division_SOV_39_Gds_Rifle_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1P_Konkurs_SOV, $/GFX/Unit/Descriptor_Unit_BMP_1PG_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2D_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2AG_SOV, $/GFX/Unit/Descriptor_Unit_BTR_60_SOV, $/GFX/Unit/Descriptor_Unit_MTLB_transp_SOV]
             MaxPackNumber = 5
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -24582,8 +24582,8 @@ Descriptor_Deck_Division_SOV_39_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T62M_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -24598,8 +24598,8 @@ Descriptor_Deck_Division_SOV_39_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T80BV_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -24614,8 +24614,8 @@ Descriptor_Deck_Division_SOV_39_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T80B_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule //infantry regiments use 12 tank companies + cmd
         (
@@ -24792,8 +24792,8 @@ Descriptor_Deck_Division_SOV_4_Gds_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_2_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2AG_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2D_SOV]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -25013,8 +25013,8 @@ Descriptor_Deck_Division_SOV_4_Gds_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_2_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2AG_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2D_SOV]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -25129,8 +25129,8 @@ Descriptor_Deck_Division_SOV_4_Gds_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T80BV_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 5
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -25322,8 +25322,8 @@ Descriptor_Deck_Division_SOV_56_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BTR_70D_SOV, $/GFX/Unit/Descriptor_Unit_GTMU_1D_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2D_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_non_arme_SOV]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -25376,8 +25376,8 @@ Descriptor_Deck_Division_SOV_56_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_LUAZ_967M_SOV, $/GFX/Unit/Descriptor_Unit_GTMU_1D_SOV, $/GFX/Unit/Descriptor_Unit_BTR_70D_SOV, $/GFX/Unit/Descriptor_Unit_Mi_8TV_non_arme_SOV, $/GFX/Unit/Descriptor_Unit_Ural_4320_Metla_SOV]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -25768,8 +25768,8 @@ Descriptor_Deck_Division_SOV_56_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T62MD_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -25785,8 +25785,8 @@ Descriptor_Deck_Division_SOV_56_AirAslt_Brig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = true
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Mi_8TV_non_arme_SOV]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -25842,8 +25842,8 @@ Descriptor_Deck_Division_SOV_56_AirAslt_Brig_multi_CLONE_Rule is TDeckDivisionRu
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
     ]
 )
@@ -26468,8 +26468,8 @@ Descriptor_Deck_Division_SOV_6IndMSBrig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1P_SOV, $/GFX/Unit/Descriptor_Unit_BMP_1PG_SOV]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         /*TDeckUniteRule
         (
@@ -26538,8 +26538,8 @@ Descriptor_Deck_Division_SOV_6IndMSBrig_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T64BV_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -26603,8 +26603,8 @@ Descriptor_Deck_Division_SOV_6IndMSBrig_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = False
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR, $/GFX/Unit/Descriptor_Unit_PSzH_IV_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -26780,8 +26780,8 @@ Descriptor_Deck_Division_SOV_71_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -27173,8 +27173,8 @@ Descriptor_Deck_Division_SOV_76_VDV_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BMD_1_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -27334,8 +27334,8 @@ Descriptor_Deck_Division_SOV_76_VDV_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_LUAZ_967M_CMD_VDV_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -27678,8 +27678,8 @@ Descriptor_Deck_Division_SOV_79_Gds_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1P_Konkurs_SOV, $/GFX/Unit/Descriptor_Unit_BMP_1PG_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2_SOV]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -27933,8 +27933,8 @@ Descriptor_Deck_Division_SOV_79_Gds_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_BMP_1P_Konkurs_SOV, $/GFX/Unit/Descriptor_Unit_BMP_1PG_SOV, $/GFX/Unit/Descriptor_Unit_BMP_2_SOV]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -28066,8 +28066,8 @@ Descriptor_Deck_Division_SOV_79_Gds_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T80BV_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 5
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -28082,8 +28082,8 @@ Descriptor_Deck_Division_SOV_79_Gds_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T80B_CMD_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -28355,8 +28355,8 @@ Descriptor_Deck_Division_SOV_79_Gds_Tank_multi_HB_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_MTLB_supply_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 100
-            NumberOfUnitInPack = 100
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -28691,8 +28691,8 @@ Descriptor_Deck_Division_SOV_79_Gds_Tank_multi_HB_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Ural_4320_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 100
-            NumberOfUnitInPack = 100
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
     ]
 )
@@ -28894,8 +28894,8 @@ Descriptor_Deck_Division_SOV_94_Gds_Rifle_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -30139,8 +30139,8 @@ Descriptor_Deck_Division_SOV_DON_100_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -30267,24 +30267,24 @@ Descriptor_Deck_Division_SOV_DON_100_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24P_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_AA_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_AT_SOV
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -30600,8 +30600,8 @@ Descriptor_Deck_Division_TCH_19_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_2S7_Pion_TCH
             AvailableWithoutTransport = True
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -30635,8 +30635,8 @@ Descriptor_Deck_Division_TCH_19_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BMP_1_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -30711,8 +30711,8 @@ Descriptor_Deck_Division_TCH_19_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_TCH
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -30842,24 +30842,24 @@ Descriptor_Deck_Division_TCH_19_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_AT_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT2_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_RKT_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -30925,8 +30925,8 @@ Descriptor_Deck_Division_TCH_19_MSD_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_BMP_1_SP2_TCH, $/GFX/Unit/Descriptor_Unit_BMP_2_TCH ]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31093,8 +31093,8 @@ Descriptor_Deck_Division_TCH_19_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55AM1_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31109,8 +31109,8 @@ Descriptor_Deck_Division_TCH_19_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M1_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31134,8 +31134,8 @@ Descriptor_Deck_Division_TCH_19_MSD_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Mi_2_trans_TCH, $/GFX/Unit/Descriptor_Unit_Mi_8T_non_arme_TCH, $/GFX/Unit/Descriptor_Unit_Mi_8TV_TCH ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31191,8 +31191,8 @@ Descriptor_Deck_Division_TCH_1_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BMP_1_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31207,8 +31207,8 @@ Descriptor_Deck_Division_TCH_1_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_BMP_2_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31259,8 +31259,8 @@ Descriptor_Deck_Division_TCH_1_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_TCH
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -31454,8 +31454,8 @@ Descriptor_Deck_Division_TCH_1_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_BMP_1_SP2_TCH, $/GFX/Unit/Descriptor_Unit_BMP_2_TCH ]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31480,8 +31480,8 @@ Descriptor_Deck_Division_TCH_1_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31564,16 +31564,16 @@ Descriptor_Deck_Division_TCH_1_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M_CMD_noSmoke_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31596,8 +31596,8 @@ Descriptor_Deck_Division_TCH_1_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72S_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -31799,8 +31799,8 @@ Descriptor_Deck_Division_TCH_2_MSD_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32363,8 +32363,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_TCH
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
         TDeckUniteRule
         (
@@ -32566,8 +32566,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_UAZ_469_trans_TCH ]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32635,8 +32635,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_OT_65_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32651,8 +32651,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_OT_810D_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32692,8 +32692,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_UAZ_469_trans_TCH, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2_TCH, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2A_TCH, $/GFX/Unit/Descriptor_Unit_OT_62_TOPAS_2A_TCH, $/GFX/Unit/Descriptor_Unit_OT_62_TOPAS_2B_TCH ]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32719,8 +32719,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [ $/GFX/Unit/Descriptor_Unit_Praga_V3S_TCH, $/GFX/Unit/Descriptor_Unit_OT_64_SKOT_2A_TCH, $/GFX/Unit/Descriptor_Unit_OT_62_TOPAS_2B_TCH ]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32779,8 +32779,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Su_22_RKT2_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32803,8 +32803,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T54B_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32819,8 +32819,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T72M_CMD_noSmoke_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32843,8 +32843,8 @@ Descriptor_Deck_Division_TCH_303_Tank_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_UAZ_469_CMD_TCH
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
     ]
 )
@@ -32949,8 +32949,8 @@ Descriptor_Deck_Division_UK_1st_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Challenger_1_Mk1_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -32965,8 +32965,8 @@ Descriptor_Deck_Division_UK_1st_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Challenger_1_Mk3_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 		TDeckUniteRule
         (
@@ -33085,8 +33085,8 @@ Descriptor_Deck_Division_UK_1st_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV4201_Chieftain_Mk11_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33101,8 +33101,8 @@ Descriptor_Deck_Division_UK_1st_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV4201_Chieftain_Mk9_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33117,8 +33117,8 @@ Descriptor_Deck_Division_UK_1st_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV432_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33242,8 +33242,8 @@ Descriptor_Deck_Division_UK_1st_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_LandRover_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33292,8 +33292,8 @@ Descriptor_Deck_Division_UK_1st_Armoured_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_LandRover_UK, $/GFX/Unit/Descriptor_Unit_Lynx_AH_Mk1_UK]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33337,8 +33337,8 @@ Descriptor_Deck_Division_UK_1st_Armoured_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Bedford_MJ_4t_trans_UK, $/GFX/Unit/Descriptor_Unit_FV432_UK, $/GFX/Unit/Descriptor_Unit_MCV_80_Warrior_UK]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33464,8 +33464,8 @@ Descriptor_Deck_Division_UK_2nd_Infantry_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Saxon_UK, $/GFX/Unit/Descriptor_Unit_Lynx_AH_Mk1_UK, $/GFX/Unit/Descriptor_Unit_Lynx_AH_Mk7_SNEB_UK]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33556,8 +33556,8 @@ Descriptor_Deck_Division_UK_2nd_Infantry_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Challenger_1_Mk1_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33807,8 +33807,8 @@ Descriptor_Deck_Division_UK_2nd_Infantry_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Iltis_trans_RFA, $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_1_RFA, $/GFX/Unit/Descriptor_Unit_TPZ_Fuchs_MILAN_RFA]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33848,8 +33848,8 @@ Descriptor_Deck_Division_UK_2nd_Infantry_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_LandRover_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33904,8 +33904,8 @@ Descriptor_Deck_Division_UK_2nd_Infantry_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M48A2GA2_CMD_RFA
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -33982,8 +33982,8 @@ Descriptor_Deck_Division_UK_2nd_Infantry_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_MCV_80_Warrior_UK, $/GFX/Unit/Descriptor_Unit_FV432_UK, $/GFX/Unit/Descriptor_Unit_Bedford_MJ_4t_trans_UK]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34070,8 +34070,8 @@ Descriptor_Deck_Division_UK_2nd_Infantry_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Bedford_MJ_4t_trans_UK, $/GFX/Unit/Descriptor_Unit_FV603_Saracen_UK]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34312,8 +34312,8 @@ Descriptor_Deck_Division_UK_4th_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV4201_Chieftain_Mk11_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34328,8 +34328,8 @@ Descriptor_Deck_Division_UK_4th_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV4201_Chieftain_Mk6_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34344,8 +34344,8 @@ Descriptor_Deck_Division_UK_4th_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV4201_Chieftain_Mk9_CMD_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34490,8 +34490,8 @@ Descriptor_Deck_Division_UK_4th_Armoured_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M107A2_175mm_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34535,8 +34535,8 @@ Descriptor_Deck_Division_UK_4th_Armoured_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Saxon_UK, $/GFX/Unit/Descriptor_Unit_FV432_UK]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34588,8 +34588,8 @@ Descriptor_Deck_Division_UK_4th_Armoured_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Bedford_MJ_4t_trans_UK]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34815,8 +34815,8 @@ Descriptor_Deck_Division_UK_5th_Airborne_Brigade_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV101_Scorpion_para_CMD_BEL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34863,8 +34863,8 @@ Descriptor_Deck_Division_UK_5th_Airborne_Brigade_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FV107_Scimitar_para_CMD_BEL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -34898,8 +34898,8 @@ Descriptor_Deck_Division_UK_5th_Airborne_Brigade_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Unimog_trans_RFA]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -35150,8 +35150,8 @@ Descriptor_Deck_Division_UK_5th_Airborne_Brigade_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Unimog_U1350L_BEL, $/GFX/Unit/Descriptor_Unit_Unimog_U1350L_Para_BEL]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -35168,8 +35168,8 @@ Descriptor_Deck_Division_UK_5th_Airborne_Brigade_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_LandRover_UK, $/GFX/Unit/Descriptor_Unit_Supacat_ATMP_UK]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -35177,8 +35177,8 @@ Descriptor_Deck_Division_UK_5th_Airborne_Brigade_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_LandRover_UK, $/GFX/Unit/Descriptor_Unit_Supacat_ATMP_UK]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 /*         TDeckUniteRule
         (
@@ -35213,8 +35213,8 @@ Descriptor_Deck_Division_UK_5th_Airborne_Brigade_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_LandRover_UK, $/GFX/Unit/Descriptor_Unit_CH47_Chinook_UK]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -35482,8 +35482,8 @@ Descriptor_Deck_Division_UK_London_HDR_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_UK
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -35987,8 +35987,8 @@ Descriptor_Deck_Division_US_101st_Airmobile_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_US, $/GFX/Unit/Descriptor_Unit_UH60A_Black_Hawk_US]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -36123,8 +36123,8 @@ Descriptor_Deck_Division_US_101st_Airmobile_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_MH47D_Super_Chinook_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -36446,8 +36446,8 @@ Descriptor_Deck_Division_US_11ACR_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = False
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UH60A_Black_Hawk_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -36591,8 +36591,8 @@ Descriptor_Deck_Division_US_11ACR_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_F16E_SEAD_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -36714,8 +36714,8 @@ Descriptor_Deck_Division_US_11ACR_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M1A1_Abrams_CMD_cav_US
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1 //ACR HQ is one tank not two in scout troops
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -36813,8 +36813,8 @@ Descriptor_Deck_Division_US_11ACR_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = False
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_Marder_1A3_MILAN_RFA]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -36857,8 +36857,8 @@ Descriptor_Deck_Division_US_11ACR_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_UH60A_CO_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -37450,8 +37450,8 @@ Descriptor_Deck_Division_US_1st_Cavalry_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AH64_Apache_US
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -37562,8 +37562,8 @@ Descriptor_Deck_Division_US_1st_Cavalry_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_F16C_LGB_US
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -37594,8 +37594,8 @@ Descriptor_Deck_Division_US_1st_Cavalry_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -38036,8 +38036,8 @@ Descriptor_Deck_Division_US_24th_Inf_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UH1H_Huey_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -38617,8 +38617,8 @@ Descriptor_Deck_Division_US_26th_Inf_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_A7E_Corsair_II_LGB_US
             AvailableWithoutTransport = True
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -38716,8 +38716,8 @@ Descriptor_Deck_Division_US_26th_Inf_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_US
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -39187,8 +39187,8 @@ Descriptor_Deck_Division_US_2nd_Marine_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_AH1W_SuperCobra_AT_US
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -39373,8 +39373,8 @@ Descriptor_Deck_Division_US_2nd_Marine_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_LARC_60_supply_US
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -39397,8 +39397,8 @@ Descriptor_Deck_Division_US_2nd_Marine_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_LAV_L_US
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 12
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -39445,8 +39445,8 @@ Descriptor_Deck_Division_US_2nd_Marine_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M110A2_USMC_US
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -39681,8 +39681,8 @@ Descriptor_Deck_Division_US_35th_Inf_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_F111F_Aardvark_LGB2_US
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -39840,8 +39840,8 @@ Descriptor_Deck_Division_US_35th_Inf_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M151_MUTT_CMD_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -39856,8 +39856,8 @@ Descriptor_Deck_Division_US_35th_Inf_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M577_US
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -40009,8 +40009,8 @@ Descriptor_Deck_Division_US_35th_Inf_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M35_trans_US, $/GFX/Unit/Descriptor_Unit_M113A1_NG_US]
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -40184,8 +40184,8 @@ Descriptor_Deck_Division_US_3rd_Arm_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UH60A_Black_Hawk_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -40220,8 +40220,8 @@ Descriptor_Deck_Division_US_3rd_Arm_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M113A3_US, $/GFX/Unit/Descriptor_Unit_M35_trans_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -40646,8 +40646,8 @@ Descriptor_Deck_Division_US_3rd_Arm_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_UH60A_CO_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -40676,8 +40676,8 @@ Descriptor_Deck_Division_US_6th_Light_multi_Rule is TDeckDivisionRule //needs wo
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_A6E_Intruder_SEAD_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -40888,8 +40888,8 @@ Descriptor_Deck_Division_US_6th_Light_multi_Rule is TDeckDivisionRule //needs wo
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_US
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ), */
 		TDeckUniteRule
         (
@@ -41023,8 +41023,8 @@ Descriptor_Deck_Division_US_6th_Light_multi_Rule is TDeckDivisionRule //needs wo
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_US]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -41058,8 +41058,8 @@ Descriptor_Deck_Division_US_6th_Light_multi_Rule is TDeckDivisionRule //needs wo
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M1025_Humvee_CMD_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -41106,8 +41106,8 @@ Descriptor_Deck_Division_US_6th_Light_multi_Rule is TDeckDivisionRule //needs wo
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M577_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -41422,8 +41422,8 @@ Descriptor_Deck_Division_US_82nd_Airborne_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_CH47_Chinook_US, $/GFX/Unit/Descriptor_Unit_UH60A_Black_Hawk_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule//aerorifle plt-HQ
         (
@@ -41449,8 +41449,8 @@ Descriptor_Deck_Division_US_82nd_Airborne_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_US]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -41476,8 +41476,8 @@ Descriptor_Deck_Division_US_82nd_Airborne_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_US]
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -41799,8 +41799,8 @@ Descriptor_Deck_Division_US_82nd_Airborne_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = true
 						AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_CH47_Chinook_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
 		TDeckUniteRule
         (
@@ -42017,8 +42017,8 @@ Descriptor_Deck_Division_US_8th_Inf_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UH60A_Black_Hawk_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -42042,8 +42042,8 @@ Descriptor_Deck_Division_US_8th_Inf_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M113A3_US, $/GFX/Unit/Descriptor_Unit_M151_MUTT_trans_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -42559,8 +42559,8 @@ Descriptor_Deck_Division_US_8th_Inf_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_UH60A_CO_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -42659,8 +42659,8 @@ Descriptor_Deck_Division_US_9th_Mot_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_US, $/GFX/Unit/Descriptor_Unit_M998_Humvee_HMG_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -42864,8 +42864,8 @@ Descriptor_Deck_Division_US_9th_Mot_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M1038_Humvee_US, $/GFX/Unit/Descriptor_Unit_M998_Humvee_HMG_US, $/GFX/Unit/Descriptor_Unit_M998_Humvee_AGL_US, $/GFX/Unit/Descriptor_Unit_UH60A_Black_Hawk_US]
             MaxPackNumber = 4
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule //now plt hq
         (
@@ -42971,8 +42971,8 @@ Descriptor_Deck_Division_US_9th_Mot_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_M60A3_CMD_US
             AvailableWithoutTransport = true
             MaxPackNumber = 3
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -43066,8 +43066,8 @@ Descriptor_Deck_Division_US_9th_Mot_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_M35_trans_US, $/GFX/Unit/Descriptor_Unit_M113A1_NG_US]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -43466,8 +43466,8 @@ Descriptor_Deck_Division_WP_Unternehmen_Zentrum_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_W50_LA_A_DDR, $/GFX/Unit/Descriptor_Unit_SPW_152K_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -43625,8 +43625,8 @@ Descriptor_Deck_Division_WP_Unternehmen_Zentrum_multi_Rule is TDeckDivisionRule
             AvailableWithoutTransport = false
             AvailableTransportList = [$/GFX/Unit/Descriptor_Unit_UAZ_469_trans_DDR, $/GFX/Unit/Descriptor_Unit_BTR_70_DDR]
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         /*TDeckUniteRule
         (
@@ -43752,8 +43752,8 @@ Descriptor_Deck_Division_WP_Unternehmen_Zentrum_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_T55A_CMD_DDR
             AvailableWithoutTransport = true
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -44102,8 +44102,8 @@ Descriptor_Deck_Division_BRZ_3a_Divisao_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_BRZ
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -44548,8 +44548,8 @@ Descriptor_Deck_Division_CUB_1a_Division_Tankes_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_CUB
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -44733,8 +44733,8 @@ Descriptor_Deck_Division_CUB_1a_Division_Tankes_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_Mi_24V_CUB
             AvailableWithoutTransport = True
             MaxPackNumber = 2
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -45085,8 +45085,8 @@ Descriptor_Deck_Division_CUB_MTT_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_CUB
             AvailableWithoutTransport = True
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -45872,8 +45872,8 @@ Descriptor_Deck_Division_US_4th_Marine_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_LCAC_US
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -46275,8 +46275,8 @@ Descriptor_Deck_Division_US_7th_Light_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_COL
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -46905,8 +46905,8 @@ Descriptor_Deck_Division_VEN_1a_Division_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_VEN
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
@@ -47408,8 +47408,8 @@ Descriptor_Deck_Division_VEN_4a_Division_multi_Rule is TDeckDivisionRule
             UnitDescriptor = $/GFX/Unit/Descriptor_Unit_FOB_VEN
             AvailableWithoutTransport = true
             MaxPackNumber = 1
-            NumberOfUnitInPack = 1
-            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.0, 0.0]
+            NumberOfUnitInPack = 2
+            NumberOfUnitInPackXPMultiplier = [0.0, 1.0, 0.5, 0.0]
         ),
         TDeckUniteRule
         (
