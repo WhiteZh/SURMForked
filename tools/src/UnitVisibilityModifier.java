@@ -1,7 +1,4 @@
-import descriptor.TAirplaneModuleDescriptorView;
-import descriptor.TEntityDescriptorView;
-import descriptor.TScannerConfigurationDescriptorView;
-import descriptor.TVisibilityModuleDescriptorView;
+import descriptor.*;
 import util.BatchedReplacementManager;
 
 import java.io.*;
@@ -73,6 +70,7 @@ public class UnitVisibilityModifier {
             Map.entry("Descriptor_Unit_BCo_FO_M270_US", "Descriptor_Unit_Scout_US"),
             Map.entry("Descriptor_Unit_FO_BCo_BM27_SOV", "Descriptor_Unit_Scout_SOV"),
             Map.entry("Descriptor_Unit_Airborne_CCo_FO_US", "Descriptor_Unit_Scout_US"),
+            Map.entry("Descriptor_Unit_FO_NGF_Naval_SOV", "Descriptor_Unit_Scout_SOV"),
 
             // transport variants
             Map.entry("Descriptor_Unit_81mm_mortar_US_non_para", "Descriptor_Unit_81mm_mortar_US"),
@@ -211,6 +209,16 @@ public class UnitVisibilityModifier {
                     );
                 }
             }
+//            try {
+//                surmUnit.getSubDescriptor(TProductionModuleDescriptorView.class).get().replaceWith(
+//                        warnoUnit.getSubDescriptor(TProductionModuleDescriptorView.class).get()
+//                );
+//            } catch (UnsupportedOperationException e) {
+//                surmUnit.getSubDescriptor(TProductionModuleDescriptorView.class).get().registerBatchReplacementWith(
+//                        warnoUnit.getSubDescriptor(TProductionModuleDescriptorView.class).get(),
+//                        batchedReplacementManager
+//                );
+//            }
         }
     }
 
